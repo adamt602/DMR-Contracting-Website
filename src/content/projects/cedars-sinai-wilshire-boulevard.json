@@ -1,0 +1,57 @@
+{
+  "order": 20,
+  "name": "Cedars-Sinai Wilshire Boulevard",
+  "category": "Healthcare · Outpatient Care · Diagnostic Imaging · Tenant Improvement",
+  "address": "Wilshire Boulevard, Los Angeles, California",
+  "description": [
+    "The Cedars-Sinai Wilshire Boulevard project transforms a substantial medical suite into a sophisticated outpatient environment where clinical efficiency is softened by the language of hospitality. Encompassing an estimated 16,000 square feet, the single-floor buildout brings together public waiting areas, reception and clinical workstations, more than a dozen examination and consultation rooms, diagnostic X-ray facilities, staff work areas and supporting patient-care spaces.",
+    "The primary reception presents a composed palette of pale oak, dramatically veined stone and charcoal finishes, with a marble-inspired transaction desk appearing to float above a band of concealed illumination. Elsewhere, a second clinical station is anchored by a soaring faceted feature wall of charcoal panels divided by fine metallic reveals beneath a constellation of suspended globe lights. Our work provided the concealed framework behind these finished environments through metal-stud framing, drywall assemblies, soffits, ceiling transitions, insulation, taping and high-quality finishing."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Wilshire Boulevard, Los Angeles, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 16,000 sq ft — single-floor suite"
+    },
+    {
+      "label": "Program",
+      "value": "17+ clinical rooms, X-ray suite, breakroom, admin space"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01.webp",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-02.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-03.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-04.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-05.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-06.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-07.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-08.webp",
+    "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-09.webp"
+  ],
+  "listing": {
+    "address": "Wilshire Boulevard, Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 16,000-square-foot outpatient suite with a marble reception desk, a faceted charcoal feature wall and 17+ clinical rooms.",
+    "size": "large",
+    "photo": "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01.webp",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01.webp",
+    "address": "Wilshire Boulevard, Los Angeles, CA",
+    "summary": "Outpatient suite — marble reception & faceted feature wall."
+  }
+}

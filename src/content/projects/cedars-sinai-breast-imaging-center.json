@@ -1,0 +1,82 @@
+{
+  "order": 10,
+  "name": "Cedars-Sinai Marina Towers Breast Imaging Center",
+  "category": "Healthcare · Breast Imaging · Tenant Improvement · Award-Winning Interior",
+  "address": "4640 Admiralty Way, Suite 102, Marina del Rey, California 90292",
+  "description": [
+    "A 4,450-square-foot Breast Imaging Center on the ground floor of Cedars-Sinai Marina Towers, reimagining the clinical experience through a sophisticated blend of hospitality, wellness and advanced medical care. Designed by Abramson Architects, the facility provides mammography, breast biopsy and diagnostic imaging services within an environment shaped around privacy, reassurance and emotional well-being.",
+    "The main lobby establishes the center’s visual identity through a dramatic botanical installation extending across the walls and ceiling, with a pale oak reception desk set within a deep aubergine alcove and polished brass globe pendants suspended within a timber trellis. Waiting areas are arranged as a series of smaller seating compositions in sea-glass green, caramel and wine tones. Working under general contractor TIS Construction Services, our team completed the interior metal-stud framing, drywall installation, insulation, taping and finishing throughout the reception, waiting lounges, clinical corridors, consultation spaces and imaging rooms."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai Medical Center"
+    },
+    {
+      "label": "Design Architect",
+      "value": "Abramson Architects"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "MEP Engineer",
+      "value": "LAM + TEA Engineering"
+    },
+    {
+      "label": "Lighting Design",
+      "value": "Alan Noelle Engineering"
+    },
+    {
+      "label": "Location",
+      "value": "Marina del Rey, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "4,450 sq ft"
+    },
+    {
+      "label": "Completion",
+      "value": "2024"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare tenant improvement"
+    },
+    {
+      "label": "Facility Type",
+      "value": "Breast imaging & diagnostic center"
+    },
+    {
+      "label": "Recognition",
+      "value": "ENR California Best Projects — Award of Merit, Healthcare"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-03.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-04.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-05.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-06.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-07.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-08.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-09.jpg",
+    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-10.jpg"
+  ],
+  "listing": {
+    "address": "4640 Admiralty Way, Suite 102, Marina del Rey, CA 90292",
+    "category": "Healthcare",
+    "description": "An award-winning 4,450-square-foot breast imaging center with a dramatic botanical installation, sculptural reception alcove and brass pendant lighting.",
+    "size": "small",
+    "photo": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02.jpg"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+    "address": "4640 Admiralty Way, Suite 102, Marina del Rey, CA 90292",
+    "summary": "Award-winning breast imaging center — botanical reception & clinical suites."
+  }
+}

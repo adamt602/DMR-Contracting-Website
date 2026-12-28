@@ -1,0 +1,75 @@
+{
+  "order": 23,
+  "name": "4676 Admiralty Way — Fourth Floor",
+  "category": "Healthcare · Medical Office · Diagnostic Imaging · Interior Buildout",
+  "address": "4676 Admiralty Way, Marina del Rey, CA 90292",
+  "description": [
+    "Occupying a substantial fourth-floor footprint overlooking Marina del Rey, this approximately 18,000-square-foot medical office buildout brings outpatient care, diagnostic imaging, administrative operations and staff education together within a polished, hospitality-influenced environment.",
+    "The arrival experience is organized around crisp white reception counters, a sculptural plum-colored banquette and expansive windows filling the interior with natural light, while a richly paneled wood corridor with concealed base illumination creates one of the project’s most distinctive architectural moments. Bright clinical corridors connect more than a dozen examination and treatment rooms, administrative work areas and a dedicated radiography suite, and a large multipurpose training room incorporates suspended linear lighting and broad views. Working with TIS, our team completed the metal framing, drywall, insulation, taping and finishing that shaped the suite’s clinical rooms, corridors, offices, soffits and ceiling transitions."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential Healthcare Client"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS"
+    },
+    {
+      "label": "Location",
+      "value": "Marina del Rey, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 18,000 sq ft"
+    },
+    {
+      "label": "Program",
+      "value": "Reception, exam rooms, imaging, offices, training room"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01.webp",
+  "photos": [
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-02.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-03.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-04.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-05.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-06.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-07.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-08.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-09.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-10.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-11.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-12.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-13.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-14.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-15.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-16.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-17.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-18.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-19.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-20.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-21.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-22.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-23.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-24.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-25.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-26.webp",
+    "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-27.webp"
+  ],
+  "listing": {
+    "address": "Marina del Rey, CA",
+    "category": "Healthcare",
+    "description": "An 18,000-square-foot medical office and diagnostic imaging buildout with a plum reception banquette, walnut-paneled corridor and marina views.",
+    "size": "large",
+    "photo": "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01.webp",
+    "hoverPhoto": "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01.webp",
+    "address": "Marina del Rey, CA",
+    "summary": "Medical office & imaging buildout — plum banquette & walnut corridor."
+  }
+}

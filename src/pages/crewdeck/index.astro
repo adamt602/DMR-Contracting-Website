@@ -1,0 +1,139 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import CrewdeckNav from '../../components/crewdeck/CrewdeckNav.astro';
+import ButtonLink from '../../components/ui/ButtonLink.astro';
+import PageHeader from '../../components/ui/PageHeader.astro';
+import { crewdeckLinks } from '../../data/crewdeck';
+import { site } from '../../data/site';
+
+const apps = [
+  {
+    name: 'Employee Timekeeping',
+    description: 'Where DMR Contracting Inc. employees record their work time.',
+    action: 'Open Employee App',
+    href: crewdeckLinks.employeeApp,
+  },
+  {
+    name: 'Office Administration',
+    description: 'Where authorized office personnel manage timekeeping and related office work.',
+    action: 'Open Office App',
+    href: crewdeckLinks.officeApp,
+  },
+];
+---
+
+<BaseLayout
+  title="DMR CrewDeck | DMR Contracting Inc."
+  description="DMR CrewDeck is the internal employee timekeeping and office management application operated by DMR Contracting Inc. for its authorized personnel."
+  footerBanner={false}
+>
+  <PageHeader
+    eyebrow="Internal Application"
+    title="DMR CrewDeck"
+    intro="The employee timekeeping and office management application operated by DMR Contracting Inc."
+  />
+  <div class="content">
+    <CrewdeckNav />
+    <section>
+      <h2>About CrewDeck</h2>
+      <p>
+        DMR CrewDeck is an internal business application owned and operated by DMR Contracting Inc.,
+        a commercial framing and drywall contractor in Los Angeles, California. It gives employees
+        one place to record their work time and gives authorized office personnel the tools to
+        manage that information.
+      </p>
+    </section>
+    <ul class="apps">
+      {apps.map(({ name, description, action, href }) => (
+        <li>
+          <h2>{name}</h2>
+          <p>{description}</p>
+          <ButtonLink href={href}>{action} →</ButtonLink>
+        </li>
+      ))}
+    </ul>
+    <section>
+      <h2>Authorized personnel only</h2>
+      <p>
+        CrewDeck is not a public service. Access to both applications is restricted to employees and
+        office personnel authorized by DMR Contracting Inc.
+      </p>
+    </section>
+    <section>
+      <h2>Google Sign-In</h2>
+      <p>
+        Google Sign-In is being set up for the office application so that authorized office
+        personnel can sign in with a Google account. Its purpose is authentication: confirming the
+        identity of the person signing in. See the{' '}
+        <a href={crewdeckLinks.privacy}>CrewDeck Privacy Policy</a> and the{' '}
+        <a href={crewdeckLinks.terms}>CrewDeck Terms of Service</a>.
+      </p>
+    </section>
+    <section>
+      <h2>Contact</h2>
+      <p>
+        Questions about CrewDeck can be sent to <a href={`mailto:${site.email}`}>{site.email}</a> or
+        made by phone at <a href={site.phone.href}>{site.phone.display}</a>.
+      </p>
+    </section>
+  </div>
+</BaseLayout>
+
+<style>
+  .content {
+    display: grid;
+    gap: 48px;
+    max-width: 860px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) 160px;
+  }
+
+  h2 {
+    margin-bottom: 12px;
+    font-size: 22px;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+  }
+
+  p {
+    color: oklch(0.42 0.005 250);
+    font-size: 17px;
+    line-height: 1.65;
+  }
+
+  p a {
+    color: oklch(0.45 0.08 240);
+  }
+
+  .apps {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .apps li {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 36px 32px;
+    border-radius: 24px;
+    background: var(--color-white);
+    box-shadow: var(--shadow-card);
+  }
+
+  .apps p {
+    flex: 1;
+    margin-bottom: 28px;
+    font-size: 15px;
+  }
+
+  @media (max-width: 880px) {
+    .content {
+      padding: 0 24px 80px;
+    }
+
+    .apps {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

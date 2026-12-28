@@ -1,0 +1,178 @@
+---
+import { Image } from 'astro:assets';
+import { hero } from '../../lib/images';
+import ButtonLink from '../ui/ButtonLink.astro';
+import exterior from '../../assets/images/site/home-hero-exterior.png';
+import broadway from '../../assets/images/projects/the-garland-building/the-garland-building-01-broadway.jpg';
+import rooftop from '../../assets/images/gallery/framestore/framestore-01-rooftop.jpg';
+
+const slides = [exterior, broadway, rooftop];
+const headline = 'Precision drywall for buildings that matter.'.split(' ');
+---
+
+<section id="hero">
+  {slides.map((photo, index) => (
+    <div class:list={['slide', { 'is-active': index === 0 }]} data-hero-slide>
+      <div class="photo" data-parallax>
+        <Image
+          {...hero}
+          src={photo}
+          alt=""
+          class="cover-image"
+          loading={index === 0 ? 'eager' : 'lazy'}
+          fetchpriority={index === 0 ? 'high' : 'low'}
+        />
+      </div>
+    </div>
+  ))}
+  <div class="content">
+    <div class="copy">
+      <h1>
+        {headline.map((word, index) => (
+          <Fragment>
+            <span style={`--word:${index}`}>{word}</span>{' '}
+          </Fragment>
+        ))}
+      </h1>
+      <p>
+        DMR delivers framing, drywall, and finishing at commercial scale — for general contractors,
+        developers, and institutions who can't afford delays.
+      </p>
+      <div class="action">
+        <ButtonLink href="/projects" variant="light" caps>
+          Explore Our Projects →
+        </ButtonLink>
+      </div>
+    </div>
+    <p class="scroll-hint">(Scroll Down)</p>
+  </div>
+</section>
+
+<style>
+  section {
+    position: relative;
+    height: 100vh;
+    min-height: 760px;
+    overflow: hidden;
+  }
+
+  .slide {
+    position: absolute;
+    inset: 0;
+    opacity: 0;
+    transition: opacity 1.8s ease;
+  }
+
+  .slide.is-active {
+    opacity: 1;
+  }
+
+  /* Taller than the hero so the parallax movement never shows an edge. */
+  .photo {
+    position: absolute;
+    inset: -12% 0;
+    will-change: transform;
+  }
+
+  .photo img {
+    object-position: center 60%;
+  }
+
+  .photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      oklch(0.06 0.005 250 / 0.55) 0%,
+      oklch(0.08 0.005 250 / 0.35) 55%,
+      oklch(var(--shade) / 0.8) 100%
+    );
+  }
+
+  .content {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    height: 100%;
+  }
+
+  .copy {
+    --fade-up-distance: 16px;
+
+    display: flex;
+    flex: 1;
+    flex-direction: column;
+    justify-content: center;
+    max-width: 900px;
+    padding: 0 var(--gutter);
+  }
+
+  h1 {
+    margin-bottom: 32px;
+    color: var(--color-paper);
+    font-size: clamp(44px, 7.2vw, 92px);
+    font-weight: 600;
+    letter-spacing: -0.03em;
+    line-height: 1.03;
+  }
+
+  h1 span {
+    display: inline-block;
+    animation: fade-up 0.7s var(--ease-out) calc(0.05s + var(--word) * 0.07s) both;
+  }
+
+  .copy p {
+    max-width: 560px;
+    margin-bottom: 36px;
+    color: oklch(0.92 0.006 80 / 0.9);
+    font-size: 18px;
+    line-height: 1.55;
+    animation: fade-up 0.9s ease 0.5s both;
+  }
+
+  .action {
+    --button-padding-x: 28px;
+    --button-hover: var(--color-paper);
+
+    display: flex;
+    animation: fade-up 0.9s ease 0.6s both;
+  }
+
+  .action :global(a:hover) {
+    box-shadow: 0 0 0 8px oklch(var(--paper) / 0.12);
+  }
+
+  .scroll-hint {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    padding: 0 var(--gutter) 32px;
+    color: oklch(0.92 0.006 80 / 0.7);
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .scroll-hint::before {
+    content: '';
+    width: 1px;
+    height: 28px;
+    background: oklch(0.92 0.006 80 / 0.5);
+    animation: scroll-line 2.2s ease-in-out infinite;
+  }
+
+  @keyframes scroll-line {
+    0%,
+    100% {
+      transform: scaleY(0.3);
+      opacity: 0.4;
+    }
+
+    50% {
+      transform: scaleY(1);
+      opacity: 1;
+    }
+  }
+</style>

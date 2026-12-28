@@ -1,0 +1,61 @@
+{
+  "order": 2,
+  "name": "The Garland Building",
+  "category": "Historic Restoration · Adaptive Reuse · Creative Office",
+  "address": "740 S. Broadway, Los Angeles, CA 90014",
+  "description": [
+    "Restoration and modernization of an 11-story Beaux-Arts landmark adjoined to the historic Globe Theatre, at the heart of Broadway’s revitalization in Downtown LA. The scope brought 53,000 square feet of creative office space online, restored a lobby of marble, ornamental plasterwork and bronze detailing from near-ruin, and built out two street-level retail and hospitality storefronts for future tenants — all supported by entirely new MEP systems, including a new DWP customer station."
+  ],
+  "details": [
+    {
+      "label": "Architect",
+      "value": "OMGIVNING"
+    },
+    {
+      "label": "Location",
+      "value": "Los Angeles, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "66,000 sq ft"
+    },
+    {
+      "label": "Office Space",
+      "value": "53,000 sq ft creative office"
+    },
+    {
+      "label": "Project Type",
+      "value": "Historic restoration & adaptive reuse"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/the-garland-building/the-garland-building-01-broadway.jpg",
+  "photos": [
+    "../../assets/images/projects/the-garland-building/the-garland-building-01-broadway.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-02-street.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-03-exterior.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-04-lobby.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-05-lobby-rail.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-06-lobby.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-07-interior.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-08-interior-windows.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-09-stairs.jpg",
+    "../../assets/images/projects/the-garland-building/the-garland-building-10-lobby-original.jpg"
+  ],
+  "listing": {
+    "address": "740-748 S Broadway, Los Angeles, CA",
+    "category": "Historic Restoration",
+    "description": "Historic restoration of an 11-story Beaux-Arts landmark in Downtown LA, blending restored character with modern creative office space.",
+    "size": "small",
+    "photo": "../../assets/images/projects/the-garland-building/the-garland-building-11-stairs.jpg",
+    "hoverPhoto": "../../assets/images/projects/the-garland-building/the-garland-building-09-stairs.jpg"
+  },
+  "featured": {
+    "order": 2,
+    "category": "Historic Restoration",
+    "description": "Historic restoration of an 11-story Beaux-Arts landmark in Downtown LA, blending the restored façade and exposed-brick character with upgraded systems and modern creative office space."
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/the-garland-building/the-garland-building-02-street.jpg",
+    "summary": "Historic restoration of a Beaux-Arts landmark on Broadway."
+  }
+}

@@ -1,0 +1,56 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import ContactPanel from '../components/quote/ContactPanel.astro';
+import QuoteForm from '../components/quote/QuoteForm.astro';
+import PageHeader from '../components/ui/PageHeader.astro';
+
+const intro =
+  'Share a few details and our team will follow up within one business day with next steps and a scope-based estimate.';
+---
+
+<BaseLayout
+  title="Get a Quote | DMR Contracting Inc."
+  description={intro}
+  footerBanner={false}
+  cursorFollower={false}
+  magneticStrength={0.25}
+>
+  <div class="header">
+    <PageHeader eyebrow="Get a Quote" title="Tell us about your project." intro={intro} />
+  </div>
+  <section aria-label="Quote request">
+    <div>
+      <QuoteForm />
+    </div>
+    <ContactPanel />
+  </section>
+</BaseLayout>
+
+<style>
+  .header {
+    --page-header-padding-bottom: 56px;
+    --page-title-size: clamp(32px, 5vw, 56px);
+  }
+
+  section {
+    display: grid;
+    grid-template-columns: 1.6fr 1fr;
+    gap: 40px;
+    align-items: start;
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) 160px;
+  }
+
+  @media (max-width: 880px) {
+    .header :global(section) {
+      padding: 140px 24px 40px;
+    }
+
+    section {
+      grid-template-columns: 1fr;
+      gap: 24px;
+      padding: 0 24px 80px;
+    }
+  }
+</style>

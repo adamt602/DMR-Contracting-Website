@@ -1,0 +1,269 @@
+---
+import { footerServices, legalLinks, mainNavigation, site, socialLinks } from '../../data/site';
+import ButtonLink from '../ui/ButtonLink.astro';
+import Logo from '../ui/Logo.astro';
+import SocialIcon from '../ui/SocialIcon.astro';
+
+interface Props {
+  banner?: boolean;
+}
+
+const { banner = true } = Astro.props;
+const navigation = mainNavigation.filter(({ href }) => href !== '/get-a-quote');
+---
+
+<footer>
+  {banner && (
+    <div class="banner-row">
+      <div class="banner" data-spotlight>
+        <div class="spotlight-glow" />
+        <div class="banner-text">
+          <p class="banner-title">Ready to start your next project?</p>
+          <p>Tell us about the scope — we'll follow up within one business day.</p>
+        </div>
+        <ButtonLink href="/get-a-quote" variant="light" caps>
+          Get a Quote →
+        </ButtonLink>
+      </div>
+    </div>
+  )}
+  <div class="columns">
+    <div>
+      <div class="logo">
+        <Logo height={24} />
+      </div>
+      <p class="tagline">{site.tagline}</p>
+      <ul class="social">
+        {socialLinks.map(({ label, icon, href }) => (
+          <li>
+            {href ? (
+              <a
+                class="social-link"
+                href={href}
+                target="_blank"
+                rel="noopener"
+                aria-label={label}
+                data-magnetic
+              >
+                <SocialIcon name={icon} />
+              </a>
+            ) : (
+              <span class="social-link" data-magnetic>
+                <SocialIcon name={icon} />
+              </span>
+            )}
+          </li>
+        ))}
+      </ul>
+    </div>
+    <nav class="column" aria-label="Footer">
+      <p class="column-title">Navigate</p>
+      {navigation.map(({ label, href }) => (
+        <a href={href}>{label}</a>
+      ))}
+    </nav>
+    <div class="column">
+      <p class="column-title">Services</p>
+      {footerServices.map((label) => (
+        <a href="/#services">{label}</a>
+      ))}
+    </div>
+    <address class="column">
+      <p class="column-title">Contact</p>
+      <a href={site.phone.href}>{site.phone.display}</a>
+      <a href={`mailto:${site.email}`}>{site.email}</a>
+      <p class="location">{site.location}</p>
+    </address>
+  </div>
+  <div class="legal">
+    <p>
+      {site.copyright} · {site.license}
+    </p>
+    <div class="legal-links">
+      {legalLinks.map(({ label, href }) =>
+        href ? <a href={href}>{label}</a> : <span>{label}</span>,
+      )}
+    </div>
+  </div>
+</footer>
+
+<style>
+  footer {
+    --gutter-footer: var(--gutter);
+
+    padding: 0 var(--gutter-footer) 40px;
+    background: var(--color-ink);
+  }
+
+  .banner-row,
+  .columns,
+  .legal {
+    max-width: var(--content-width);
+    margin: 0 auto;
+  }
+
+  .banner-row {
+    padding: 56px 0 64px;
+    border-bottom: 1px solid oklch(var(--paper) / 0.1);
+  }
+
+  .banner {
+    --button-padding-x: 30px;
+
+    position: relative;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: center;
+    justify-content: space-between;
+    overflow: hidden;
+    padding: 40px 44px;
+    border: 1px solid oklch(var(--paper) / 0.1);
+    border-radius: 24px;
+    background: oklch(var(--white) / 0.04);
+    color: oklch(0.72 0.005 90);
+    font-size: 15px;
+  }
+
+  .banner .spotlight-glow {
+    background: radial-gradient(
+      circle 300px at var(--mx, 50%) var(--my, 50%),
+      oklch(var(--accent) / 0.25),
+      transparent 70%
+    );
+  }
+
+  /* Keep the text and button above the glow. */
+  .banner > :global(:not(.spotlight-glow)) {
+    position: relative;
+    flex-shrink: 0;
+  }
+
+  .banner > .banner-text {
+    flex-shrink: 1;
+  }
+
+  .banner-title {
+    margin-bottom: 8px;
+    color: var(--color-paper);
+    font-size: 26px;
+    font-weight: 600;
+    letter-spacing: -0.01em;
+  }
+
+  .columns {
+    display: grid;
+    grid-template-columns: 1.4fr 1fr 1fr 1fr;
+    gap: 48px;
+    padding-bottom: 48px;
+    border-bottom: 1px solid oklch(var(--paper) / 0.1);
+  }
+
+  /* Without the banner the columns need their own space at the top. */
+  .columns:first-child {
+    padding-top: 56px;
+  }
+
+  .logo {
+    margin-left: -14px;
+    filter: brightness(0) invert(1);
+  }
+
+  .tagline {
+    max-width: 280px;
+    margin-top: 8px;
+    color: oklch(0.6 0.005 90);
+    font-size: 14px;
+    line-height: 1.6;
+  }
+
+  .social {
+    display: flex;
+    gap: 12px;
+    margin-top: 24px;
+  }
+
+  .social-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 38px;
+    height: 38px;
+    border: 1px solid oklch(var(--paper) / 0.2);
+    border-radius: 50%;
+    color: var(--color-paper);
+    transition:
+      border-color 0.3s ease,
+      background 0.3s ease;
+  }
+
+  .social-link:hover {
+    border-color: var(--color-accent);
+    background: oklch(var(--accent) / 0.15);
+  }
+
+  .column {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    font-size: 14.5px;
+    font-style: normal;
+  }
+
+  .column-title {
+    margin-bottom: 6px;
+    color: oklch(0.5 0.005 90);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .column a {
+    width: fit-content;
+    color: oklch(0.75 0.005 90);
+    text-decoration: none;
+  }
+
+  .location {
+    color: oklch(0.6 0.005 90);
+    line-height: 1.5;
+  }
+
+  .legal {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    align-items: center;
+    justify-content: space-between;
+    padding-top: 24px;
+    color: oklch(0.5 0.005 90);
+    font-size: 13px;
+  }
+
+  .legal-links {
+    display: flex;
+    gap: 24px;
+  }
+
+  .legal-links a {
+    color: inherit;
+    text-decoration: none;
+  }
+
+  .column a:hover,
+  .legal-links a:hover {
+    color: var(--color-paper);
+  }
+
+  @media (max-width: 880px) {
+    footer {
+      --gutter-footer: 24px;
+    }
+
+    .columns {
+      grid-template-columns: 1fr;
+      gap: 36px;
+    }
+  }
+</style>

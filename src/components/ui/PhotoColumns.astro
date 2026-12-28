@@ -1,0 +1,40 @@
+---
+/** Masonry-style photo columns; a single column on mobile. */
+interface Props {
+  columns: 2 | 3;
+}
+
+const { columns } = Astro.props;
+---
+
+<div class="columns" style={`--columns:${columns}`}>
+  <slot />
+</div>
+
+<style>
+  .columns {
+    column-count: var(--columns);
+    column-gap: 20px;
+  }
+
+  .columns > :global(*) {
+    display: block;
+    position: relative;
+    break-inside: avoid;
+    margin-bottom: 20px;
+    overflow: hidden;
+    box-shadow: var(--shadow-tile);
+  }
+
+  .columns :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+  }
+
+  @media (max-width: 880px) {
+    .columns {
+      column-count: 1;
+    }
+  }
+</style>

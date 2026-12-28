@@ -1,1 +1,17 @@
+# Build output and caches
+dist/
+.astro/
+node_modules/
+test-results/
+playwright-report/
+
+# Local configuration and secrets
+.env
+.env.*
+!.env.example
+*.local
+
+# Editor and OS files
+.idea/
+.vscode/
 .DS_Store

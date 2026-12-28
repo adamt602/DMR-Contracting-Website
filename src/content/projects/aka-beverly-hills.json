@@ -1,0 +1,55 @@
+{
+  "order": 4,
+  "name": "AKA Beverly Hills",
+  "category": "Hospitality · Adaptive Reuse · Luxury Extended Stay",
+  "address": "155 N. Crescent Drive, Beverly Hills, CA 90210",
+  "description": [
+    "Working in collaboration with Asfour Guzy Architects, the transformation of an existing Beverly Hills apartment complex into AKA Beverly Hills, a 115,000-square-foot luxury extended-stay hotel with 88 fully furnished suites. Renovations spanned a sculptural lobby, an illuminated façade with landscaped living walls, and a new second-level terrace with integrated lighting and a water feature."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Korman Communities"
+    },
+    {
+      "label": "Architect",
+      "value": "Asfour Guzy Architects"
+    },
+    {
+      "label": "Location",
+      "value": "Beverly Hills, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "115,000 sq ft"
+    },
+    {
+      "label": "Accommodations",
+      "value": "88 furnished suites"
+    },
+    {
+      "label": "Project Type",
+      "value": "Hospitality renovation & adaptive reuse"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
+  "photos": [
+    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
+    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-02-entrance.jpg",
+    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-03-lobby.jpg",
+    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-04-patio.jpg"
+  ],
+  "listing": {
+    "name": "AKA Hotel Beverly Hills",
+    "category": "Hospitality",
+    "description": "Transformation of an existing apartment complex into a 115,000-square-foot luxury extended-stay hotel with 88 fully furnished suites.",
+    "size": "large",
+    "photo": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-02-entrance.jpg"
+  },
+  "featured": {
+    "order": 4,
+    "category": "Hotel Conversion and Renovation",
+    "description": "Transformation of an existing apartment complex into a 115,000-square-foot luxury extended-stay hotel featuring 88 fully furnished suites, with a new second-level terrace, extensive landscaping, a 20-seat screening room, and renovations to the lobby, elevators, illuminated façade, and entrance."
+  }
+}

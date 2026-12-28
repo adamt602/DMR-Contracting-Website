@@ -1,0 +1,55 @@
+<div class="dot" data-cursor-dot aria-hidden="true"></div>
+<div class="ring" data-cursor-ring aria-hidden="true">
+  <div></div>
+</div>
+
+<style>
+  .dot,
+  .ring {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    pointer-events: none;
+    transform: translate3d(-100px, -100px, 0);
+  }
+
+  .dot {
+    z-index: 9999;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-ink);
+    mix-blend-mode: difference;
+  }
+
+  .ring {
+    z-index: 9998;
+  }
+
+  .ring div {
+    position: absolute;
+    width: 36px;
+    height: 36px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 50%;
+    mix-blend-mode: difference;
+    opacity: 0.6;
+    transform: translate(-50%, -50%);
+    transition:
+      transform 0.25s var(--ease-out),
+      opacity 0.25s ease;
+  }
+
+  .ring.is-active div {
+    opacity: 1;
+    transform: translate(-50%, -50%) scale(1.7);
+  }
+
+  @media (min-width: 881px) and (pointer: fine) {
+    .dot,
+    .ring {
+      display: block;
+    }
+  }
+</style>

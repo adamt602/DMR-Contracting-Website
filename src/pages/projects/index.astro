@@ -1,0 +1,118 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import ProjectCard from '../../components/projects/ProjectCard.astro';
+import { getProjectCards } from '../../lib/projects';
+
+const projects = await getProjectCards();
+const filters = [
+  { label: 'All', category: '' },
+  ...[...new Set(projects.map(({ category }) => category))].map((category) => ({
+    label: category,
+    category,
+  })),
+];
+---
+
+<BaseLayout
+  title="Projects | DMR Contracting Inc."
+  description="Commercial work across Los Angeles. Hospitality, retail, healthcare, creative office, and adaptive reuse — browse every completed build."
+>
+  <section class="intro">
+    <p class="eyebrow">All Projects</p>
+    <div class="heading">
+      <h1>Commercial work across Los Angeles.</h1>
+      <p>
+        Hospitality, retail, healthcare, creative office, and adaptive reuse — browse every
+        completed build.
+      </p>
+    </div>
+    <div class="filters" role="group" aria-label="Filter projects by category">
+      {filters.map(({ label, category }, index) => (
+        <button type="button" data-filter={category} aria-pressed={index === 0 ? 'true' : 'false'}>
+          {label}
+        </button>
+      ))}
+    </div>
+  </section>
+  <section class="grid" aria-label="Projects" data-project-grid>
+    {projects.map((project) => (
+      <ProjectCard project={project} />
+    ))}
+  </section>
+</BaseLayout>
+
+<script>
+  import '../../scripts/project-filter';
+</script>
+
+<style>
+  .intro,
+  .grid {
+    max-width: var(--content-width);
+    margin: 0 auto;
+  }
+
+  .intro {
+    padding: 190px var(--gutter) 56px;
+  }
+
+  .heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-end;
+    justify-content: space-between;
+  }
+
+  h1 {
+    max-width: 640px;
+    font-size: clamp(32px, 4.5vw, 52px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+  }
+
+  .heading p {
+    max-width: 380px;
+    color: var(--color-text-muted);
+    font-size: 16px;
+  }
+
+  .filters {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-top: 40px;
+  }
+
+  button {
+    padding: 10px 20px;
+    border: 1px solid oklch(0.85 0.003 90);
+    border-radius: 100px;
+    background: var(--color-white);
+    color: oklch(0.4 0.005 250);
+    font-size: 13px;
+    font-weight: 600;
+    white-space: nowrap;
+    cursor: pointer;
+    transition: all 0.25s ease;
+  }
+
+  button[aria-pressed='true'] {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 36px;
+    padding: 16px var(--gutter) 160px;
+  }
+
+  @media (max-width: 880px) {
+    .grid {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

@@ -1,0 +1,82 @@
+---
+import type { ImageMetadata } from 'astro';
+import ColumnPhoto from '../ui/ColumnPhoto.astro';
+import { photoColumns2 } from '../../lib/images';
+
+interface Props {
+  photo: ImageMetadata;
+  alt: string;
+}
+
+const { photo, alt } = Astro.props;
+---
+
+<a
+  href={photo.src}
+  data-lightbox
+  data-spotlight
+  data-reveal
+  data-reveal-threshold="0.12"
+  data-reveal-stagger="4x90"
+>
+  <ColumnPhoto photo={photo} alt={alt} settings={photoColumns2} />
+  <div class="spotlight-glow"></div>
+  <div class="hint" aria-hidden="true">
+    <span>⤢</span>
+  </div>
+</a>
+
+<style>
+  a {
+    --reveal-shift: 24px;
+    --reveal-duration: 0.6s;
+
+    border-radius: 18px;
+    text-decoration: none;
+    transition:
+      box-shadow 0.35s ease,
+      opacity 0.6s ease,
+      transform 0.6s ease;
+  }
+
+  a:hover {
+    box-shadow: 0 24px 48px oklch(var(--ink) / 0.18);
+  }
+
+  .spotlight-glow {
+    background: radial-gradient(
+      circle 260px at var(--mx, 50%) var(--my, 50%),
+      oklch(var(--white) / 0.18),
+      transparent 70%
+    );
+  }
+
+  .hint {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 20px 18px;
+    background: linear-gradient(0deg, oklch(var(--shade) / 0.55), transparent);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+  }
+
+  .hint:hover,
+  a:focus-visible .hint {
+    opacity: 1;
+  }
+
+  .hint span {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 30px;
+    height: 30px;
+    border-radius: 50%;
+    background: oklch(var(--white) / 0.15);
+    backdrop-filter: blur(4px);
+    color: var(--color-paper);
+    font-size: 15px;
+  }
+</style>

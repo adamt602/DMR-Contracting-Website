@@ -1,0 +1,69 @@
+{
+  "order": 26,
+  "name": "8767 Wilshire Boulevard — Suites 201 & 301",
+  "category": "Healthcare · Diagnostic Imaging · Medical Office · Workplace · Tenant Improvement",
+  "address": "8767 Wilshire Boulevard, Beverly Hills, CA 90211",
+  "description": [
+    "Spanning Suites 201 and 301, this extensive Beverly Hills healthcare buildout brings clinical precision and hospitality-inspired comfort together within a bright, contemporary setting, accommodating diagnostic imaging, examination and treatment rooms, administrative workstations, staff support spaces, conference and training functions, and a generous outdoor terrace.",
+    "In the principal workplace area, a sweeping wood-slat ceiling forms a sculptural canopy above the open workstations, its rhythmic lines following the curvature of the building for an almost gallery-like character. Patient-facing areas continue this elevated material language through walnut-toned reception desks, gently curved waiting rooms and a sinuous perimeter lounge with continuous wood millwork and a luminous textured partition. Beyond the interior, a landscaped terrace with cantilevered umbrellas provides an uncommon open-air amenity. Our work established the concealed framework behind these highly finished spaces: light-gauge metal framing, drywall assemblies, insulation, acoustic ceiling systems, taping and precision finishing throughout the clinical, administrative and public areas."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential Healthcare Client"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS"
+    },
+    {
+      "label": "Location",
+      "value": "Beverly Hills, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 24,000 sq ft across two suites"
+    },
+    {
+      "label": "Featured Spaces",
+      "value": "Imaging suite, curved lounges, workplace floor, terrace"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Framing, drywall, insulation, acoustic ceilings & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+  "photos": [
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-01.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-02.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-03.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-04.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-05.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-06.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-07.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-09.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-11.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-12.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-13.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-14.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-15.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-16.webp",
+    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-17.webp"
+  ],
+  "listing": {
+    "address": "Beverly Hills, CA",
+    "category": "Healthcare",
+    "description": "A two-suite, 24,000-square-foot healthcare buildout with a curved wood-slat ceiling canopy, sinuous patient lounges and a landscaped outdoor terrace.",
+    "size": "large",
+    "photo": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+    "hoverPhoto": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+    "address": "Beverly Hills, CA",
+    "summary": "Healthcare buildout — curved wood-slat ceiling canopy & terrace."
+  }
+}

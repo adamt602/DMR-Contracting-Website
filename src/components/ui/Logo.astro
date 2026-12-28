@@ -1,0 +1,29 @@
+---
+import { Image } from 'astro:assets';
+import logo from '../../assets/images/branding/dmr-logo.png';
+
+interface Props {
+  height: number;
+}
+
+const { height } = Astro.props;
+const width = Math.round((height * logo.width) / logo.height);
+---
+
+<Image
+  src={logo}
+  alt="DMR"
+  width={width}
+  height={height}
+  densities={[1, 2, 3]}
+  format="png"
+  loading="eager"
+  style={`height:${height}px`}
+/>
+
+<style>
+  img {
+    display: block;
+    width: auto;
+  }
+</style>

@@ -1,0 +1,64 @@
+{
+  "order": 22,
+  "name": "1919 Santa Monica Boulevard — Fourth Floor",
+  "category": "Healthcare · Medical Office · Interior Buildout · Specialty Care",
+  "address": "1919 Santa Monica Boulevard, Santa Monica, CA 90404",
+  "description": [
+    "Occupying the fourth floor of a Class A medical-office property in Santa Monica’s established healthcare corridor, this approximately 11,000-square-foot interior buildout pairs the precision of a modern clinical environment with the warmth and refinement of hospitality-inspired design.",
+    "The arrival sequence unfolds through a luminous reception and waiting area framed by honey-toned architectural woodwork, expansive glass surfaces and crisp white planes, with wood-slat ceilings, sculptural caramel lounge chairs and dramatic black stone tables setting a composed, sophisticated tone. Beyond reception, glass-fronted corridors connect private offices and administrative workspaces, while a richly appointed conference room brings together enveloping wood paneling and a sculptural ribbed feature wall. Our work established the concealed architectural framework behind these interiors through precision metal framing, drywall assemblies, insulation, taping and finishing."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Private Healthcare Client"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Santa Monica, California"
+    },
+    {
+      "label": "Building",
+      "value": "1919 Santa Monica Boulevard"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 11,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Fourth-floor healthcare & medical-office buildout"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+  "photos": [
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-02.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-04.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-05.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-06.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-07.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-08.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-09.webp",
+    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-10.webp"
+  ],
+  "listing": {
+    "name": "1919 Santa Monica Boulevard",
+    "address": "Santa Monica, CA",
+    "category": "Healthcare",
+    "description": "An 11,000-square-foot medical-office buildout with honey-toned woodwork, a wood-slat ceiling and a sculptural conference room.",
+    "size": "large",
+    "photo": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+    "hoverPhoto": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+    "name": "1919 Santa Monica Boulevard",
+    "address": "Santa Monica, CA",
+    "summary": "Medical-office buildout — honey wood reception & conference room."
+  }
+}

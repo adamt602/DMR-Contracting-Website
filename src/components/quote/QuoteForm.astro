@@ -1,0 +1,204 @@
+---
+import { site } from '../../data/site';
+import FormField from './FormField.astro';
+
+const services = [
+  'Metal Framing',
+  'Drywall Installation',
+  'Fire-Rated Assemblies',
+  'Finishing & Taping',
+  'Full Scope',
+  'Other',
+];
+const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
+---
+
+<form class="card" action={site.quoteFormEndpoint} method="POST" data-quote-form>
+  <input type="hidden" name="_subject" value="New quote request from DMR website" />
+  <div class="honeypot" aria-hidden="true">
+    <label>
+      Leave this field empty
+      <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" />
+    </label>
+  </div>
+  <div class="row">
+    <FormField
+      label="Full name*"
+      name="name"
+      type="text"
+      autocomplete="name"
+      pattern="[A-Za-zÀ-ÖØ-öø-ÿ' \-]+"
+      title="Please enter a name without numbers."
+      placeholder="Jane Smith"
+      required
+    />
+    <FormField
+      label="Company"
+      name="company"
+      type="text"
+      autocomplete="organization"
+      placeholder="Acme Development"
+    />
+  </div>
+  <div class="row">
+    <FormField
+      label="Email*"
+      name="email"
+      type="email"
+      autocomplete="email"
+      placeholder="jane@acme.com"
+      required
+    />
+    <FormField
+      label="Phone"
+      name="phone"
+      type="tel"
+      autocomplete="tel"
+      inputmode="numeric"
+      maxlength={14}
+      pattern={'\\([0-9]{3}\\) [0-9]{3}-[0-9]{4}'}
+      title="Please enter a complete 10-digit phone number."
+      placeholder="(661) 309-3002"
+    />
+  </div>
+  <FormField label="Project address" name="address" type="text" placeholder="Street, city, state" />
+  <div class="row">
+    <FormField label="Service needed" name="service" options={services} placeholder="Select one" />
+    <FormField
+      label="Estimated budget"
+      name="budget"
+      options={budgets}
+      placeholder="Select a range"
+    />
+  </div>
+  <FormField
+    label="Project details"
+    name="message"
+    rows={5}
+    placeholder="Scope, timeline, square footage — whatever helps us understand the job."
+  />
+  <p class="error" role="alert" data-quote-error hidden>
+    We could not send your request. Please try again or call {site.phone.display}.
+  </p>
+  <button type="submit" data-magnetic>
+    Submit Request →
+  </button>
+</form>
+
+<div class="card success" tabindex="-1" data-quote-success hidden>
+  <div class="check">
+    <svg width="26" height="26" viewBox="0 0 24 24" aria-hidden="true">
+      <polyline points="20 6 9 17 4 12"></polyline>
+    </svg>
+  </div>
+  <h2>Request received.</h2>
+  <p>
+    Thanks, <span data-quote-name>there</span> — we'll be in touch within one business day. For
+    anything urgent, call us directly.
+  </p>
+</div>
+
+<script>
+  import '../../scripts/quote-form';
+</script>
+
+<style>
+  .card {
+    padding: 44px;
+    border-radius: 24px;
+    background: var(--color-white);
+    box-shadow: var(--shadow-card);
+  }
+
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+  }
+
+  .honeypot {
+    position: absolute;
+    left: -10000px;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+  }
+
+  .row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .error {
+    color: oklch(0.5 0.16 25);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  button {
+    align-self: flex-start;
+    margin-top: 8px;
+    padding: 16px 34px;
+    border: none;
+    border-radius: 100px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 13.5px;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    transition: background 0.3s ease;
+  }
+
+  button:hover {
+    background: oklch(0.3 0.005 250);
+  }
+
+  .success {
+    text-align: center;
+    outline: none;
+  }
+
+  .check {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 56px;
+    height: 56px;
+    margin: 0 auto 20px;
+    border-radius: 50%;
+    background: oklch(var(--accent) / 0.15);
+  }
+
+  .check svg {
+    fill: none;
+    stroke: oklch(0.45 0.1 240);
+    stroke-width: 2.5;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+  }
+
+  h2 {
+    margin-bottom: 10px;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  .success p {
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.6;
+  }
+
+  @media (max-width: 880px) {
+    .card {
+      padding: 28px;
+    }
+
+    .row {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

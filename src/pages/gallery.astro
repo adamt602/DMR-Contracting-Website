@@ -1,0 +1,49 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import GalleryTile from '../components/gallery/GalleryTile.astro';
+import Lightbox from '../components/ui/Lightbox.astro';
+import PageHeader from '../components/ui/PageHeader.astro';
+import PhotoColumns from '../components/ui/PhotoColumns.astro';
+import { getGallery } from '../lib/projects';
+
+const items = await getGallery('full');
+const intro =
+  'Framing, finishing, lobbies, and detail shots from commercial builds across office, hospitality, retail, and adaptive reuse projects.';
+---
+
+<BaseLayout
+  title="Project Gallery | DMR Contracting Inc."
+  description={intro}
+  magneticStrength={0.3}
+>
+  <PageHeader eyebrow="Project Gallery" title="The full body of work." intro={intro} />
+  <section aria-label="Photos">
+    <PhotoColumns columns={3}>
+      {items.map((item) => (
+        <div data-reveal data-reveal-threshold="0.05" data-reveal-stagger="5x60">
+          <GalleryTile item={item} />
+        </div>
+      ))}
+    </PhotoColumns>
+  </section>
+  <Lightbox />
+</BaseLayout>
+
+<style>
+  section {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--gutter) 160px;
+  }
+
+  [data-reveal] {
+    --reveal-shift: 20px;
+    --reveal-duration: 0.55s;
+
+    border-radius: 16px;
+  }
+
+  [data-reveal] > :global(a) {
+    display: block;
+  }
+</style>

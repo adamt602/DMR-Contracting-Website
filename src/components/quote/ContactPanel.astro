@@ -1,0 +1,121 @@
+---
+import { site } from '../../data/site';
+
+const steps = [
+  { title: '1. Review —', text: 'we read your scope and check availability.' },
+  { title: '2. Follow-up —', text: 'a project lead calls within one business day.' },
+  { title: '3. Estimate —', text: 'a detailed quote based on your timeline and scope.' },
+];
+---
+
+<div class="panels">
+  <div class="contact">
+    <h2>Prefer to talk now?</h2>
+    <a href={site.phone.href}>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.36 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.34 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"></path>
+      </svg>
+      {site.phone.display}
+    </a>
+    <a href={`mailto:${site.email}`}>
+      <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+        <polyline points="22,6 12,13 2,6"></polyline>
+      </svg>
+      {site.email}
+    </a>
+    <p>
+      {site.location}
+      <br />
+      {site.license}
+    </p>
+  </div>
+  <div class="expect">
+    <h2>What to expect</h2>
+    <ol>
+      {steps.map(({ title, text }) => (
+        <li>
+          <strong>{title}</strong> {text}
+        </li>
+      ))}
+    </ol>
+  </div>
+</div>
+
+<style>
+  .panels {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  .contact,
+  .expect {
+    border-radius: 24px;
+  }
+
+  .contact {
+    padding: 36px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .contact h2 {
+    margin-bottom: 18px;
+    font-size: 18px;
+    font-weight: 600;
+  }
+
+  a {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-bottom: 14px;
+    color: inherit;
+    font-size: 15px;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: oklch(0.72 0.08 240);
+  }
+
+  svg {
+    fill: none;
+    stroke: currentColor;
+    stroke-width: 2;
+  }
+
+  .contact p {
+    margin-top: 20px;
+    padding-top: 18px;
+    border-top: 1px solid oklch(var(--paper) / 0.12);
+    color: oklch(0.6 0.005 90);
+    font-size: 13px;
+    line-height: 1.6;
+  }
+
+  .expect {
+    padding: 32px;
+    border: 1px solid var(--color-border);
+  }
+
+  .expect h2 {
+    margin-bottom: 12px;
+    font-size: 15px;
+    font-weight: 600;
+  }
+
+  ol {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+    color: var(--color-text-muted);
+    font-size: 14px;
+    line-height: 1.5;
+  }
+
+  strong {
+    color: var(--color-ink);
+  }
+</style>

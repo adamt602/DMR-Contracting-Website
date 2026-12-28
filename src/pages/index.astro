@@ -1,0 +1,35 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import About from '../components/home/About.astro';
+import FeaturedProjects from '../components/home/FeaturedProjects.astro';
+import GalleryPreview from '../components/home/GalleryPreview.astro';
+import Hero from '../components/home/Hero.astro';
+import Process from '../components/home/Process.astro';
+import Services from '../components/home/Services.astro';
+import Stats from '../components/home/Stats.astro';
+import Testimonials from '../components/home/Testimonials.astro';
+import WhyChoose from '../components/home/WhyChoose.astro';
+import { site } from '../data/site';
+---
+
+<BaseLayout
+  title="DMR Contracting Inc. | Commercial Drywall & Framing in Los Angeles"
+  description={site.description}
+  header="overlay"
+  magneticStrength={0.3}
+  magneticScale={1.04}
+>
+  <Hero />
+  <About />
+  <Stats />
+  <FeaturedProjects />
+  <GalleryPreview />
+  <Services />
+  <WhyChoose />
+  <Process />
+  <Testimonials />
+</BaseLayout>
+
+<script>
+  import '../scripts/home';
+</script>

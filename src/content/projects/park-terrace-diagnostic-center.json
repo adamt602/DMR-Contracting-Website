@@ -1,0 +1,49 @@
+{
+  "order": 21,
+  "name": "Park Terrace Diagnostic Center",
+  "category": "Healthcare · Diagnostic Imaging · Outpatient Care · Tenant Improvement",
+  "address": "Anaheim, California",
+  "description": [
+    "Park Terrace is an approximately 7,500-square-foot outpatient diagnostic center designed around clarity, comfort and the precise technical demands of modern medical imaging. The buildout pairs a spacious patient reception and waiting environment with registration stations, administrative work areas and a dedicated digital radiography suite.",
+    "A continuous sculpted ceiling element draws the eye through the waiting room, its broad tapered planes integrating recessed lighting while a monolithic gray reception volume anchors the registration area beneath cylindrical pendant fixtures. The diagnostic room accommodates a complete digital radiography system with overhead equipment rails and a patient table. Our work established the architectural framework connecting these spaces through metal-stud framing, drywall assemblies, insulation, equipment backing, soffits, ceiling transitions, taping and finishing, carefully coordinated around the exact clearances required by the imaging system."
+  ],
+  "details": [
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Anaheim, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 7,500 sq ft"
+    },
+    {
+      "label": "Program",
+      "value": "Reception, waiting room, registration, radiography suite"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+  "photos": [
+    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02.webp",
+    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-03.webp",
+    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-04.webp",
+    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-05.webp"
+  ],
+  "listing": {
+    "address": "Anaheim, CA",
+    "category": "Healthcare",
+    "description": "A 7,500-square-foot diagnostic buildout with a sculpted waiting-room ceiling, monolithic reception desk and a digital radiography suite.",
+    "size": "small",
+    "photo": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+    "hoverPhoto": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+    "address": "Anaheim, CA",
+    "summary": "Diagnostic buildout — sculpted ceiling & radiography suite."
+  }
+}

@@ -1,0 +1,61 @@
+---
+import { stats } from '../../data/home';
+---
+
+<section aria-label="Company statistics">
+  <ul data-stats>
+    {stats.map(({ value, decimals, suffix, label }) => (
+      <li>
+        <p class="value" data-count-to={value} data-decimals={decimals} data-suffix={suffix}>
+          {value.toFixed(decimals) + suffix}
+        </p>
+        <p class="label">{label}</p>
+      </li>
+    ))}
+  </ul>
+</section>
+
+<style>
+  section {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 var(--gutter) 160px;
+  }
+
+  ul {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+  }
+
+  li {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 48px 30px;
+    border: 1px solid oklch(var(--white) / 0.9);
+    border-radius: 24px;
+    background: oklch(var(--white) / 0.55);
+    box-shadow: 0 10px 40px oklch(var(--ink) / 0.06);
+    transition:
+      transform 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+      box-shadow 0.5s ease;
+  }
+
+  li:hover {
+    box-shadow: 0 20px 48px oklch(var(--ink) / 0.12);
+    transform: translateY(-6px);
+  }
+
+  .value {
+    font-size: 48px;
+    font-weight: 600;
+    letter-spacing: -0.03em;
+  }
+
+  .label {
+    color: var(--color-text-muted);
+    font-size: 14px;
+    font-weight: 500;
+  }
+</style>

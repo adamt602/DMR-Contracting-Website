@@ -1,0 +1,62 @@
+{
+  "order": 27,
+  "name": "12660 Riverside Drive — Suite 215",
+  "category": "Healthcare · Medical Office · Interior Buildout · Tenant Improvement",
+  "address": "12660 Riverside Drive, Suite 215, Los Angeles, California",
+  "description": [
+    "Located within a medical office building at 12660 Riverside Drive, Suite 215 is a comprehensive healthcare tenant improvement designed around efficiency, durability and a calm, professional patient experience, bringing together reception and administrative functions, clinical work areas, exam and consultation rooms, support spaces and accessible facilities within a clearly organized plan.",
+    "A warm, honey-toned wood palette gives the interior its defining character, with custom reception and clinical workstations expressed through long horizontal lines and finely coordinated cabinetry. Black-framed interior glazing and clerestory windows allow borrowed light to move between rooms while maintaining privacy where required. Our work helped establish the architectural framework behind the finished environment, including light-gauge metal framing, drywall assemblies, insulation, suspended acoustic ceilings, taping and finishing."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential Healthcare Client"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS"
+    },
+    {
+      "label": "Location",
+      "value": "12660 Riverside Drive, Suite 215, Los Angeles, CA"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 7,500 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare tenant improvement & medical office buildout"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+  "photos": [
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-03.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-04.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-05.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-06.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-07.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-08.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-09.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-10.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-11.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-12.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-13.webp",
+    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-14.webp"
+  ],
+  "listing": {
+    "address": "Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 7,500-square-foot medical office buildout with warm honey-toned millwork, black-framed interior glazing and daylit exam rooms.",
+    "size": "small",
+    "photo": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+    "hoverPhoto": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+    "address": "Los Angeles, CA",
+    "summary": "Medical office buildout — honey-toned millwork & privacy glazing."
+  }
+}

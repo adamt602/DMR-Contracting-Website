@@ -1,0 +1,70 @@
+{
+  "order": 11,
+  "name": "MINK Advanced Imaging — Admiralty Way",
+  "category": "Healthcare · Diagnostic Imaging · Tenant Improvement · Specialized Construction",
+  "address": "4640 Admiralty Way, Suite 100, Marina del Rey, California 90292",
+  "description": [
+    "An approximately 12,000-square-foot diagnostic facility within Marina Towers in Marina del Rey, bringing advanced medical technology into an environment defined by warmth, sophistication and patient comfort. The center provides a comprehensive range of imaging services through Cedars-Sinai partner RadNet, avoiding the sterile character often associated with diagnostic medicine in favor of a rich palette of walnut, stone, aubergine, navy and sea-glass green.",
+    "At the center of the lobby, the reception desk is framed by a substantial architectural portal clad in richly grained wood, with an overhead ceiling feature finished in warm bronze-brown and illuminated by a constellation of pendant lights. The staff lounge pairs full-height walnut cabinetry with brushed brass hardware and an oversized island, while clinical circulation introduces deep plum and navy wall finishes. Working under general contractor TIS Construction Services, our team completed the interior metal-stud framing, drywall installation, insulation, taping and finishing throughout the reception, staff lounge, patient corridors, preparation spaces and diagnostic rooms."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai / RadNet"
+    },
+    {
+      "label": "Facility",
+      "value": "MINK Advanced Imaging — Admiralty Way"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Marina del Rey, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 12,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare tenant improvement"
+    },
+    {
+      "label": "Facility Type",
+      "value": "Diagnostic imaging center"
+    },
+    {
+      "label": "Imaging Services",
+      "value": "CT, MRI, Ultrasound, X-ray, Mammography, DEXA"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+  "photos": [
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-02.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-03.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-04.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-05.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-06.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-07.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-08.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-09.jpg",
+    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-10.jpg"
+  ],
+  "listing": {
+    "address": "4640 Admiralty Way, Suite 100, Marina del Rey, CA 90292",
+    "category": "Healthcare",
+    "description": "A 12,000-square-foot diagnostic imaging center for Cedars-Sinai partner RadNet, pairing CT, MRI and X-ray suites with a warm, hospitality-inspired reception and staff lounge.",
+    "size": "small",
+    "photo": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-02.jpg"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+    "address": "4640 Admiralty Way, Suite 100, Marina del Rey, CA 90292",
+    "summary": "Diagnostic imaging center — CT, MRI, X-ray & warm hospitality interior."
+  }
+}

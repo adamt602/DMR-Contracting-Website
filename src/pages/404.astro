@@ -1,0 +1,31 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import PageHeader from '../components/ui/PageHeader.astro';
+import ButtonLink from '../components/ui/ButtonLink.astro';
+---
+
+<BaseLayout
+  title="Page Not Found | DMR Contracting Inc."
+  description="The page you were looking for could not be found."
+  noindex
+>
+  <PageHeader
+    eyebrow="404"
+    title="Page not found."
+    intro="The page you were looking for may have moved or no longer exists."
+  />
+  <div class="actions">
+    <ButtonLink href="/">Back to Home</ButtonLink>
+    <ButtonLink href="/projects">View Projects</ButtonLink>
+  </div>
+</BaseLayout>
+
+<style>
+  .actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px;
+    justify-content: center;
+    padding: 0 var(--gutter) 160px;
+  }
+</style>

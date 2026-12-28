@@ -1,0 +1,61 @@
+{
+  "order": 16,
+  "name": "City of Hope Glendora Medical Suites",
+  "category": "Healthcare · Oncology · Medical Office · Tenant Improvement",
+  "address": "412 West Carroll Avenue, Suite 200, Glendora, CA 91741",
+  "description": [
+    "An approximately 12,000-square-foot outpatient medical suite bringing specialized cancer care and innovative treatment closer to patients throughout the San Gabriel Valley, accommodating a broad clinical program that includes hematology, medical oncology, surgical specialties, consultation services and diagnostic procedures within an efficient, approachable environment.",
+    "The interior is organized around a generous shared reception and waiting room, anchored by a long, rhythmically divided check-in counter in dark walnut grain beneath a crisp white ceiling plane. Bright citron-yellow upholstery brings moments of optimism to the waiting room, contrasting against patterned carpeting and natural wood chair frames. Our team constructed the architectural framework that allows the facility to operate with precision, including metal stud framing, drywall installation, insulation, taping and finishing across the reception area, clinical rooms, support spaces and circulation paths."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "City of Hope"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Glendora, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 12,000 sq ft"
+    },
+    {
+      "label": "Clinical Services",
+      "value": "Hematology, oncology, urology, colorectal & hepatobiliary surgery"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare TI — outpatient oncology & specialty suites"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Framing, drywall, insulation, taping & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+  "photos": [
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-03.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-04.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-05.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-06.webp",
+    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-07.webp"
+  ],
+  "listing": {
+    "category": "Healthcare",
+    "description": "A 12,000-square-foot outpatient oncology suite with a walnut-clad reception counter, citron-yellow accents and daylit exam rooms.",
+    "size": "small",
+    "photo": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+    "hoverPhoto": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+    "summary": "Oncology suite — walnut reception counter & citron-yellow accents."
+  }
+}

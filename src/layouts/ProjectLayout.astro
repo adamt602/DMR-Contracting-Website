@@ -1,0 +1,318 @@
+---
+import { Image } from 'astro:assets';
+import BaseLayout from './BaseLayout.astro';
+import ProjectPhotoTile from '../components/projects/ProjectPhotoTile.astro';
+import ButtonLink from '../components/ui/ButtonLink.astro';
+import Lightbox from '../components/ui/Lightbox.astro';
+import PhotoColumns from '../components/ui/PhotoColumns.astro';
+import { hero } from '../lib/images';
+import type { Project } from '../lib/projects';
+
+interface Props {
+  project: Project;
+}
+
+const { project } = Astro.props;
+const [lead, ...paragraphs] = project.description;
+
+function summarize(text: string, maxLength = 160) {
+  if (text.length <= maxLength) return text;
+  return `${text.slice(0, text.lastIndexOf(' ', maxLength - 1)).replace(/[\s,;:—–-]+$/, '')}…`;
+}
+---
+
+<BaseLayout
+  title={`${project.name} | DMR Contracting Inc.`}
+  description={summarize(lead)}
+  image={project.heroPhoto}
+>
+  <div class="progress" data-scroll-progress></div>
+
+  <section class="hero">
+    <div class="hero-photo" data-parallax>
+      <Image
+        {...hero}
+        src={project.heroPhoto}
+        alt=""
+        class="cover-image"
+        loading="eager"
+        fetchpriority="high"
+      />
+    </div>
+    <div class="hero-text">
+      <a class="back" href="/projects">
+        ← All Projects
+      </a>
+      <p class="category">{project.category}</p>
+      <h1>{project.name}</h1>
+      <p class="address">{project.address}</p>
+      <p class="scroll-hint">Scroll to explore</p>
+    </div>
+  </section>
+
+  <section class="overview" data-overview>
+    <div>
+      <h2>Overview</h2>
+      <p class="lead">{lead}</p>
+      {paragraphs.map((paragraph) => (
+        <p class="paragraph">{paragraph}</p>
+      ))}
+    </div>
+    <dl>
+      {project.details.map(({ label, value }) => (
+        <div>
+          <dt>{label}</dt>
+          <dd>{value}</dd>
+        </div>
+      ))}
+    </dl>
+  </section>
+
+  <section class="photos" aria-label="Project photos">
+    <PhotoColumns columns={2}>
+      {project.photos.map((photo, index) => (
+        <ProjectPhotoTile photo={photo} alt={`${project.name} detail ${index + 1}`} />
+      ))}
+    </PhotoColumns>
+    <Lightbox />
+  </section>
+
+  <div class="back-to-projects">
+    <ButtonLink href="/projects">← Back to All Projects</ButtonLink>
+  </div>
+</BaseLayout>
+
+<script>
+  import '../scripts/project-page';
+</script>
+
+<style>
+  .progress {
+    position: fixed;
+    top: 0;
+    left: 0;
+    z-index: 150;
+    width: 0;
+    height: 3px;
+    background: var(--color-accent);
+    transition: width 0.1s linear;
+  }
+
+  .hero {
+    position: relative;
+    height: 82vh;
+    min-height: 520px;
+    overflow: hidden;
+  }
+
+  /* Taller than the hero so the parallax movement never shows an edge. */
+  .hero-photo {
+    position: absolute;
+    inset: -10% 0;
+    will-change: transform;
+  }
+
+  .hero-photo::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      180deg,
+      oklch(0.06 0.005 250 / 0.55) 0%,
+      oklch(0.08 0.005 250 / 0.15) 45%,
+      oklch(var(--shade) / 0.9) 100%
+    );
+  }
+
+  .hero-text {
+    position: relative;
+    z-index: 1;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    box-sizing: border-box;
+    height: 100%;
+    max-width: calc(var(--content-width) + 2 * var(--gutter));
+    margin: 0 auto;
+    padding: 0 var(--gutter);
+  }
+
+  .back {
+    width: fit-content;
+    margin-bottom: 24px;
+    color: oklch(0.85 0.02 90);
+    font-size: 13px;
+    font-weight: 500;
+    text-decoration: none;
+  }
+
+  .back:hover {
+    color: var(--color-paper);
+  }
+
+  .category {
+    margin-bottom: 14px;
+    color: var(--color-accent-on-photo);
+    font-size: 13px;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+    animation: fade-up 0.7s ease 0.1s both;
+  }
+
+  h1 {
+    color: var(--color-paper);
+    font-size: clamp(34px, 5.5vw, 64px);
+    font-weight: 600;
+    letter-spacing: -0.02em;
+    line-height: 1.05;
+    animation: fade-up 0.8s var(--ease-out) 0.2s both;
+  }
+
+  .address {
+    margin-top: 14px;
+    color: oklch(0.88 0.01 90 / 0.85);
+    font-size: 15px;
+    animation: fade-up 0.8s ease 0.28s both;
+  }
+
+  .scroll-hint {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    margin-top: 26px;
+    color: oklch(0.85 0.02 90 / 0.8);
+    font-size: 11.5px;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    animation: fade-up 0.8s ease 0.35s both;
+  }
+
+  .scroll-hint::before {
+    content: '';
+    width: 1px;
+    height: 26px;
+    background: oklch(0.92 0.006 80 / 0.5);
+    animation: scroll-line 2.2s ease-in-out infinite;
+  }
+
+  @keyframes scroll-line {
+    0%,
+    100% {
+      opacity: 0.3;
+      transform: scaleY(0.6);
+    }
+
+    50% {
+      opacity: 1;
+      transform: scaleY(1);
+    }
+  }
+
+  .overview {
+    display: grid;
+    grid-template-columns: 1.3fr 1fr;
+    gap: 64px;
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 80px var(--gutter) 40px;
+    transition:
+      opacity 0.8s ease,
+      transform 0.8s ease;
+  }
+
+  @media (scripting: enabled) {
+    .overview:not(.is-visible) {
+      opacity: 0;
+      transform: translateY(24px);
+    }
+  }
+
+  h2 {
+    margin-bottom: 16px;
+    color: var(--color-accent);
+    font-size: 12.5px;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+  }
+
+  .lead {
+    max-width: 640px;
+    color: oklch(0.25 0.005 250);
+    font-size: 20px;
+    letter-spacing: -0.005em;
+    line-height: 1.65;
+  }
+
+  .paragraph {
+    max-width: 640px;
+    margin-top: 20px;
+    color: oklch(0.4 0.005 250);
+    font-size: 16px;
+    line-height: 1.7;
+  }
+
+  dl {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2px;
+    align-content: start;
+    height: fit-content;
+    overflow: hidden;
+    border-radius: 16px;
+    background: oklch(0.9 0.003 90);
+  }
+
+  dl div {
+    padding: 22px 20px;
+    background: var(--color-white);
+    transition: background 0.3s ease;
+  }
+
+  dl div:hover {
+    background: oklch(0.97 0.005 90);
+  }
+
+  dt {
+    margin-bottom: 6px;
+    color: var(--color-text-faint);
+    font-size: 10.5px;
+    font-weight: 600;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  dd {
+    font-size: 14.5px;
+    font-weight: 600;
+    line-height: 1.4;
+  }
+
+  .photos {
+    --lightbox-blur: 6px;
+
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 32px var(--gutter) 140px;
+  }
+
+  .back-to-projects {
+    --button-padding-x: 30px;
+
+    display: flex;
+    justify-content: center;
+    padding: 0 var(--gutter) 100px;
+  }
+
+  .back-to-projects :global(a) {
+    font-size: 13.5px;
+    letter-spacing: 0.03em;
+  }
+
+  @media (max-width: 880px) {
+    .overview {
+      grid-template-columns: 1fr;
+    }
+  }
+</style>

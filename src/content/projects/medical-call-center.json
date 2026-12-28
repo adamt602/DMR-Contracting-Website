@@ -1,0 +1,60 @@
+{
+  "order": 29,
+  "name": "Medical Call Center",
+  "category": "Healthcare · Medical Call Center · Workplace Buildout · Tenant Improvement",
+  "address": "6500 Wilshire Boulevard, Los Angeles, California 90048",
+  "description": [
+    "Located within the 6500 Wilshire office tower, this medical call center transforms a high-rise workplace into a bright, contemporary environment designed around collaboration, focused work, and large-scale administrative operations. The project combines expansive open-office areas with enclosed offices, conference rooms, meeting spaces, employee support areas, and a generous break room, unified by a restrained architectural palette and abundant natural light.",
+    "The open workplace takes advantage of the building's elevated position and broad perimeter windows, with rows of streamlined workstations and glass-partitioned offices carrying daylight deep into the floor plate. Conference spaces introduce layered drywall ceiling compositions with recessed fields and sculptural pendant fixtures, while the employee break room shifts to a warmer palette of light wood cabinetry and stainless appliances overlooking the city."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "6500 Wilshire Boulevard, Los Angeles, CA 90048"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 19,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Medical call center / healthcare workplace tenant improvement"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
+  "photos": [
+    "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-02.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-03.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-04.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-05.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-06.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-07.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-08.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-09.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-10.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-11.webp",
+    "../../assets/images/projects/medical-call-center/medical-call-center-12.webp"
+  ],
+  "listing": {
+    "address": "6500 Wilshire Boulevard, Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 19,000-square-foot high-rise workplace buildout for Cedars-Sinai with open call-center workstations, glass-front offices and a layered conference-room ceiling with sculptural pendants.",
+    "size": "large",
+    "photo": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
+    "hoverPhoto": "../../assets/images/projects/medical-call-center/medical-call-center-07.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
+    "address": "6500 Wilshire Boulevard, Los Angeles, CA",
+    "summary": "High-rise workplace buildout — open call center & layered conference ceilings."
+  }
+}

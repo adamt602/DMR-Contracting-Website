@@ -1,0 +1,63 @@
+{
+  "order": 1,
+  "name": "David Zwirner Los Angeles",
+  "category": "Arts & Culture · Gallery · Adaptive Reuse · Ground-Up Construction",
+  "address": "606 N. Western Avenue, Los Angeles, CA 90004",
+  "description": [
+    "Designed by Selldorf Architects with Twinsteps as Architect of Record, David Zwirner Los Angeles is a 14,000-square-foot flagship gallery in Melrose Hill spanning three stories, with six exhibition and viewing rooms, offices, two kitchen commissaries and a rooftop entertaining area. A 12-foot mahogany and low-iron glass storefront — anchored by a nearly two-ton engineered sliding door for large-scale artwork — brings warmth to the gallery’s minimal white architecture."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "David Zwirner"
+    },
+    {
+      "label": "Design Architect",
+      "value": "Selldorf Architects"
+    },
+    {
+      "label": "Architect of Record",
+      "value": "Twinsteps"
+    },
+    {
+      "label": "Location",
+      "value": "Los Angeles, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "14,000 sq ft / 3 stories"
+    },
+    {
+      "label": "Project Type",
+      "value": "Adaptive reuse & ground-up construction"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg",
+  "photos": [
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior.jpg",
+    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior.jpg"
+  ],
+  "listing": {
+    "category": "Art Gallery",
+    "description": "Ground-up construction of a three-story, 14,000-square-foot flagship art gallery in Melrose Hill, with exhibition rooms, private offices, and a monumental mahogany-and-glass entrance.",
+    "size": "large",
+    "photo": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide.jpg",
+    "hoverPhoto": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg"
+  },
+  "featured": {
+    "order": 1,
+    "category": "Ground-Up Construction / Art Gallery",
+    "description": "Ground-up construction of a three-story, 14,000-square-foot flagship art gallery in Melrose Hill, with six exhibition and viewing rooms, private offices, two kitchen commissaries, a rooftop entertaining area, and a monumental mahogany-and-glass entrance with an engineered sliding door for large-scale artwork installations."
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior.jpg",
+    "summary": "Gallery build-out — adaptive reuse & ground-up construction in Melrose Hill."
+  }
+}

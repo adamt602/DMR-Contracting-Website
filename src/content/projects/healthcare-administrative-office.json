@@ -1,0 +1,55 @@
+{
+  "order": 30,
+  "name": "Healthcare Administrative Office",
+  "category": "Healthcare · Administrative Office · Workplace Buildout · Tenant Improvement",
+  "address": "Southern California",
+  "description": [
+    "This contemporary healthcare workplace brings together private offices, conference rooms, reception functions, collaborative spaces, and employee amenities within a bright, carefully composed interior. The design uses a predominantly white architectural palette as a backdrop for layered blue accents, transparent glass partitions, warm wood tones, and abundant natural light.",
+    "Deep blue lounge seating and a softly illuminated blue feature wall anchor the reception area, while black-framed glazing with abstract blue privacy graphics carries a strong architectural rhythm through the corridors. Private offices along the building perimeter take advantage of expansive windows and long-distance views, and the employee break room shifts to a warmer, more casual palette of light wood cabinetry, pale blue seating, and a textured feature wall."
+  ],
+  "details": [
+    {
+      "label": "Location",
+      "value": "Southern California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 9,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare administrative office / workplace tenant improvement"
+    },
+    {
+      "label": "Featured Spaces",
+      "value": "Reception, glass-front offices, conference rooms, break room"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Metal framing, drywall, T-bar & drywall ceilings, taping & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+  "photos": [
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-02.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-03.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-04.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-05.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-06.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-07.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-08.webp",
+    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-09.webp"
+  ],
+  "listing": {
+    "category": "Healthcare",
+    "description": "A 9,000-square-foot healthcare workplace buildout with blue lounge reception seating, black-framed glazing with abstract privacy graphics and a warm-toned employee break room.",
+    "size": "small",
+    "photo": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+    "hoverPhoto": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-07.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+    "summary": "Healthcare workplace — blue lounge reception & glazed corridors."
+  }
+}

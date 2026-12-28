@@ -1,0 +1,58 @@
+{
+  "order": 17,
+  "name": "West Beverly Boulevard Medical Suite",
+  "category": "Healthcare · Diagnostic Imaging · Medical Office · Tenant Improvement",
+  "address": "West Beverly Boulevard, Los Angeles, California",
+  "description": [
+    "An approximately 3,000-square-foot diagnostic healthcare environment designed around the exacting technical requirements of modern medical imaging, bringing together a digital radiography room, equipment control and review area, patient exam space and accessible support facilities within a clean, carefully coordinated interior.",
+    "At the center of the project is a dedicated radiography suite organized around a ceiling-suspended digital X-ray system, with a large interior observation window connecting the imaging room to the adjacent control area. Soft ivory walls and muted gray protection panels wrap the space in a restrained two-tone composition, while warm wood-look flooring introduces a more residential texture beneath the clinical equipment. Our work provided the architectural foundation through metal stud framing, drywall installation, insulation, taping and precision finishing, with detailed coordination around the overhead rail system, equipment clearances and observation window."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential medical provider"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "West Beverly Boulevard, Los Angeles, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 3,000 sq ft"
+    },
+    {
+      "label": "Program",
+      "value": "Radiography room, control area, exam room, restroom"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare TI — diagnostic imaging suite"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+  "photos": [
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02.webp",
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-03.webp",
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-04.webp",
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-05.webp",
+    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-06.webp"
+  ],
+  "listing": {
+    "address": "West Beverly Boulevard, Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 3,000-square-foot diagnostic imaging suite built around a ceiling-suspended digital X-ray system with a spa-like accessible restroom.",
+    "size": "small",
+    "photo": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+    "hoverPhoto": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+    "address": "West Beverly Boulevard, Los Angeles, CA",
+    "summary": "Diagnostic imaging suite — digital radiography & spa-like restroom."
+  }
+}

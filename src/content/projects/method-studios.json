@@ -1,0 +1,57 @@
+{
+  "order": 5,
+  "name": "Company 3 / Method Studios",
+  "category": "Creative Workplace · Adaptive Reuse · Media & Entertainment",
+  "address": "3401 Exposition Boulevard, Santa Monica, CA 90404",
+  "description": [
+    "Working with BOTO Design Architecture, the adaptive reuse of a 63,370-square-foot Santa Monica warehouse into a post-production campus for Company 3 and Method Studios. Exposed timber, masonry and steel remain visible throughout, framing a new second-floor mezzanine, five screening theaters, color and effects suites, a commercial kitchen and commissary, and hospitality-inspired lounges built around a suspended fireplace — technical infrastructure sized for roughly 350 people."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Hudson Pacific Properties, Inc."
+    },
+    {
+      "label": "Architect",
+      "value": "BOTO Design Architecture"
+    },
+    {
+      "label": "Location",
+      "value": "Santa Monica, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "63,370 sq ft"
+    },
+    {
+      "label": "Program",
+      "value": "Five screening theaters, color & effects bays, mezzanine, commissary"
+    },
+    {
+      "label": "Project Type",
+      "value": "Adaptive reuse & creative workplace"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/method-studios/method-studios-01.jpg",
+  "photos": [
+    "../../assets/images/projects/method-studios/method-studios-01.jpg",
+    "../../assets/images/projects/method-studios/method-studios-02-office.jpg",
+    "../../assets/images/projects/method-studios/method-studios-03-kitchen-lounge.jpg",
+    "../../assets/images/projects/method-studios/method-studios-04-lounge.jpg",
+    "../../assets/images/projects/method-studios/method-studios-05-lobby.jpg",
+    "../../assets/images/projects/method-studios/method-studios-06-screening-room.jpg"
+  ],
+  "listing": {
+    "name": "Method Studios",
+    "category": "Creative Office",
+    "description": "Adaptive reuse of an existing warehouse into a state-of-the-art post-production and visual-effects facility.",
+    "size": "small",
+    "photo": "../../assets/images/projects/method-studios/method-studios-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/method-studios/method-studios-06-screening-room.jpg"
+  },
+  "featured": {
+    "order": 5,
+    "category": "Adaptive Reuse / Creative Production Studio",
+    "description": "Adaptive reuse of an existing warehouse into a state-of-the-art post-production and visual-effects facility, with a new second-floor mezzanine, screening theaters, color and effects bays, a commercial kitchen and commissary, and an IT room supporting 350 people."
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "order": 19,
+  "name": "Admiralty Way — Ninth Floor",
+  "category": "Healthcare · Administration · Education & Training · High-Rise Tenant Improvement",
+  "address": "Admiralty Way, Marina del Rey, California",
+  "description": [
+    "Elevated above Marina del Rey, the Admiralty Way Ninth Floor project is an approximately 18,000-square-foot healthcare, administrative and education buildout shaped around flexibility, natural light and expansive coastal views, bringing together reception and waiting areas, private offices, collaborative workspaces, a large training room, staff amenities and support functions.",
+    "The arrival experience is defined by a sculptural white reception desk set beneath a dramatic black linear ceiling, with integrated bands of light extending through the dark slatted plane. A large multipurpose training room anchors the educational component of the project, with long mobile tables and flexible seating allowing the room to transition between classroom instruction and group meetings. Our work included the metal stud framing, drywall systems, insulation, taping and finishing that established the project’s architectural form, with close coordination around extensive interior glazing, millwork and ceiling transitions."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential Healthcare Organization"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Marina del Rey, California"
+    },
+    {
+      "label": "Floor",
+      "value": "Ninth Floor"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 18,000 sq ft"
+    },
+    {
+      "label": "Program",
+      "value": "Reception, offices, training room, breakroom, workspace"
+    },
+    {
+      "label": "Project Type",
+      "value": "High-rise healthcare, admin & education TI"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+  "photos": [
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-03.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-04.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-05.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-06.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-07.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-08.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-09.webp",
+    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-10.webp"
+  ],
+  "listing": {
+    "address": "Admiralty Way, Marina del Rey, CA",
+    "category": "Healthcare",
+    "description": "An 18,000-square-foot healthcare, administrative and education buildout with a sculptural black-slat reception ceiling, a large training room and sweeping marina views.",
+    "size": "large",
+    "photo": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+    "hoverPhoto": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+    "address": "Admiralty Way, Marina del Rey, CA",
+    "summary": "High-rise healthcare & education buildout — black-slat reception ceiling."
+  }
+}

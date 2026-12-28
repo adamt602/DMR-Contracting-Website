@@ -1,0 +1,60 @@
+{
+  "order": 15,
+  "name": "Cedars-Sinai California Heart Center",
+  "category": "Healthcare · Cardiology · Medical Office · Tenant Improvement",
+  "address": "8670 Wilshire Boulevard, Beverly Hills, CA 90211",
+  "description": [
+    "An approximately 23,000-square-foot outpatient cardiovascular facility created as a sophisticated, patient-centered setting for advanced heart care, bringing together reception and information stations, patient waiting areas, clinical work zones, consultation spaces, exam rooms, staff support areas and specialized cardiovascular testing environments.",
+    "A luminous golden feature wall layered with translucent botanical imagery becomes the interior’s defining visual moment, while a teal botanical mural and finely etched glass partitions continue the biophilic narrative elsewhere. Curved information desks in pale oak and white solid surface guide movement through the facility with understated elegance. Our work helped establish the architectural framework behind these environments through detailed metal stud framing, drywall construction, insulation, taping and precision finishing, with careful coordination around curved partitions, framed openings, soffits and specialty glazing."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai / California Heart Center"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Beverly Hills, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 23,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare TI — outpatient cardiovascular center"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Framing, drywall, insulation, taping & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-03.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-05.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-06.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-07.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-08.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-09.webp",
+    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-10.webp"
+  ],
+  "listing": {
+    "category": "Healthcare",
+    "description": "A 23,000-square-foot outpatient cardiovascular facility with a luminous golden botanical feature wall, curved information desks and etched glass partitions.",
+    "size": "large",
+    "photo": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+    "summary": "Cardiovascular center — golden botanical wall & curved reception."
+  }
+}

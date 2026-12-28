@@ -1,0 +1,70 @@
+{
+  "order": 7,
+  "name": "Cedars-Sinai Primary Care — Tarzana",
+  "category": "Healthcare · Medical Office · Tenant Improvement · Contemporary Interior",
+  "address": "18133 Ventura Boulevard, Suite 405, Tarzana, California 91356",
+  "description": [
+    "An approximately 18,000-square-foot healthcare environment that replaces the conventional clinical aesthetic with the warmth and refinement of a contemporary hospitality interior — expressive architectural forms, a rich material palette and carefully composed lighting create an atmosphere that feels calm, welcoming and distinctly elevated.",
+    "The arrival experience is anchored by a sculptural reception wrapped in warm wood tones and rhythmic vertical slats, with sweeping wood-clad portals and a procession of luminous circular fixtures overhead. Beyond reception, long clinical corridors are organized by repeating arched openings, illuminated niches and precise ceiling transitions that create a graceful, orderly circulation between patient rooms, staff areas and administrative workspaces. Working under general contractor TIS Construction Services, our team completed the interior metal-stud framing, drywall installation, insulation, taping and finishing that brought these curved openings, sculptural niches, corridor walls and ceiling transitions to life."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Tarzana, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 18,000 sq ft"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Framing, drywall, insulation, taping & finishing"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare tenant improvement"
+    },
+    {
+      "label": "Facility Type",
+      "value": "Primary-care & internal-medicine offices"
+    },
+    {
+      "label": "Service Area",
+      "value": "Tarzana & San Fernando Valley"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-03.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-04.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-05.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-06.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-07.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-08.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-09.jpg",
+    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-10.webp"
+  ],
+  "listing": {
+    "address": "18133 Ventura Boulevard, Suite 405, Tarzana, CA 91356",
+    "category": "Healthcare",
+    "description": "An approximately 18,000-square-foot healthcare tenant improvement bringing primary-care and internal-medicine services into a modern clinical environment, with metal framing, drywall, insulation, taping and finishing.",
+    "size": "small",
+    "photo": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02.jpg"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+    "address": "18133 Ventura Boulevard, Suite 405, Tarzana, CA 91356",
+    "summary": "Medical-office tenant improvement — framing, drywall & finishing."
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "order": 3,
+  "name": "Warby Parker Venice",
+  "category": "Retail Build-Out",
+  "address": "1422 Abbot Kinney Blvd, Venice, CA 90291",
+  "description": [
+    "Build-out of Warby Parker’s first stand-alone West Coast store, a 2,700-square-foot two-story shop on Abbot Kinney designed with BAM Architects. Herringbone oak flooring, fluted-wood millwork and full-height mirrored display walls carry a light, bookish retail interior, while the street-level exterior was framed and finished to receive a mural by artist Geoff McFetridge."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Warby Parker"
+    },
+    {
+      "label": "Architect",
+      "value": "BAM Architects"
+    },
+    {
+      "label": "Location",
+      "value": "Venice, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "2,700 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Retail build-out"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg",
+  "photos": [
+    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg",
+    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-02.jpg",
+    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-03.jpg"
+  ],
+  "listing": {
+    "name": "Warby Parker Abbot Kinney",
+    "address": "1422 Abbot Kinney Boulevard, Los Angeles, CA 90291",
+    "category": "Retail",
+    "description": "Retail build-out transforming an Abbot Kinney storefront into Warby Parker’s first stand-alone West Coast location.",
+    "size": "small",
+    "photo": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-02.jpg",
+    "hoverPhoto": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg"
+  },
+  "featured": {
+    "order": 3,
+    "category": "Retail Build-Out",
+    "description": "Retail build-out transforming an Abbot Kinney storefront into Warby Parker’s first stand-alone West Coast location — a 2,700-square-foot store combining a clean, modern retail environment with a custom exterior façade showcasing a mural by Los Angeles artist Geoff McFetridge."
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-03.jpg",
+    "summary": "Retail build-out on Abbot Kinney — a two-story flagship shop."
+  }
+}

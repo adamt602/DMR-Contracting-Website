@@ -1,0 +1,69 @@
+{
+  "order": 9,
+  "name": "Cedars-Sinai Marina Towers — 5th Floor",
+  "category": "Healthcare · Medical Office · Full-Floor Build-Out · Contemporary Interior",
+  "address": "4676 Admiralty Way, Marina del Rey, California 90292",
+  "description": [
+    "An approximately 25,000-square-foot outpatient medical build-out overlooking the harbor in Marina del Rey. Designed by Perkins&Will and constructed by TIS Construction Services, the facility offers a sophisticated interpretation of contemporary healthcare, combining clinical performance with the character and warmth of an elevated hospitality environment.",
+    "A series of marble-patterned reception stations wrapped in softly grained wood forms a sculptural focal point, framed above by a dramatic constellation of amber glass globes. The palette draws inspiration from the waterfront setting — deep navy surfaces recall the harbor beyond the windows, while pale oak and burgundy upholstery add richness. Working under general contractor TIS Construction Services, our team completed the interior metal-stud framing, drywall installation, insulation, taping and finishing that formed the project’s curved soffits, illuminated ceiling features, reception architecture, clinical partitions, corridors, patient rooms and staff spaces."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai Health System"
+    },
+    {
+      "label": "Design Architect",
+      "value": "Perkins&Will"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Marina del Rey, California"
+    },
+    {
+      "label": "Floor",
+      "value": "Fifth Floor"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 25,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Full-floor healthcare tenant improvement"
+    },
+    {
+      "label": "Facility Type",
+      "value": "Outpatient medical offices"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-03.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-04.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-05.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-06.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-07.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-08.jpg",
+    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-09.jpg"
+  ],
+  "listing": {
+    "address": "4676 Admiralty Way, Marina del Rey, CA 90292",
+    "category": "Healthcare",
+    "description": "A 25,000-square-foot outpatient medical build-out overlooking the harbor, designed by Perkins&Will with sculptural reception, amber glass fixtures and a coastal-inspired material palette.",
+    "size": "large",
+    "photo": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02.jpg"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+    "address": "4676 Admiralty Way, Marina del Rey, CA 90292",
+    "summary": "Full-floor healthcare build-out overlooking the harbor."
+  }
+}

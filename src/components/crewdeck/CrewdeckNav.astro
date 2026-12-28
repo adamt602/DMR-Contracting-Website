@@ -1,0 +1,49 @@
+---
+import { crewdeckLinks } from '../../data/crewdeck';
+
+const links = [
+  { label: 'Overview', href: crewdeckLinks.overview },
+  { label: 'Privacy Policy', href: crewdeckLinks.privacy },
+  { label: 'Terms of Service', href: crewdeckLinks.terms },
+];
+const path = Astro.url.pathname.replace(/\.html$/, '');
+---
+
+<nav aria-label="DMR CrewDeck">
+  {links.map(({ label, href }) => (
+    <a href={href} aria-current={path === href ? 'page' : undefined}>
+      {label}
+    </a>
+  ))}
+</nav>
+
+<style>
+  nav {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+  }
+
+  a {
+    padding: 10px 20px;
+    border: 1px solid var(--color-border);
+    border-radius: 100px;
+    background: var(--color-white);
+    color: oklch(0.4 0.005 250);
+    font-size: 13px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: border-color 0.25s ease;
+  }
+
+  a:hover {
+    border-color: var(--color-ink);
+  }
+
+  a[aria-current] {
+    border-color: var(--color-ink);
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+</style>

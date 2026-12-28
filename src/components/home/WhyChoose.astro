@@ -1,0 +1,95 @@
+---
+import { Image } from 'astro:assets';
+import { photoColumns2 } from '../../lib/images';
+import { reasons } from '../../data/home';
+import lobby from '../../assets/images/gallery/the-june-hotel/the-june-hotel-01-lobby.jpg';
+---
+
+<section>
+  <div class="photo">
+    <Image
+      {...photoColumns2}
+      src={lobby}
+      alt="Finished hotel lobby"
+      class="cover-image"
+      sizes="(max-width: 880px) 1100px, 690px"
+    />
+  </div>
+  <div data-reveal>
+    <p class="eyebrow">Why Choose DMR</p>
+    <h2>Built for contractors who need it done right, on time.</h2>
+    <ul>
+      {reasons.map(({ title, description }) => (
+        <li>
+          <h3>{title}</h3>
+          <p>{description}</p>
+        </li>
+      ))}
+    </ul>
+  </div>
+</section>
+
+<style>
+  section {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 80px;
+    align-items: center;
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 160px var(--gutter);
+  }
+
+  .photo {
+    position: relative;
+    height: 520px;
+    overflow: hidden;
+    border-radius: 24px;
+  }
+
+  .eyebrow {
+    margin-bottom: 20px;
+  }
+
+  h2 {
+    margin-bottom: 40px;
+    font-size: clamp(28px, 3.5vw, 40px);
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    line-height: 1.15;
+  }
+
+  ul {
+    display: flex;
+    flex-direction: column;
+    gap: 28px;
+  }
+
+  li {
+    position: relative;
+    padding-left: 28px;
+  }
+
+  li::before {
+    content: '';
+    position: absolute;
+    top: 9px;
+    left: 0;
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: var(--color-accent);
+  }
+
+  h3 {
+    margin-bottom: 4px;
+    font-size: 17px;
+    font-weight: 700;
+  }
+
+  li p {
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.5;
+  }
+</style>

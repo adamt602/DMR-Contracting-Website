@@ -1,0 +1,65 @@
+{
+  "order": 12,
+  "name": "City of Hope Palmdale Urology Clinic",
+  "category": "Healthcare · Medical Office · Urology Clinic · Tenant Improvement",
+  "address": "38660 Medical Center Drive, Suite A380, Palmdale, California 93551",
+  "description": [
+    "Located on the third floor of an existing Palmdale medical building, the City of Hope Urology Clinic transforms a 5,700-square-foot first-generation shell into an efficient and thoughtfully composed environment for specialized patient care, bringing together examination and procedure rooms, patient seating areas, private offices, administrative workspaces, a staff lounge and essential clinical support spaces.",
+    "Sunlit treatment rooms are framed by soft sage walls, crisp white surfaces and streamlined wood-grain casework, with expansive windows introducing broad views across the Antelope Valley. At the center of the clinical workspace, a glass-enclosed staff station reads as a transparent pavilion grounded by dark wood cladding. Our scope included metal stud framing, drywall installation, insulation, taping and precision finishing throughout the exam rooms, procedure areas, offices, staff spaces and corridors, with careful execution at long sightlines, framed openings, soffits and transitions between drywall, glazing and millwork."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "City of Hope"
+    },
+    {
+      "label": "Architecture, Engineering & Interior Design",
+      "value": "Westgroup Designs"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Palmdale, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "5,700 sq ft — Third-floor build-out"
+    },
+    {
+      "label": "Facility Program",
+      "value": "Procedure & exam rooms, offices, staff lounge, clinical support"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare TI — first-generation shell build-out"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+  "photos": [
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-02.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-03.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-04.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-05.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-06.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-08.webp",
+    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-09.webp"
+  ],
+  "listing": {
+    "address": "38660 Medical Center Drive, Suite A380, Palmdale, CA 93551",
+    "category": "Healthcare",
+    "description": "A 5,700-square-foot urology clinic build-out on a first-generation shell floor, with sage-toned exam rooms, a glass-enclosed staff pavilion and sweeping Antelope Valley views.",
+    "size": "small",
+    "photo": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+    "hoverPhoto": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+    "address": "38660 Medical Center Drive, Suite A380, Palmdale, CA 93551",
+    "summary": "Urology clinic build-out — glass staff pavilion & valley views."
+  }
+}

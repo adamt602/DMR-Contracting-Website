@@ -1,0 +1,39 @@
+{
+  "order": 34,
+  "name": "The Hollywood Roosevelt",
+  "category": "Hotel Renovation / Historic Landmark",
+  "address": "7000 Hollywood Blvd, Los Angeles, CA 90028",
+  "description": [
+    "Ongoing renovation of guest rooms, suites, and cabana accommodations at the historic Hollywood Roosevelt Hotel — restoring the property’s Spanish Colonial Revival character while updating finishes, millwork, and bath detailing to a modern hospitality standard."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Hollywood Roosevelt Hotel"
+    },
+    {
+      "label": "Project Type",
+      "value": "Hotel Renovation"
+    },
+    {
+      "label": "Location",
+      "value": "Hollywood, California"
+    },
+    {
+      "label": "Scope",
+      "value": "Framing, drywall & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room.jpg",
+  "photos": [
+    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite.jpg",
+    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room.jpg",
+    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-03-cabana-suite.jpg",
+    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-04-towers.jpg",
+    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-05-tower-room.jpg"
+  ],
+  "galleryTile": {
+    "photo": "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite.jpg",
+    "summary": "Historic hotel renovation — guest rooms, suites & cabana accommodations."
+  }
+}

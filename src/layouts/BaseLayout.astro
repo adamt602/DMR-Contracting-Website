@@ -1,0 +1,81 @@
+---
+import type { ComponentProps } from 'astro/types';
+import '../styles/global.css';
+import Seo from '../components/layout/Seo.astro';
+import Header from '../components/layout/Header.astro';
+import Footer from '../components/layout/Footer.astro';
+import CursorFollower from '../components/layout/CursorFollower.astro';
+
+interface Props extends ComponentProps<typeof Seo> {
+  /** `overlay` is transparent on top of the home page hero. */
+  header?: 'solid' | 'overlay';
+  /** Shows the "Ready to start your next project?" banner above the footer. */
+  footerBanner?: boolean;
+  cursorFollower?: boolean;
+  /** How far `[data-magnetic]` buttons follow the pointer, as a fraction of the distance. */
+  magneticStrength?: number;
+  magneticScale?: number;
+}
+
+const {
+  header = 'solid',
+  footerBanner = true,
+  cursorFollower = true,
+  magneticStrength = 0.15,
+  magneticScale,
+  ...seo
+} = Astro.props;
+---
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <link rel="icon" href="/favicon.png" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#f9f8f6" />
+    <Seo {...seo} />
+  </head>
+  <body data-magnetic-strength={magneticStrength} data-magnetic-scale={magneticScale}>
+    <div class="page">
+      <a class="skip-link" href="#main">
+        Skip to content
+      </a>
+      {cursorFollower && <CursorFollower />}
+      <div class="page-transition" data-page-transition></div>
+      <Header variant={header} />
+      <main id="main" tabindex="-1">
+        <slot />
+      </main>
+      <Footer banner={footerBanner} />
+    </div>
+    <script>
+      import '../scripts/page-transition';
+      import '../scripts/pointer-effects';
+      import '../scripts/reveal';
+      import '../scripts/parallax';
+    </script>
+  </body>
+</html>
+
+<style>
+  main:focus {
+    outline: none;
+  }
+
+  .page-transition {
+    position: fixed;
+    inset: 0;
+    z-index: 500;
+    background: var(--color-paper);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.4s ease;
+  }
+
+  .page-transition.is-active {
+    opacity: 1;
+    pointer-events: auto;
+  }
+</style>

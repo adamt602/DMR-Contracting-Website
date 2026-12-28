@@ -1,0 +1,74 @@
+{
+  "order": 14,
+  "name": "Cedars-Sinai Tarzana Atrium",
+  "category": "Healthcare · Women’s Health · Multispecialty Care · Award-Winning Tenant Improvement",
+  "address": "5411 Etiwanda Avenue, Second Floor, Tarzana, California 91356",
+  "description": [
+    "An award-winning, 14,000-square-foot multispecialty medical office occupying the second floor of the Tarzana Medical Atrium, bringing three distinct healthcare practices together within a carefully organized environment centered on patient comfort, operational efficiency and collaboration between medical teams.",
+    "At reception, gently curved wood-grain desks introduce the project’s defining architectural language, framed by a luminous blue gradient feature wall behind the Cedars-Sinai identity. The adjoining waiting room continues this hospitality-inspired approach with a linear wood-slat ceiling canopy, while patient corridors are shaped by a procession of elegantly proportioned arched openings. Our scope included metal stud framing, drywall installation, insulation, taping and high-quality finishing throughout the reception, waiting areas, clinical rooms, offices and circulation spaces."
+  ],
+  "details": [
+    {
+      "label": "Award",
+      "value": "2023 Best Tenant Improvement — SFV Business Journal"
+    },
+    {
+      "label": "Client / Developer",
+      "value": "Cedars-Sinai Medical Center"
+    },
+    {
+      "label": "Design Architect",
+      "value": "Abramson Architects"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Construction Management",
+      "value": "Medical Asset Management"
+    },
+    {
+      "label": "Location",
+      "value": "Tarzana, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "14,000 sq ft — Second-floor tenant improvement"
+    },
+    {
+      "label": "Facility Program",
+      "value": "Three coordinated healthcare practices"
+    },
+    {
+      "label": "Project Type",
+      "value": "Multispecialty TI — women’s & specialty care"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-03.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-04.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-05.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-06.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-07.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-08.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-09.webp",
+    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-10.webp"
+  ],
+  "listing": {
+    "address": "5411 Etiwanda Avenue, Second Floor, Tarzana, CA 91356",
+    "category": "Healthcare",
+    "description": "An award-winning 14,000-square-foot multispecialty medical office with curved wood reception desks, a blue gradient feature wall and arched patient corridors.",
+    "size": "large",
+    "photo": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+    "address": "5411 Etiwanda Avenue, Second Floor, Tarzana, CA 91356",
+    "summary": "Award-winning multispecialty medical office — curved reception & arched corridors."
+  }
+}

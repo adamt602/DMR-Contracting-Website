@@ -1,0 +1,15 @@
+---
+import ProjectLayout from '../../layouts/ProjectLayout.astro';
+import { getProjects, type Project } from '../../lib/projects';
+
+export async function getStaticPaths() {
+  const projects = await getProjects();
+  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+}
+
+interface Props {
+  project: Project;
+}
+---
+
+<ProjectLayout project={Astro.props.project} />

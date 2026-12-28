@@ -1,0 +1,61 @@
+{
+  "order": 6,
+  "name": "1 Hotel West Hollywood",
+  "category": "Hotel Renovation · Rebranding · Sustainable Landscape",
+  "address": "8490 Sunset Boulevard, West Hollywood, CA 90069",
+  "description": [
+    "Renovation and rebranding of two existing ten-story towers into 1 Hotel West Hollywood, encompassing 283 guest rooms, corridors, elevator lobbies, the rooftop pool deck and extensive exterior landscaping, with interiors by Rios and AvroKO. Reclaimed timber and native plantings sourced in the spirit of the nearby Santa Monica Mountains carry the California landscape through the arrival courtyard, guest rooms and rooftop, blurring the line between the hotel’s interior and exterior."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Starwood Hotels"
+    },
+    {
+      "label": "Architect",
+      "value": "Rios / AvroKO NYC"
+    },
+    {
+      "label": "Location",
+      "value": "West Hollywood, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "259,201 sq ft"
+    },
+    {
+      "label": "Guest Rooms",
+      "value": "286 rooms"
+    },
+    {
+      "label": "Project Type",
+      "value": "Hotel renovation & rebranding"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+  "photos": [
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-02-landscaping-drone.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-03-front.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-04-landscaping.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-05-suite.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite.jpg",
+    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool.jpg"
+  ],
+  "listing": {
+    "category": "Hospitality",
+    "description": "Renovation and sustainable rebranding of two existing 10-story towers into a nature-inspired luxury hotel with 283 guest rooms.",
+    "size": "large",
+    "photo": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+    "hoverPhoto": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool.jpg"
+  },
+  "featured": {
+    "order": 6,
+    "category": "Hotel Renovation / Rebranding",
+    "description": "Renovation and sustainable rebranding of two existing 10-story towers into a nature-inspired luxury hotel, encompassing 283 guest rooms, corridors, elevator lobbies, the pool deck, and extensive exterior landscaping using reclaimed materials and native plants."
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+    "summary": "Hotel renovation & rebranding — guest towers, pool deck & landscape."
+  }
+}

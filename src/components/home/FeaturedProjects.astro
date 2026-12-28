@@ -1,0 +1,64 @@
+---
+import { getFeaturedProjectCards } from '../../lib/projects';
+import FeaturedProjectCard from '../projects/FeaturedProjectCard.astro';
+import ButtonLink from '../ui/ButtonLink.astro';
+
+const projects = await getFeaturedProjectCards();
+---
+
+<section id="projects">
+  <div class="heading">
+    <div>
+      <p class="eyebrow">Featured Work</p>
+      <h2 class="section-title">Commercial projects at every scale.</h2>
+    </div>
+    <p>From single-suite tenant improvements to multi-story ground-up builds.</p>
+  </div>
+  <div class="grid" data-reveal data-reveal-threshold="0.1">
+    {projects.map((project) => (
+      <FeaturedProjectCard project={project} />
+    ))}
+  </div>
+  <div class="action">
+    <ButtonLink href="/projects">View All Projects →</ButtonLink>
+  </div>
+</section>
+
+<style>
+  section {
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--gutter) 160px;
+  }
+
+  .heading {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 24px;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 56px;
+  }
+
+  h2 {
+    max-width: 600px;
+  }
+
+  .heading > p {
+    max-width: 380px;
+    color: var(--color-text-muted);
+    font-size: 16px;
+  }
+
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    gap: 32px;
+    perspective: 1200px;
+  }
+
+  .action {
+    margin-top: 56px;
+    text-align: center;
+  }
+</style>

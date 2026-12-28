@@ -1,0 +1,61 @@
+{
+  "order": 31,
+  "name": "Cedars-Sinai N. Robertson PACT 3",
+  "category": "Healthcare · Administrative Workplace · Office Buildout · Tenant Improvement",
+  "address": "116 N. Robertson Boulevard, Los Angeles, California 90048",
+  "description": [
+    "Cedars-Sinai’s N. Robertson PACT 3 project presents a highly refined workplace environment that blends contemporary healthcare administration with a warm, hospitality-influenced architectural character, and was recognized as a 2022 TOBY Award Winner. A dramatic wood-slat ceiling extends across the reception entry and continues vertically along the adjacent wall, creating a continuous architectural envelope around the waiting area.",
+    "Beyond reception, the workplace transitions into offices, meeting rooms, collaborative areas, and administrative workstations organized beneath expansive suspended T-bar acoustic ceilings, with clean white wall planes and black-framed glazing establishing an orderly framework. Employee amenity spaces introduce a more expressive vocabulary, including an exposed-concrete gathering area with circular pendant fixtures and a break room with a saturated blue tile backsplash."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Cedars-Sinai"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "116 N. Robertson Boulevard, Los Angeles, CA 90048"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 20,000 sq ft"
+    },
+    {
+      "label": "Recognition",
+      "value": "2022 TOBY Award Winner"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01.webp",
+  "photos": [
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-02.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-03.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-04.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-05.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-06.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-07.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-08.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-09.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-10.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-11.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-12.webp",
+    "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-13.webp"
+  ],
+  "listing": {
+    "address": "116 N. Robertson Boulevard, Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 20,000-square-foot, 2022 TOBY Award-winning healthcare workplace with a dramatic wood-slat reception ceiling, exposed-concrete gathering lounge and layered T-bar and drywall ceiling systems.",
+    "size": "large",
+    "photo": "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01.webp",
+    "hoverPhoto": "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-11.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01.webp",
+    "address": "116 N. Robertson Boulevard, Los Angeles, CA",
+    "summary": "2022 TOBY Award-winning workplace — wood-slat reception & concrete lounge."
+  }
+}

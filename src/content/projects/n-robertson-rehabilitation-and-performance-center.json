@@ -1,0 +1,58 @@
+{
+  "order": 13,
+  "name": "N. Robertson Rehabilitation & Performance Center",
+  "category": "Healthcare · Physical Therapy · Sports Performance · Tenant Improvement",
+  "address": "North Robertson Boulevard, Los Angeles, California",
+  "description": [
+    "An approximately 10,000-square-foot healthcare build-out created around movement, recovery and collaborative care, combining an expansive physical therapy and performance floor with clinical workstations, consultation and conference rooms, patient seating areas, staff support spaces and a fully equipped breakroom.",
+    "At the heart of the project, an open rehabilitation gym offers generous clear spans for strength training and equipment-based therapy, lit by a continuous wall of black-framed glazing with broad city views. A suspended wood acoustic canopy creates an architectural focal point above the central seating area, while soft blue lounge seating and powder-blue accent walls distinguish informal consultation and recovery zones. Our scope included metal stud framing, drywall, insulation, taping and precision finishing throughout the rehabilitation floor, meeting rooms, staff areas, circulation spaces and support rooms."
+  ],
+  "details": [
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "Los Angeles, California — North Robertson Boulevard"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 10,000 sq ft"
+    },
+    {
+      "label": "Facility Program",
+      "value": "Rehab gym, clinical workstations, conference room, staff kitchen"
+    },
+    {
+      "label": "Project Type",
+      "value": "Healthcare TI — physical therapy & performance facility"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01.webp",
+  "photos": [
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-02.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-03.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-04.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-05.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-06.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-07.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-08.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-09.webp",
+    "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-10.webp"
+  ],
+  "listing": {
+    "address": "North Robertson Boulevard, Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "A 10,000-square-foot physical therapy and performance build-out with an open rehab gym, suspended wood acoustic canopy and calming coastal-blue palette.",
+    "size": "small",
+    "photo": "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01.webp",
+    "hoverPhoto": "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-02.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01.webp",
+    "address": "North Robertson Boulevard, Los Angeles, CA",
+    "summary": "Physical therapy & performance center — open gym & wood acoustic canopy."
+  }
+}

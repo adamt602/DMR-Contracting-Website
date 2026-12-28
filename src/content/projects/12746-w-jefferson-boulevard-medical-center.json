@@ -1,0 +1,72 @@
+{
+  "order": 25,
+  "name": "12746 W. Jefferson Boulevard Medical Center",
+  "category": "Healthcare · Outpatient Clinic · Medical Office · Interior Build-Out",
+  "address": "12746 W. Jefferson Boulevard, Los Angeles, California",
+  "description": [
+    "Located along West Jefferson Boulevard in Los Angeles, this approximately 18,000-square-foot healthcare build-out brings clinical precision together with the warmth and character of a hospitality-inspired interior, including a welcoming reception and patient lounge, exam and treatment rooms, medical imaging, clinical support spaces, staff workstations, utility rooms and administrative areas.",
+    "The arrival experience is composed as a sequence of sculptural architectural moments: a reclaimed-wood feature wall introduces natural texture, while softly illuminated reception counters, pale oak wall panels and curving lounge furniture establish a calm, approachable atmosphere, with bold red, yellow and teal seating adding carefully controlled moments of color. Above the clinical workstations, an expressive suspended ceiling canopy combines undulating white baffles and linear illumination. Working under TIS, our team completed the light-gauge metal framing, drywall assemblies, insulation, acoustic ceilings, taping and finishing required to form the project’s clinical rooms, corridors, soffits, ceiling transitions and architectural features."
+  ],
+  "details": [
+    {
+      "label": "Client",
+      "value": "Confidential Healthcare Client"
+    },
+    {
+      "label": "General Contractor",
+      "value": "TIS"
+    },
+    {
+      "label": "Location",
+      "value": "Los Angeles, California"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 18,000 sq ft"
+    },
+    {
+      "label": "Featured Spaces",
+      "value": "Reception, exam rooms, radiography, staff areas"
+    },
+    {
+      "label": "Our Scope",
+      "value": "Framing, drywall, insulation, acoustic ceilings & finishing"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+  "photos": [
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-02.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-03.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-04.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-05.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-06.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-08.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-09.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-10.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-11.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-12.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-13.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-14.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-15.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-16.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-17.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-18.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-19.webp",
+    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-20.webp"
+  ],
+  "listing": {
+    "address": "Los Angeles, CA",
+    "category": "Healthcare",
+    "description": "An 18,000-square-foot outpatient clinic build-out with a reclaimed-wood feature wall, sculpted white lounge walls and a sculptural ceiling canopy.",
+    "size": "large",
+    "photo": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+    "hoverPhoto": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+    "address": "Los Angeles, CA",
+    "summary": "Outpatient clinic build-out — reclaimed-wood feature wall."
+  }
+}

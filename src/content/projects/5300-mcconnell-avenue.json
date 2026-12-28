@@ -1,0 +1,58 @@
+{
+  "order": 33,
+  "name": "5300 McConnell Avenue",
+  "category": "Creative Office · Workplace · Adaptive Reuse · Tenant Improvement",
+  "address": "5300 McConnell Avenue, Los Angeles, California 90066",
+  "description": [
+    "5300 McConnell Avenue is a large-scale creative office environment defined by exposed structure, expansive floor plates, and a distinctly industrial architectural character. The interior embraces the building’s original wood structure rather than concealing it, creating a workplace that feels open, warm, and architecturally expressive.",
+    "Heavy timber beams, exposed wood decking, visible mechanical ductwork, and suspended linear lighting remain fully expressed overhead, while large skylights break through the roof structure to introduce daylight into the center of the expansive floor plate. Against this backdrop, crisp white drywall walls and wrapped columns create a strong visual contrast, and a central amenity kitchen with ribbed cabinetry and black pendant fixtures gives the open plan a more intimate focal point."
+  ],
+  "details": [
+    {
+      "label": "General Contractor",
+      "value": "TIS Construction Services"
+    },
+    {
+      "label": "Location",
+      "value": "5300 McConnell Avenue, Los Angeles, CA 90066"
+    },
+    {
+      "label": "Project Size",
+      "value": "Approximately 33,000 sq ft"
+    },
+    {
+      "label": "Project Type",
+      "value": "Creative office / commercial tenant improvement"
+    },
+    {
+      "label": "Featured Spaces",
+      "value": "Open timber-frame floor, kitchen & amenity area, restrooms"
+    }
+  ],
+  "heroPhoto": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+  "photos": [
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-02.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-03.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-04.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-05.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-07.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-08.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-09.webp",
+    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-10.webp"
+  ],
+  "listing": {
+    "address": "Los Angeles, CA",
+    "category": "Creative Office",
+    "description": "A 33,000-square-foot adaptive-reuse creative office with exposed timber beams and ductwork, large roof skylights, polished concrete floors and a ribbed-cabinetry central kitchen.",
+    "size": "large",
+    "photo": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+    "hoverPhoto": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06.webp"
+  },
+  "galleryTile": {
+    "photo": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+    "address": "Los Angeles, CA",
+    "summary": "Adaptive-reuse creative office — exposed timber & rooftop skylights."
+  }
+}

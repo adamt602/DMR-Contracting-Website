@@ -1,0 +1,30 @@
+---
+/** Two stacked photos; the second fades in while the surrounding link is hovered or focused. */
+import type { ImageMetadata } from 'astro';
+import { Image } from 'astro:assets';
+import { projectCard, largeProjectCard } from '../../lib/images';
+
+interface Props {
+  photo: ImageMetadata;
+  hoverPhoto: ImageMetadata;
+  large?: boolean;
+}
+
+const { photo, hoverPhoto, large = false } = Astro.props;
+const settings = large ? largeProjectCard : projectCard;
+---
+
+<Image {...settings} src={photo} alt="" class="cover-image" />
+<Image {...settings} src={hoverPhoto} alt="" class="cover-image hover-photo" />
+
+<style>
+  .hover-photo {
+    opacity: 0;
+    transition: opacity 0.6s ease;
+  }
+
+  :global(a:hover) .hover-photo,
+  :global(a:focus-visible) .hover-photo {
+    opacity: 1;
+  }
+</style>
