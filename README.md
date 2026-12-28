@@ -4,7 +4,8 @@ The public website at [www.dmrcontractinginc.com](https://www.dmrcontractinginc.
 multipage site built with [Astro](https://astro.build) and TypeScript, hosted on GitHub Pages.
 
 There is no server, database, or UI framework. Astro renders every page to HTML at build time;
-small scripts in `src/scripts/` add the menu, lightbox, filters, form, and animations.
+small scripts in `src/scripts/` add the menu, gallery, filters, form, and animations.
+[PhotoSwipe](https://photoswipe.com) is the full-screen photo viewer.
 
 **DMR CrewDeck is a separate application maintained outside this repository.** This site only hosts
 its public information pages and links to it.
@@ -68,12 +69,13 @@ Each project is one file, `src/content/projects/<slug>.json`, and the file name 
 
 The project then appears in the gallery and in the previous/next links automatically.
 
-| Field            | Purpose                                                                          |
-| ---------------- | -------------------------------------------------------------------------------- |
-| `order`          | Position on the projects page                                                    |
-| `listing`        | Card on the projects page. Without it, the project page exists but is not listed |
-| `featured`       | Adds the project to the home page                                                |
-| `gallerySummary` | One line shown with the project in the gallery                                   |
+| Field             | Purpose                                                                          |
+| ----------------- | -------------------------------------------------------------------------------- |
+| `order`           | Position on the projects page                                                    |
+| `listing`         | Card on the projects page. Without it, the project page exists but is not listed |
+| `featured`        | Adds the project to the home page                                                |
+| `gallerySummary`  | One line shown with the project's photos in the gallery                          |
+| `galleryCategory` | Gallery filter; only needed when there is no `listing`                           |
 
 `listing.category` creates the filter button. `listing` can override `name` and
 `address` where the wording differs from the project page.
@@ -94,6 +96,11 @@ sizes in `public/images/`, which are committed and published. Nothing is uploade
 2. Run `npm run images:optimize`. Only new and changed photos are processed.
 3. Use the photo in a project file, `src/data/gallery.ts`, or a component with `getPhoto()`.
 4. Run `npm run verify`, then commit `public/images/` and `src/data/photos.json`.
+
+White borders that are part of a photo are cut off automatically.
+
+The gallery page shows ten random photos per visit. `src/lib/photo-wall.ts` picks them so that
+categories and buildings stay mixed, and `src/scripts/gallery.ts` runs the page.
 
 | Command                   | Purpose                                                              |
 | ------------------------- | -------------------------------------------------------------------- |

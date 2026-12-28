@@ -147,17 +147,11 @@ const navigation = [...mainNavigation, quoteLink];
     display: grid;
     grid-template-columns: 1.4fr 1fr 1fr 1fr;
     gap: 48px;
-    padding-bottom: 48px;
+    padding: 56px 0 48px;
     border-bottom: 1px solid oklch(var(--paper) / 0.1);
   }
 
-  /* Without the banner the columns need their own space at the top. */
-  .columns:first-child {
-    padding-top: 56px;
-  }
-
   .logo {
-    margin-left: -14px;
     filter: brightness(0) invert(1);
   }
 

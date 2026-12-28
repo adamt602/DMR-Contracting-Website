@@ -31,9 +31,12 @@ export interface ProjectCard {
 
 export interface GallerySet {
   name: string;
+  /** Filter button the photos appear under. */
+  category: string;
   photos: Photo[];
+  summary?: string;
   /** Present when the photos belong to a project with its own page. */
-  project?: { url: string; address: string; summary?: string };
+  url?: string;
 }
 
 type ProjectEntry = CollectionEntry<'projects'>;
@@ -92,14 +95,17 @@ export async function getFeaturedProjectCards(): Promise<ProjectCard[]> {
 
 /** Every photo, grouped by building: projects first, then sets without a project page. */
 export async function getGallery(): Promise<GallerySet[]> {
-  const projects = (await getEntries()).map(({ id, data }) => ({
-    name: data.name,
-    photos: data.photos.map(getPhoto),
-    project: { url: projectUrl(id), address: data.address, summary: data.gallerySummary },
-  }));
-  const others = additionalPhotoSets.map(({ name, photos }) => ({
-    name,
-    photos: photos.map(getPhoto),
-  }));
+  const projects = (await getEntries()).map(({ id, data }) => {
+    const category = data.galleryCategory ?? data.listing?.category;
+    if (!category) throw new Error(`${id}.json needs a galleryCategory, because it has no listing`);
+    return {
+      name: data.name,
+      category,
+      photos: data.photos.map(getPhoto),
+      summary: data.gallerySummary,
+      url: projectUrl(id),
+    };
+  });
+  const others = additionalPhotoSets.map((set) => ({ ...set, photos: set.photos.map(getPhoto) }));
   return [...projects, ...others];
 }

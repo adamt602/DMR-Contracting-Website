@@ -41,6 +41,13 @@ for (const page of pages) {
   for (const [, url] of html.matchAll(/property="og:image" content="([^"]+)"/g)) {
     urls.push(new URL(url).pathname);
   }
+  // The gallery script builds photo addresses from this data; see src/lib/photo-files.ts.
+  const gallery = html.match(/<script[^>]*data-gallery-data[^>]*>(.*?)<\/script>/s)?.[1];
+  for (const { photos } of gallery ? JSON.parse(gallery) : []) {
+    for (const { id, widths } of photos) {
+      urls.push(...widths.map((width) => `/images/${id}-${width}.webp`));
+    }
+  }
   for (const url of new Set(urls)) {
     if (url.startsWith('/images/')) usedPhotos.add(url.slice(1));
     if (url === '' || url === '#') problems.push(`${page}: empty link`);

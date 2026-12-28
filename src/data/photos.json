@@ -17,13 +17,12 @@
     "originalHash": "098ec219e8e4c053",
     "originalBytes": 132419,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 428,
+    "height": 640,
     "widths": [
-      640,
-      800
+      428
     ],
-    "bytes": 150800
+    "bytes": 95270
   },
   "gallery/downstream/downstream-02": {
     "original": "gallery/downstream/downstream-02.jpg",
@@ -45,52 +44,51 @@
     "originalHash": "44de41b2e3f57abf",
     "originalBytes": 107865,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 764,
+    "height": 508,
     "widths": [
       640,
-      800
+      764
     ],
-    "bytes": 106948
+    "bytes": 110732
   },
   "gallery/downstream/downstream-04-interior-openspace": {
     "original": "gallery/downstream/downstream-04-interior-openspace.jpg",
     "originalHash": "830d7512fee62276",
     "originalBytes": 120395,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 762,
+    "height": 508,
     "widths": [
       640,
-      800
+      762
     ],
-    "bytes": 121060
+    "bytes": 128792
   },
   "gallery/downstream/downstream-05-interior-sawtooth": {
     "original": "gallery/downstream/downstream-05-interior-sawtooth.jpg",
     "originalHash": "01a915209110b94c",
     "originalBytes": 99407,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 428,
+    "height": 640,
     "widths": [
-      640,
-      800
+      428
     ],
-    "bytes": 102130
+    "bytes": 64420
   },
   "gallery/downstream/downstream-06-interior-mez": {
     "original": "gallery/downstream/downstream-06-interior-mez.jpg",
     "originalHash": "31c2e8f517e841b0",
     "originalBytes": 120290,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 764,
+    "height": 508,
     "widths": [
       640,
-      800
+      764
     ],
-    "bytes": 124564
+    "bytes": 130582
   },
   "gallery/downstream/downstream-07": {
     "original": "gallery/downstream/downstream-07.jpg",
@@ -112,39 +110,39 @@
     "originalHash": "cfb9d027ee74f089",
     "originalBytes": 179261,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 764,
+    "height": 600,
     "widths": [
       640,
-      800
+      764
     ],
-    "bytes": 210164
+    "bytes": 218072
   },
   "gallery/downstream/downstream-09-interior-kitchen": {
     "original": "gallery/downstream/downstream-09-interior-kitchen.jpg",
     "originalHash": "70d4576b5e4564ef",
     "originalBytes": 118132,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 764,
+    "height": 509,
     "widths": [
       640,
-      800
+      764
     ],
-    "bytes": 122286
+    "bytes": 128778
   },
   "gallery/downstream/downstream-10-interior-openspace": {
     "original": "gallery/downstream/downstream-10-interior-openspace.jpg",
     "originalHash": "28ef80d6bb2b3dfb",
     "originalBytes": 104407,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 764,
+    "height": 509,
     "widths": [
       640,
-      800
+      764
     ],
-    "bytes": 99226
+    "bytes": 105274
   },
   "gallery/framestore/framestore-01-rooftop": {
     "original": "gallery/framestore/framestore-01-rooftop.jpg",
@@ -4022,91 +4020,88 @@
     "originalHash": "a9e328fd4ba4e23e",
     "originalBytes": 106253,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 768,
+    "height": 509,
     "widths": [
       640,
-      800
+      768
     ],
-    "bytes": 89780
+    "bytes": 91798
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior.jpg",
     "originalHash": "7282a932828973d8",
     "originalBytes": 146387,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 765,
+    "height": 508,
     "widths": [
       640,
-      800
+      765
     ],
-    "bytes": 146620
+    "bytes": 150300
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior.jpg",
     "originalHash": "788f44a43f441412",
     "originalBytes": 88127,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 766,
+    "height": 508,
     "widths": [
       640,
-      800
+      766
     ],
-    "bytes": 71668
+    "bytes": 71088
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior.jpg",
     "originalHash": "93a1f0ec5630ce22",
     "originalBytes": 82232,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 425,
+    "height": 640,
     "widths": [
-      640,
-      800
+      425
     ],
-    "bytes": 65836
+    "bytes": 38928
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior.jpg",
     "originalHash": "ebb79ebd224ed80f",
     "originalBytes": 82888,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 766,
+    "height": 509,
     "widths": [
       640,
-      800
+      766
     ],
-    "bytes": 52532
+    "bytes": 52604
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior.jpg",
     "originalHash": "e60b1fe95cc3c233",
     "originalBytes": 113794,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 421,
+    "height": 635,
     "widths": [
-      640,
-      800
+      421
     ],
-    "bytes": 109932
+    "bytes": 65972
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior.jpg",
     "originalHash": "18f574eed764005a",
     "originalBytes": 71915,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 426,
+    "height": 638,
     "widths": [
-      640,
-      800
+      426
     ],
-    "bytes": 46882
+    "bytes": 28872
   },
   "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10": {
     "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg",
@@ -5350,52 +5345,50 @@
     "originalHash": "13c411138b0b6419",
     "originalBytes": 138837,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 478,
+    "height": 670,
     "widths": [
-      640,
-      800
+      478
     ],
-    "bytes": 133610
+    "bytes": 82198
   },
   "projects/the-garland-building/the-garland-building-04-lobby": {
     "original": "projects/the-garland-building/the-garland-building-04-lobby.jpg",
     "originalHash": "bea1a819b309fcff",
     "originalBytes": 162074,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 761,
+    "height": 553,
     "widths": [
       640,
-      800
+      761
     ],
-    "bytes": 153868
+    "bytes": 162228
   },
   "projects/the-garland-building/the-garland-building-05-lobby-rail": {
     "original": "projects/the-garland-building/the-garland-building-05-lobby-rail.jpg",
     "originalHash": "ec447e4050ed3a69",
     "originalBytes": 140564,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 761,
+    "height": 508,
     "widths": [
       640,
-      800
+      761
     ],
-    "bytes": 129374
+    "bytes": 137300
   },
   "projects/the-garland-building/the-garland-building-06-lobby": {
     "original": "projects/the-garland-building/the-garland-building-06-lobby.jpg",
     "originalHash": "b562cb75706b60d9",
     "originalBytes": 124894,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 531,
+    "height": 670,
     "widths": [
-      640,
-      800
+      531
     ],
-    "bytes": 108246
+    "bytes": 65958
   },
   "projects/the-garland-building/the-garland-building-07-interior": {
     "original": "projects/the-garland-building/the-garland-building-07-interior.jpg",
@@ -5430,39 +5423,39 @@
     "originalHash": "adb94bdbe8befbbf",
     "originalBytes": 151736,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 761,
+    "height": 507,
     "widths": [
       640,
-      800
+      761
     ],
-    "bytes": 144506
+    "bytes": 154194
   },
   "projects/the-garland-building/the-garland-building-10-lobby-original": {
     "original": "projects/the-garland-building/the-garland-building-10-lobby-original.jpg",
     "originalHash": "e54580d39879343e",
     "originalBytes": 155716,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 758,
+    "height": 507,
     "widths": [
       640,
-      800
+      758
     ],
-    "bytes": 146830
+    "bytes": 156332
   },
   "projects/the-garland-building/the-garland-building-11-stairs": {
     "original": "projects/the-garland-building/the-garland-building-11-stairs.jpg",
     "originalHash": "73c74092478c795d",
     "originalBytes": 127829,
     "settings": "869dda640a94c7bf",
-    "width": 800,
-    "height": 674,
+    "width": 716,
+    "height": 636,
     "widths": [
       640,
-      800
+      716
     ],
-    "bytes": 114402
+    "bytes": 121460
   },
   "projects/warby-parker-venice/warby-parker-venice-01": {
     "original": "projects/warby-parker-venice/warby-parker-venice-01.jpg",

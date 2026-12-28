@@ -1,0 +1,107 @@
+@import 'photoswipe/style.css';
+
+.pswp {
+  --pswp-bg: oklch(var(--shade));
+  --pswp-placeholder-bg: oklch(0.2 0.005 250);
+
+  color: var(--color-paper);
+}
+
+.pswp__counter {
+  font-size: 15px;
+  text-shadow: none;
+  opacity: 1;
+}
+
+.pswp__button:focus-visible {
+  outline: 2px solid var(--color-paper);
+  outline-offset: -4px;
+}
+
+/* Round, always visible previous and next buttons, on phones too. */
+.pswp .pswp__button--arrow {
+  width: 52px;
+  height: 52px;
+  margin-top: -26px;
+  border-radius: 50%;
+  background: oklch(0.3 0.005 250);
+  opacity: 1;
+  visibility: visible;
+  transition: background 0.2s ease;
+}
+
+.pswp .pswp__button--arrow:hover {
+  background: var(--color-accent);
+}
+
+.pswp__button--arrow--prev {
+  left: 20px;
+}
+
+.pswp__button--arrow--next {
+  right: 20px;
+}
+
+.pswp__button--arrow .pswp__icn {
+  right: auto;
+  left: 50%;
+  width: 40px;
+  height: 40px;
+  margin-top: -20px;
+  margin-left: -20px;
+}
+
+.pswp__button--arrow--next .pswp__icn {
+  right: auto;
+  left: 50%;
+}
+
+.pswp__caption {
+  position: absolute;
+  right: 0;
+  bottom: 20px;
+  left: 0;
+  display: grid;
+  gap: 4px;
+  justify-items: center;
+  width: fit-content;
+  max-width: min(720px, calc(100% - 48px));
+  margin: 0 auto;
+  font-size: 15px;
+  line-height: 1.4;
+  text-align: center;
+}
+
+.pswp__caption strong {
+  font-size: 17px;
+}
+
+.pswp__caption span {
+  color: var(--color-text-on-dark);
+}
+
+.pswp__caption a {
+  padding: 4px 8px;
+  color: var(--color-accent-on-dark);
+  font-weight: 600;
+}
+
+@media (max-width: 880px) {
+  .pswp__caption {
+    bottom: 16px;
+    max-width: calc(100% - 152px);
+  }
+
+  .pswp .pswp__button--arrow {
+    top: auto;
+    bottom: 24px;
+  }
+
+  .pswp__button--arrow--prev {
+    left: 12px;
+  }
+
+  .pswp__button--arrow--next {
+    right: 12px;
+  }
+}

@@ -13,10 +13,12 @@ export const homeGalleryPhotos = [
 export const additionalPhotoSets = [
   {
     name: 'Framestore',
+    category: 'Creative Office',
     photos: ['gallery/framestore/framestore-01-rooftop', 'gallery/framestore/framestore-02-lounge'],
   },
   {
     name: 'The June Hotel',
+    category: 'Hospitality',
     photos: [
       'gallery/the-june-hotel/the-june-hotel-01-lobby',
       'gallery/the-june-hotel/the-june-hotel-02-lobby-bar',
@@ -29,6 +31,7 @@ export const additionalPhotoSets = [
   },
   {
     name: 'Downstream',
+    category: 'Creative Office',
     photos: [
       'gallery/downstream/downstream-01',
       'gallery/downstream/downstream-02',
@@ -42,5 +45,9 @@ export const additionalPhotoSets = [
       'gallery/downstream/downstream-10-interior-openspace',
     ],
   },
-  { name: 'Beverly Laurel', photos: ['gallery/beverly-laurel/beverly-laurel-01'] },
+  {
+    name: 'Beverly Laurel',
+    category: 'Hospitality',
+    photos: ['gallery/beverly-laurel/beverly-laurel-01'],
+  },
 ];

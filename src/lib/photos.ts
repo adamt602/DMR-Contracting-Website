@@ -1,17 +1,16 @@
 import manifest from '../data/photos.json';
+import { photoFiles, type PhotoFiles } from './photo-files';
 
 /**
  * Optimized photos made by `npm run images:optimize`. A photo's id is its path in
  * `photo-originals/` without the extension, for example `projects/method-studios/method-studios-01`.
  */
-export interface Photo {
+export interface Photo extends PhotoFiles {
   id: string;
   width: number;
   height: number;
-  /** Largest version, for the lightbox. */
-  src: string;
-  /** Every version, for the browser to choose from. */
-  srcset: string;
+  /** Widths of the published versions, smallest first. */
+  widths: number[];
   /** Sharing preview; only main project photos have one. */
   socialSrc?: string;
 }
@@ -30,14 +29,13 @@ export function getPhoto(id: string): Photo {
   if (!entry) {
     throw new Error(`Unknown photo "${id}". Check the name, or run npm run images:optimize.`);
   }
-  const file = (name: string) => `/images/${id}-${name}`;
   return {
     id,
     width: entry.width,
     height: entry.height,
-    src: file(`${entry.widths[entry.widths.length - 1]}.webp`),
-    srcset: entry.widths.map((width) => `${file(`${width}.webp`)} ${width}w`).join(', '),
-    socialSrc: entry.social ? file('social.jpg') : undefined,
+    widths: entry.widths,
+    ...photoFiles(id, entry.widths),
+    socialSrc: entry.social ? `/images/${id}-social.jpg` : undefined,
   };
 }
 

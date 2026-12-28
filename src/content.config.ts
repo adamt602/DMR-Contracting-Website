@@ -35,8 +35,10 @@ const projects = defineCollection({
     featured: z
       .strictObject({ order: z.number(), category: z.string(), description: z.string() })
       .optional(),
-    /** One line shown with the project in the gallery. */
+    /** One line shown with the project's photos in the gallery. */
     gallerySummary: z.string().optional(),
+    /** Gallery filter; only needed without a `listing`, whose category is used otherwise. */
+    galleryCategory: z.string().optional(),
   }),
 });
 

@@ -1,144 +1,309 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import Lightbox from '../components/ui/Lightbox.astro';
+import FilterBar from '../components/ui/FilterBar.astro';
 import PageHeader from '../components/ui/PageHeader.astro';
-import PhotoColumns from '../components/ui/PhotoColumns.astro';
+import { BLOCK_SIZE } from '../lib/photo-wall';
 import { getGallery } from '../lib/projects';
-
-/** Photos shown for each building before "Show more". */
-const PREVIEW_COUNT = 3;
+import type { GalleryData } from '../scripts/gallery';
 
 const sets = await getGallery();
-const intro =
-  'Framing, finishing, lobbies, and detail shots from commercial builds across office, hospitality, retail, and adaptive reuse projects.';
+const total = sets.reduce((sum, { photos }) => sum + photos.length, 0);
+const data: GalleryData[] = sets.map(({ photos, ...set }) => ({
+  ...set,
+  photos: photos.map(({ id, width, height, widths }) => ({ id, width, height, widths })),
+}));
+// Keeps text in the data from closing the script element early.
+const json = JSON.stringify(data).replaceAll('<', '\\u003c');
 ---
 
-<BaseLayout title="Project Gallery | DMR Contracting Inc." description={intro}>
-  <PageHeader eyebrow="Project Gallery" title="The full body of work." intro={intro} />
-  <div class="sets">
-    {sets.map(({ name, photos, project }, index) => (
-      <section data-lightbox-group>
-        <div class="heading">
-          <div>
-            <h2>{name}</h2>
-            {project && <p class="address">{project.address}</p>}
-            {project?.summary && <p>{project.summary}</p>}
-          </div>
-          {project && (
-            <a href={project.url} aria-label={`View project: ${name}`}>
-              View project →
-            </a>
-          )}
-        </div>
-        <PhotoColumns
-          photos={photos.slice(0, PREVIEW_COUNT)}
-          columns={3}
-          subject={name}
-          priority={index === 0}
-        />
-        {photos.length > PREVIEW_COUNT && (
-          <details>
-            <summary>
-              <span class="more">
-                Show {photos.length - PREVIEW_COUNT} more{' '}
-                {photos.length - PREVIEW_COUNT === 1 ? 'photo' : 'photos'}
-              </span>
-              <span class="fewer">Show fewer photos</span>
-              <span class="visually-hidden"> of {name}</span>
-            </summary>
-            <PhotoColumns
-              photos={photos.slice(PREVIEW_COUNT)}
-              columns={3}
-              subject={name}
-              startAt={PREVIEW_COUNT}
-            />
-          </details>
-        )}
-      </section>
-    ))}
+<BaseLayout
+  title="Project Gallery | DMR Contracting Inc."
+  description="Framing, finishing, lobbies, and detail shots from commercial builds across office, hospitality, retail, and adaptive reuse projects."
+>
+  <div class="header">
+    <PageHeader
+      eyebrow="Project Gallery"
+      title="The full body of work."
+      intro="Click any photo to see it full screen."
+    />
   </div>
-  <Lightbox />
+  <section class="gallery" aria-label="Photos">
+    <FilterBar
+      items={sets.map(({ category, photos }) => ({ category, count: photos.length }))}
+      label="Filter photos by category"
+    />
+    <div class="status">
+      <p aria-live="polite" data-gallery-count>
+        Showing {BLOCK_SIZE} of {total} photos
+      </p>
+      <button class="shuffle" type="button" data-gallery-shuffle>
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true">
+          <path
+            d="M3 7h3.5c2 0 3.3 1 4.4 2.7l2.2 4.6C14.200 16 15.500 17 17.500 17H21M3 17h3.500c2 0 3.300-1 4.400-2.700M13.100 9.700C14.200 8 15.500 7 17.500 7H21M18 4l3 3-3 3M18 14l3 3-3 3"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          />
+        </svg>
+        Shuffle photos
+      </button>
+    </div>
+    {/* The empty tiles hold the space until the script fills the wall. */}
+    <div class="wall" data-gallery-wall>
+      <div class="block">
+        {Array.from({ length: BLOCK_SIZE }, () => (
+          <div class="tile" />
+        ))}
+      </div>
+    </div>
+    <template data-gallery-tile>
+      <a class="tile">
+        <img decoding="async" alt="" />
+        <span aria-hidden="true" />
+      </a>
+    </template>
+    <div class="actions">
+      <button class="more" type="button" data-gallery-more>
+        Show more photos
+      </button>
+      <p>
+        Looking for a specific building?
+        <a href="/projects">Browse all projects</a>
+      </p>
+    </div>
+    <noscript>
+      <p class="no-script">
+        The gallery needs JavaScript. Every <a href="/projects">project page</a> also shows its
+        photos.
+      </p>
+    </noscript>
+  </section>
+  <script type="application/json" data-gallery-data set:html={json} />
 </BaseLayout>
 
+<script>
+  import '../scripts/gallery';
+</script>
+
 <style>
-  .sets {
-    display: grid;
-    gap: 72px;
+  .header {
+    --page-header-padding-bottom: 32px;
+  }
+
+  .gallery {
+    --filter-align: center;
+
     max-width: var(--content-width);
     margin: 0 auto;
     padding: 0 var(--gutter) var(--section-space);
   }
 
-  .heading {
+  .status {
     display: flex;
-    gap: 24px;
-    align-items: flex-end;
+    flex-wrap: wrap;
+    gap: 12px 24px;
+    align-items: center;
     justify-content: space-between;
-    margin-bottom: 20px;
-  }
-
-  h2 {
-    font-size: 24px;
-    letter-spacing: -0.01em;
-  }
-
-  .heading p {
-    margin-top: 6px;
+    margin: 32px 0 16px;
     color: var(--color-text-muted);
     font-size: 15px;
-    line-height: 1.45;
   }
 
-  .heading a {
-    flex-shrink: 0;
-    padding: 8px 0;
-    color: var(--color-accent);
-    font-size: 15.5px;
-    font-weight: 600;
-    text-decoration: none;
-  }
-
-  .heading a:hover {
-    text-decoration: underline;
-    text-underline-offset: 4px;
-  }
-
-  summary {
-    width: fit-content;
-    margin: 20px auto 0;
-    padding: 13px 26px;
-    border: 1.5px solid var(--color-ink);
+  .shuffle {
+    display: inline-flex;
+    gap: 10px;
+    align-items: center;
+    padding: 12px 22px;
+    border: none;
     border-radius: 100px;
+    background: var(--color-accent);
+    color: var(--color-white);
     font-size: 15px;
     font-weight: 600;
-    list-style: none;
+    cursor: pointer;
+  }
+
+  .shuffle svg {
+    transition: transform 0.4s var(--ease-out);
+  }
+
+  .shuffle:hover svg {
+    transform: rotate(180deg);
+  }
+
+  .wall {
+    display: grid;
+    gap: 14px;
+  }
+
+  /*
+   * Ten tiles in four rows: a large one at the top left and at the bottom right, and eight small
+   * ones around them. On phones: large, four pairs, large.
+   */
+  .wall :global(.block) {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 14px;
+  }
+
+  .tile {
+    display: block;
+    position: relative;
+    aspect-ratio: 3 / 2;
+    overflow: hidden;
+    border-radius: 12px;
+    background: oklch(0.92 0.004 90);
+    cursor: zoom-in;
+  }
+
+  .tile:first-child,
+  .tile:last-child {
+    grid-column: span 2;
+    grid-row: span 2;
+    aspect-ratio: auto;
+  }
+
+  .tile:last-child {
+    grid-area: 3 / 3 / 5 / 5;
+  }
+
+  .tile img {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    opacity: 0;
+    transform: scale(1.18);
+    transition:
+      opacity 0.7s ease,
+      transform 1.1s var(--ease-out);
+    transition-delay: calc(var(--position) * 55ms);
+  }
+
+  .tile:global(.is-loaded.is-on-screen) img {
+    opacity: 1;
+    transform: none;
+  }
+
+  .tile span {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    padding: 44px 18px 14px;
+    background: linear-gradient(transparent, oklch(var(--shade) / 0.8));
+    color: var(--color-white);
+    font-size: 15px;
+    font-weight: 600;
+    opacity: 0;
+    transform: translateY(12px);
+    transition:
+      opacity 0.25s ease,
+      transform 0.35s var(--ease-out);
+  }
+
+  .tile:hover span,
+  .tile:focus-visible span {
+    opacity: 1;
+    transform: none;
+  }
+
+  .tile:global(.is-loaded.is-on-screen):hover img {
+    transform: scale(1.05);
+    transition-delay: 0s;
+  }
+
+  /* The end of a list, or a short one: equal tiles in rows of up to three. */
+  .wall :global(.block.is-partial) {
+    grid-template-columns: repeat(min(var(--tiles), 3), minmax(0, 1fr));
+  }
+
+  .wall :global(.block.is-partial) .tile {
+    grid-area: auto;
+    aspect-ratio: 3 / 2;
+  }
+
+  .actions {
+    display: grid;
+    gap: 24px;
+    justify-items: center;
+    margin-top: 40px;
+    color: var(--color-text-muted);
+    font-size: 16px;
+    text-align: center;
+  }
+
+  .actions a,
+  .no-script a {
+    color: var(--color-accent);
+    font-weight: 600;
+  }
+
+  .more {
+    padding: 16px 34px;
+    border: none;
+    border-radius: 100px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 16px;
+    font-weight: 600;
     cursor: pointer;
     transition: background 0.2s ease;
   }
 
-  summary::-webkit-details-marker {
-    display: none;
+  .more:hover {
+    background: var(--color-accent);
   }
 
-  summary:hover {
-    background: var(--color-ink);
-    color: var(--color-paper);
-  }
-
-  details[open] summary {
-    margin-bottom: 20px;
-  }
-
-  details:not([open]) .fewer,
-  details[open] .more {
-    display: none;
+  .no-script {
+    margin-top: 24px;
+    text-align: center;
   }
 
   @media (max-width: 880px) {
-    .heading {
-      flex-direction: column;
-      gap: 4px;
-      align-items: flex-start;
+    .header {
+      --page-header-padding-bottom: 20px;
+    }
+
+    .status {
+      flex-wrap: nowrap;
+      margin-top: 16px;
+      font-size: 14px;
+    }
+
+    .shuffle {
+      flex-shrink: 0;
+      padding: 11px 16px;
+    }
+
+    .wall,
+    .wall :global(.block) {
+      gap: 8px;
+    }
+
+    .wall :global(.block),
+    .wall :global(.block.is-partial) {
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .tile:first-child,
+    .tile:last-child {
+      grid-area: auto / span 2;
+      aspect-ratio: 3 / 2;
+    }
+
+    .wall :global(.block.is-partial) .tile:first-child:nth-last-child(odd) {
+      grid-column: span 2;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tile img {
+      transform: none;
+      transition-delay: 0s;
     }
   }
 </style>

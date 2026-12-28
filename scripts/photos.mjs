@@ -133,6 +133,25 @@ function widthsFor(width) {
   return [...config.widths.filter((candidate) => candidate < largest * 0.9), largest];
 }
 
+/** Cuts off a white border that is part of the photo, as in photos exported from a web page. */
+async function trimWhiteBorder(photo, { width, height }) {
+  const { info } = await photo
+    .clone()
+    .trim({ background: '#ffffff', threshold: 12 })
+    .toBuffer({ resolveWithObject: true });
+  if (width - info.width <= 6 && height - info.height <= 6) return { photo, width, height };
+
+  // Two extra pixels per side remove the soft edge between border and photo.
+  const area = {
+    left: Math.abs(info.trimOffsetLeft ?? 0) + 2,
+    top: Math.abs(info.trimOffsetTop ?? 0) + 2,
+    width: info.width - 4,
+    height: info.height - 4,
+  };
+  const trimmed = await photo.clone().extract(area).png({ compressionLevel: 1 }).toBuffer();
+  return { photo: sharp(trimmed), width: area.width, height: area.height };
+}
+
 async function writeSafely(file, data) {
   await mkdir(path.dirname(file), { recursive: true });
   await writeFile(`${file}.tmp`, data);
@@ -143,9 +162,9 @@ async function writeSafely(file, data) {
 async function processPhoto(id, file, fingerprint, social) {
   const input = await readPhoto(file);
   // Applies the camera's rotation. Sharp converts to sRGB and drops all metadata, including GPS.
-  const photo = sharp(input).autoOrient();
-  const { format, autoOrient, exif, xmp, orientation = 1 } = await photo.metadata();
-  const { width, height } = autoOrient;
+  const source = sharp(input).autoOrient();
+  const { format, autoOrient, exif, xmp, orientation = 1 } = await source.metadata();
+  const { photo, width, height } = await trimWhiteBorder(source, autoOrient);
   const widths = widthsFor(width);
 
   let bytes = 0;
@@ -156,7 +175,13 @@ async function processPhoto(id, file, fingerprint, social) {
       .webp({ quality: config.quality, effort: 5, smartSubsample: true })
       .toBuffer();
     // An original that is already a clean, compact WebP is copied instead of compressed again.
-    const reusable = format === 'webp' && !exif && !xmp && orientation === 1 && target === width;
+    const reusable =
+      format === 'webp' &&
+      !exif &&
+      !xmp &&
+      orientation === 1 &&
+      photo === source &&
+      target === width;
     if (reusable && input.length < data.length * 1.15) data = input;
     await writeSafely(photoFile(id, `${target}.webp`), data);
     bytes += data.length;

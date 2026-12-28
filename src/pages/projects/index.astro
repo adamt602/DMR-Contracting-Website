@@ -1,20 +1,10 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../../components/projects/ProjectCard.astro';
+import FilterBar from '../../components/ui/FilterBar.astro';
 import { getProjectCards } from '../../lib/projects';
 
 const projects = await getProjectCards();
-const categories = [...new Set(projects.map(({ category }) => category))];
-const filters = [
-  { label: 'All', category: '', count: projects.length },
-  ...categories
-    .map((category) => ({
-      label: category,
-      category,
-      count: projects.filter((project) => project.category === category).length,
-    }))
-    .sort((a, b) => b.count - a.count),
-];
 ---
 
 <BaseLayout
@@ -30,12 +20,8 @@ const filters = [
         completed build.
       </p>
     </div>
-    <div class="filters" role="group" aria-label="Filter projects by category">
-      {filters.map(({ label, category, count }, index) => (
-        <button type="button" data-filter={category} aria-pressed={index === 0 ? 'true' : 'false'}>
-          {label} ({count})
-        </button>
-      ))}
+    <div class="filters">
+      <FilterBar items={projects} label="Filter projects by category" />
     </div>
     <p class="count" aria-live="polite" data-project-count>
       Showing {projects.length} projects
@@ -85,29 +71,7 @@ const filters = [
   }
 
   .filters {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 10px;
     margin-top: 40px;
-  }
-
-  button {
-    padding: 12px 20px;
-    border: 1px solid oklch(0.85 0.003 90);
-    border-radius: 100px;
-    background: var(--color-white);
-    color: oklch(0.4 0.005 250);
-    font-size: 15px;
-    font-weight: 600;
-    white-space: nowrap;
-    cursor: pointer;
-    transition: all 0.25s ease;
-  }
-
-  button[aria-pressed='true'] {
-    border-color: var(--color-ink);
-    background: var(--color-ink);
-    color: var(--color-paper);
   }
 
   .count {

@@ -1,6 +1,5 @@
 ---
 import BaseLayout from './BaseLayout.astro';
-import Lightbox from '../components/ui/Lightbox.astro';
 import PhotoColumns from '../components/ui/PhotoColumns.astro';
 import PhotoImage from '../components/ui/PhotoImage.astro';
 import type { Project } from '../lib/projects';
@@ -62,7 +61,6 @@ function summarize(text: string, maxLength = 160) {
   <section class="photos">
     <h2>Photos ({project.photos.length})</h2>
     <PhotoColumns photos={project.photos} columns={2} subject={project.name} />
-    <Lightbox />
   </section>
 
   <nav class="more" aria-label="More projects">

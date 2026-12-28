@@ -1,23 +1,19 @@
 ---
-/** Uncropped photos in columns that open in the lightbox; a single column on mobile. */
+/** Uncropped photos in columns that open in the photo viewer; a single column on mobile. */
 import { splitIntoColumns, type Photo } from '../../lib/photos';
 import PhotoTile from './PhotoTile.astro';
 
 interface Props {
   photos: Photo[];
   columns: 2 | 3;
-  /** What the photos show; used in descriptions and in the lightbox. */
+  /** What the photos show; used in descriptions and in the photo viewer. */
   subject: string;
-  /** Position of the first photo when this continues an earlier set. */
-  startAt?: number;
-  /** Set for photos that are visible as soon as the page opens. */
-  priority?: boolean;
 }
 
-const { photos, columns, subject, startAt = 0, priority } = Astro.props;
+const { photos, columns, subject } = Astro.props;
 const tiles = photos.map((photo, index) => ({
   ...photo,
-  alt: `${subject}, photo ${startAt + index + 1}`,
+  alt: `${subject}, photo ${index + 1}`,
 }));
 ---
 
@@ -25,16 +21,15 @@ const tiles = photos.map((photo, index) => ({
   {splitIntoColumns(tiles, columns).map((column) => (
     <div class="column">
       {column.map(({ alt, ...photo }) => (
-        <PhotoTile
-          photo={photo}
-          alt={alt}
-          size={columns === 3 ? 'thirdWidth' : 'halfWidth'}
-          priority={priority}
-        />
+        <PhotoTile photo={photo} alt={alt} size={columns === 3 ? 'thirdWidth' : 'halfWidth'} />
       ))}
     </div>
   ))}
 </div>
+
+<script>
+  import '../../scripts/photo-links';
+</script>
 
 <style>
   .columns {

@@ -1,5 +1,5 @@
 ---
-/** A photo that opens in the lightbox. */
+/** A photo that opens in the photo viewer; without JavaScript it opens the file. */
 import type { photoSizes, Photo } from '../../lib/photos';
 import PhotoImage from './PhotoImage.astro';
 
@@ -7,14 +7,13 @@ interface Props {
   photo: Photo;
   alt: string;
   size: keyof typeof photoSizes;
-  priority?: boolean;
 }
 
-const { photo, alt, size, priority } = Astro.props;
+const { photo, alt, size } = Astro.props;
 ---
 
-<a href={photo.src} data-lightbox data-reveal data-reveal-threshold="0.05">
-  <PhotoImage photo={photo} alt={alt} size={size} priority={priority} />
+<a href={photo.src} data-photo-link data-reveal data-reveal-threshold="0.05">
+  <PhotoImage photo={photo} alt={alt} size={size} />
   <span class="enlarge" aria-hidden="true">
     ⤢
   </span>

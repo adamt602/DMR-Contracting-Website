@@ -1,4 +1,4 @@
-import { expect, test } from '@playwright/test';
+import { expect, test, type Page } from '@playwright/test';
 
 const FORM_ENDPOINT = 'https://formspree.io/**';
 
@@ -63,19 +63,22 @@ test('project filters show one category at a time', async ({ page }) => {
 
 test('photo viewer steps through a project and returns focus', async ({ page }) => {
   await page.goto('/projects/warby-parker-venice');
-  const photo = page.locator('a[data-lightbox]').first();
+  const photo = page.locator('a[data-photo-link]').first();
   await photo.scrollIntoViewIfNeeded();
-  await photo.click();
-  const viewer = page.getByRole('dialog');
-  await expect(viewer.locator('img')).toBeVisible();
-  await expect(viewer.getByText('photo 1 of 3')).toBeVisible();
+  await photo.focus();
+  await page.keyboard.press('Enter');
+  const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
+  await expect(viewer.getByText('1 of 3', { exact: true })).toBeVisible();
+  await expect(viewer.getByText('Warby Parker Venice, photo 1')).toBeVisible();
+  // It takes focus, and then listens to the keyboard, once its opening animation has finished.
+  await expect(viewer).toBeFocused();
   await page.keyboard.press('ArrowRight');
-  await expect(viewer.getByText('photo 2 of 3')).toBeVisible();
+  await expect(viewer.getByText('2 of 3', { exact: true })).toBeVisible();
   await viewer.getByRole('button', { name: 'Previous photo' }).click();
   await viewer.getByRole('button', { name: 'Previous photo' }).click();
-  await expect(viewer.getByText('photo 3 of 3')).toBeVisible();
+  await expect(viewer.getByText('3 of 3', { exact: true })).toBeVisible();
   await page.keyboard.press('Escape');
-  await expect(viewer).toBeHidden();
+  await expect(viewer).toHaveCount(0);
   await expect(photo).toBeFocused();
 });
 
@@ -85,23 +88,72 @@ test('every project page leads to the next one', async ({ page }) => {
   await expect(page).toHaveURL('/projects/the-garland-building');
 });
 
-test('gallery holds every photo, grouped by building', async ({ page }) => {
-  await page.goto('/gallery');
-  await expect(page.locator('[data-lightbox-group]')).toHaveCount(38);
-  await expect(page.locator('a[data-lightbox]')).toHaveCount(405);
-  const group = page.locator('[data-lightbox-group]').first();
-  await expect(group.locator('a[data-lightbox]:visible')).toHaveCount(3);
-  await group.locator('summary').click();
-  await expect(group.locator('a[data-lightbox]:visible')).toHaveCount(10);
-  await group.getByRole('link', { name: /View project/ }).click();
-  await expect(page).toHaveURL('/projects/david-zwirner-los-angeles');
-});
+test.describe('gallery', () => {
+  const wallPhotos = (page: Page) =>
+    page
+      .locator('[data-gallery-wall] a')
+      .evaluateAll((links) => links.map((link) => link.getAttribute('href')));
 
-test('gallery downloads only the photos near the screen', async ({ page }) => {
-  let photos = 0;
-  page.on('request', (request) => (photos += Number(request.url().includes('/images/'))));
-  await page.goto('/gallery', { waitUntil: 'networkidle' });
-  expect(photos).toBeLessThan(45);
+  test.beforeEach(({ page }) => page.goto('/gallery'));
+
+  test('shows different photos on every visit and after Shuffle', async ({ page }) => {
+    const tiles = page.locator('[data-gallery-wall] a');
+    await expect(tiles).toHaveCount(10);
+    const first = await wallPhotos(page);
+    await page.getByRole('button', { name: 'Shuffle photos' }).click();
+    await expect.poll(() => wallPhotos(page)).not.toEqual(first);
+    const second = await wallPhotos(page);
+    await page.reload();
+    await expect(tiles).toHaveCount(10);
+    expect(await wallPhotos(page)).not.toEqual(second);
+  });
+
+  test('photos fade in when they are on screen', async ({ page }) => {
+    await expect(page.locator('[data-gallery-wall] img').first()).toHaveCSS('opacity', '1');
+  });
+
+  test('reaches every photo exactly once', async ({ page }) => {
+    const more = page.getByRole('button', { name: 'Show more photos' });
+    await more.click();
+    await expect(page.getByText('Showing 20 of 404 photos')).toBeVisible();
+    await more.evaluate((button: HTMLButtonElement) => {
+      while (!button.hidden) button.click();
+    });
+    await expect(page.getByText('Showing 404 of 404 photos')).toBeVisible();
+    expect(new Set(await wallPhotos(page)).size).toBe(404);
+  });
+
+  test('filters by category and keeps the choice in the address', async ({ page }) => {
+    await page.getByRole('button', { name: /^Retail/ }).click();
+    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+    await expect(page.locator('[data-gallery-wall] a')).toHaveCount(3);
+    await expect(page.getByRole('button', { name: 'Show more photos' })).toBeHidden();
+    await page.reload();
+    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+  });
+
+  test('viewer leads to the project, and Back returns to the same photos', async ({ page }) => {
+    await page.getByRole('button', { name: /^Retail/ }).click();
+    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+    const before = await wallPhotos(page);
+    await page.locator('[data-gallery-wall] a').first().click();
+    const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
+    await expect(viewer.getByText('1 of 3', { exact: true })).toBeVisible();
+    await viewer.getByRole('link', { name: /View this project/ }).click();
+    await expect(page).toHaveURL('/projects/warby-parker-venice');
+    await page.goBack();
+    await expect(page.locator('[data-gallery-wall] a')).toHaveCount(3);
+    expect(await wallPhotos(page)).toEqual(before);
+  });
+
+  test('downloads only the photos near the screen', async ({ page }) => {
+    // Leaves first, so that photos still arriving from the first visit are not counted.
+    await page.goto('about:blank');
+    let photos = 0;
+    page.on('request', (request) => (photos += Number(request.url().includes('/images/'))));
+    await page.goto('/gallery', { waitUntil: 'networkidle' });
+    expect(photos).toBeLessThanOrEqual(10);
+  });
 });
 
 test('phones always show call and quote buttons', async ({ page, isMobile }) => {
