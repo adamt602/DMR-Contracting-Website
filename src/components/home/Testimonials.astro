@@ -1,66 +1,250 @@
 ---
 import { testimonials } from '../../data/home';
+
+const initials = (name: string) =>
+  name
+    .split(' ')
+    .map((word) => word[0])
+    .join('');
 ---
 
-<section>
+<section aria-labelledby="reviews-title" data-reviews>
   <div class="heading">
     <p class="eyebrow">Client Feedback</p>
-    <h2 class="section-title">Trusted by the GCs who hire us again.</h2>
+    <h2 class="section-title" id="reviews-title">
+      Trusted by the GCs who hire us again.
+    </h2>
   </div>
-  <ul>
-    {testimonials.map(({ quote, name, role }) => (
-      <li>
-        <blockquote>“{quote}”</blockquote>
-        <div>
-          <p class="name">{name}</p>
-          <p class="role">{role}</p>
-        </div>
-      </li>
-    ))}
-  </ul>
+  {/* The script removes the tab stop: it is only for scrolling this row with the keyboard. */}
+  <div class="window" role="region" aria-label="Reviews" tabindex="0" data-reviews-window>
+    <ul>
+      {testimonials.map(({ quote, name, role }) => (
+        <li>
+          <figure>
+            <svg class="mark" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true">
+              <path d="M0 24V14.500C0 6.500 4.500 1.300 13 0l1.200 3.800C9.700 5 7.400 7.500 7.200 11H14v13H0Zm18 0V14.500C18 6.500 22.500 1.300 31 0l1 3.800C27.700 5 25.400 7.500 25.200 11H32v13H18Z" />
+            </svg>
+            <blockquote>{quote}</blockquote>
+            <figcaption>
+              <span class="initials" aria-hidden="true">
+                {initials(name)}
+              </span>
+              <span>
+                <strong>{name}</strong>
+                <span class="role">{role}</span>
+              </span>
+            </figcaption>
+          </figure>
+        </li>
+      ))}
+    </ul>
+  </div>
+  <div class="controls" data-reviews-controls hidden>
+    <button type="button" aria-label="Previous review" data-reviews-previous>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m15 5-7 7 7 7" />
+      </svg>
+    </button>
+    <button type="button" aria-label="Pause reviews" data-reviews-toggle>
+      <svg class="pause" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 6v12M15 6v12" />
+      </svg>
+      <svg class="play" viewBox="0 0 24 24" aria-hidden="true">
+        <path d="M9 6.500v11l8.500-5.500Z" fill="currentColor" />
+      </svg>
+    </button>
+    <button type="button" aria-label="Next review" data-reviews-next>
+      <svg viewBox="0 0 24 24" aria-hidden="true">
+        <path d="m9 5 7 7-7 7" />
+      </svg>
+    </button>
+  </div>
 </section>
+
+<script>
+  import '../../scripts/reviews';
+</script>
 
 <style>
   section {
-    max-width: var(--content-width);
-    margin: 0 auto;
-    padding: var(--section-space) var(--gutter);
+    --card-width: 440px;
+    --card-gap: 24px;
+
+    padding: var(--section-space) 0;
+    background: var(--color-paper-dim);
   }
 
   .heading {
-    margin-bottom: 48px;
+    margin-bottom: 40px;
+    padding: 0 var(--gutter);
     text-align: center;
   }
 
-  ul {
-    display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
-    gap: 20px;
+  /*
+   * Without JavaScript this is a normal sideways-scrolling row. The width limit leaves enough
+   * cards outside the window for an endless loop, even on very wide screens.
+   */
+  .window {
+    max-width: 2200px;
+    margin: 0 auto;
+    padding: 16px 0 32px;
+    overflow-x: auto;
+    mask-image: linear-gradient(90deg, transparent, black 7%, black 93%, transparent);
+    touch-action: pan-y pinch-zoom;
   }
 
+  .window:global(.is-ready) {
+    overflow: hidden;
+    cursor: grab;
+  }
+
+  .window:global(.is-ready):active {
+    cursor: grabbing;
+  }
+
+  ul {
+    display: flex;
+  }
+
+  /* The gap is part of the slide, so that it repeats correctly in the loop. */
   li {
+    flex: 0 0 calc(var(--card-width) + var(--card-gap));
+    box-sizing: border-box;
+    padding: 0 calc(var(--card-gap) / 2);
+  }
+
+  figure {
     display: flex;
     flex-direction: column;
-    gap: 18px;
-    justify-content: space-between;
-    padding: 28px 26px;
-    border-radius: 20px;
+    box-sizing: border-box;
+    height: 100%;
+    margin: 0;
+    padding: 36px;
+    border-radius: 28px;
     background: var(--color-white);
-    box-shadow: var(--shadow-card);
+    box-shadow:
+      0 1px 2px oklch(var(--ink) / 0.04),
+      0 12px 32px oklch(var(--ink) / 0.06);
+  }
+
+  .mark {
+    fill: var(--color-accent);
   }
 
   blockquote {
-    font-size: 16px;
-    line-height: 1.55;
+    margin: 20px 0 32px;
+    font-size: 22px;
+    font-weight: 600;
+    letter-spacing: -0.015em;
+    line-height: 1.36;
+    text-wrap: pretty;
   }
 
-  .name {
-    font-size: 14px;
+  figcaption {
+    display: flex;
+    gap: 14px;
+    align-items: center;
+    margin-top: auto;
+    font-size: 15px;
+    line-height: 1.4;
+  }
+
+  .initials {
+    display: grid;
+    flex-shrink: 0;
+    place-items: center;
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: oklch(var(--accent) / 0.12);
+    color: oklch(0.42 0.09 240);
+    font-size: 15px;
     font-weight: 700;
+  }
+
+  strong,
+  .role {
+    display: block;
   }
 
   .role {
     color: var(--color-text-muted);
-    font-size: 13.5px;
+  }
+
+  .controls {
+    display: flex;
+    gap: 12px;
+    justify-content: center;
+    margin-top: 8px;
+  }
+
+  button {
+    display: grid;
+    place-items: center;
+    width: 48px;
+    height: 48px;
+    padding: 0;
+    border: none;
+    border-radius: 50%;
+    background: var(--color-white);
+    color: var(--color-ink);
+    box-shadow: 0 1px 3px oklch(var(--ink) / 0.12);
+    cursor: pointer;
+    transition:
+      background 0.2s ease,
+      color 0.2s ease,
+      transform 0.2s var(--ease-out);
+  }
+
+  @media (hover: hover) {
+    button:hover {
+      background: var(--color-ink);
+      color: var(--color-paper);
+    }
+  }
+
+  button:active {
+    transform: scale(0.92);
+  }
+
+  button svg {
+    width: 22px;
+    height: 22px;
+    fill: none;
+    stroke: currentColor;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2.2;
+  }
+
+  [data-paused] .pause,
+  button:not([data-paused]) .play {
+    display: none;
+  }
+
+  /* One card at a time, with the edges of its neighbors showing that there are more. */
+  @media (max-width: 880px) {
+    section {
+      --card-width: min(82vw, 420px);
+      --card-gap: 14px;
+    }
+
+    .heading {
+      margin-bottom: 20px;
+    }
+
+    .window {
+      mask-image: none;
+    }
+
+    figure {
+      padding: 28px 26px;
+      border-radius: 24px;
+    }
+
+    blockquote {
+      margin: 18px 0 28px;
+      font-size: 20px;
+    }
   }
 </style>

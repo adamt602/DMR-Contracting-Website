@@ -172,6 +172,57 @@ test('home page statistics count up to their final values', async ({ page }) => 
   await expect(values).toHaveText(['33+', '840+', '12M+', '0.8', '95%']);
 });
 
+test.describe('client reviews', () => {
+  const position = (page: Page) =>
+    page
+      .locator('[data-reviews-window] li')
+      .first()
+      .evaluate((card) => card.getBoundingClientRect().x);
+  const moves = async (page: Page) => {
+    const before = await position(page);
+    await page.waitForTimeout(400);
+    return Math.abs((await position(page)) - before) > 2;
+  };
+
+  test.beforeEach(async ({ page }) => {
+    await page.goto('/');
+    await page.locator('[data-reviews]').scrollIntoViewIfNeeded();
+    await expect(page.getByRole('button', { name: 'Pause reviews' })).toBeVisible();
+    await page.locator('[data-reviews-controls]').scrollIntoViewIfNeeded();
+  });
+
+  test('glide by themselves until paused', async ({ page }) => {
+    await expect.poll(() => moves(page)).toBe(true);
+    await page.getByRole('button', { name: 'Pause reviews' }).click();
+    expect(await moves(page)).toBe(false);
+    await page.getByRole('button', { name: 'Play reviews' }).click();
+    await expect.poll(() => moves(page)).toBe(true);
+  });
+
+  test('pause under the mouse', async ({ page, isMobile }) => {
+    test.skip(isMobile, 'needs a mouse');
+    await page.locator('[data-reviews-window]').hover();
+    expect(await moves(page)).toBe(false);
+    await page.mouse.move(5, 5);
+    await expect.poll(() => moves(page)).toBe(true);
+  });
+
+  test('arrows center one review and stop the gliding', async ({ page }) => {
+    await page.getByRole('button', { name: 'Next review' }).click();
+    await expect(page.getByRole('button', { name: 'Play reviews' })).toBeVisible();
+    await expect.poll(() => moves(page)).toBe(false);
+    const offCenter = await page.locator('[data-reviews-window] li').evaluateAll((cards) =>
+      Math.min(
+        ...cards.map((card) => {
+          const { x, width } = card.getBoundingClientRect();
+          return Math.abs(x + width / 2 - document.documentElement.clientWidth / 2);
+        }),
+      ),
+    );
+    expect(offCenter).toBeLessThan(3);
+  });
+});
+
 test.describe('quote form', () => {
   test.beforeEach(async ({ page }) => {
     await page.goto('/get-a-quote');
