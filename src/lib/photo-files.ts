@@ -13,3 +13,6 @@ export function photoFiles(id: string, widths: number[]): PhotoFiles {
     srcset: widths.map((width) => `${file(width)} ${width}w`).join(', '),
   };
 }
+
+/** CSS background that shows a blurred version of the photo while it downloads. */
+export const previewImage = (preview: string) => `url(data:image/webp;base64,${preview})`;

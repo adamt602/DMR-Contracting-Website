@@ -1,7 +1,7 @@
-import { photoFiles } from '../lib/photo-files';
+import { photoFiles, previewImage } from '../lib/photo-files';
 import { arrangeWall, BLOCK_SIZE } from '../lib/photo-wall';
 import { initFilterBar } from './filter-bar';
-import { reducedMotion } from './media';
+import { desktopLayout, reducedMotion } from './media';
 import { isPlainClick, openViewer, preloadViewerFor } from './photo-viewer';
 
 /** The gallery wall: random photos, "Shuffle", filters, "Show more", and the photo viewer. */
@@ -12,7 +12,7 @@ export interface GalleryData {
   category: string;
   summary?: string;
   url?: string;
-  photos: { id: string; width: number; height: number; widths: number[] }[];
+  photos: { id: string; width: number; height: number; widths: number[]; preview: string }[];
 }
 
 interface WallState {
@@ -20,8 +20,8 @@ interface WallState {
   shown: number;
 }
 
-const LEAVE_MS = 220;
-const LEAVE_STAGGER_MS = 25;
+const LEAVE_MS = 160;
+const LEAVE_STAGGER_MS = 15;
 /** Photos of the first block that are on screen when the page opens. */
 const EAGER_COUNT = 5;
 
@@ -54,7 +54,7 @@ if (wall && template && data && count && more && shuffleButton) {
   /** Changes with every new wall, so a slower earlier change cannot overwrite it. */
   let change = 0;
 
-  // Each photo appears once its tile is on screen and the file has arrived.
+  // Tiles animate in when they reach the screen.
   const observer = new IntersectionObserver(
     (entries) => {
       for (const { isIntersecting, target } of entries) {
@@ -66,6 +66,18 @@ if (wall && template && data && count && more && shuffleButton) {
     { threshold: 0.1 },
   );
 
+  /**
+   * Tells the browser how wide a tile is, scaled down on high-resolution screens: the wall is an
+   * overview, and speed matters more than the last bit of sharpness. The viewer shows full quality.
+   */
+  const tileSizes = (isLarge: boolean) => {
+    const desktop = desktopLayout.matches;
+    const columns = (desktop ? 4 : 2) / (isLarge ? 2 : 1);
+    const density = isLarge && !desktop ? 1.8 : 1.35;
+    const scale = Math.min(1, density / devicePixelRatio);
+    return `${Math.round((wall.clientWidth / columns) * scale)}px`;
+  };
+
   const createTile = (index: number) => {
     const photo = order[index];
     const tile = template.content.firstElementChild?.cloneNode(true) as HTMLAnchorElement;
@@ -74,16 +86,14 @@ if (wall && template && data && count && more && shuffleButton) {
     const position = index % BLOCK_SIZE;
 
     tile.href = photo.src;
+    tile.style.backgroundImage = previewImage(photo.preview);
     tile.style.setProperty('--position', String(position));
     label.textContent = photo.building;
     image.alt = photo.alt;
     image.loading = index < EAGER_COUNT ? 'eager' : 'lazy';
     if (index === 0) image.fetchPriority = 'high';
     image.addEventListener('load', () => tile.classList.add('is-loaded'), { once: true });
-    image.sizes =
-      position === 0 || position === BLOCK_SIZE - 1
-        ? '(max-width: 880px) calc(100vw - 48px), min(50vw, 690px)'
-        : '(max-width: 880px) 50vw, min(25vw, 340px)';
+    image.sizes = tileSizes(position === 0 || position === BLOCK_SIZE - 1);
     image.srcset = photo.srcset;
     image.src = photo.src;
     observer.observe(tile);

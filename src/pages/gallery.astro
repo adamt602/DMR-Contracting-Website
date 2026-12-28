@@ -10,7 +10,13 @@ const sets = await getGallery();
 const total = sets.reduce((sum, { photos }) => sum + photos.length, 0);
 const data: GalleryData[] = sets.map(({ photos, ...set }) => ({
   ...set,
-  photos: photos.map(({ id, width, height, widths }) => ({ id, width, height, widths })),
+  photos: photos.map(({ id, width, height, widths, preview }) => ({
+    id,
+    width,
+    height,
+    widths,
+    preview,
+  })),
 }));
 // Keeps text in the data from closing the script element early.
 const json = JSON.stringify(data).replaceAll('<', '\\u003c');
@@ -154,7 +160,7 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
     aspect-ratio: 3 / 2;
     overflow: hidden;
     border-radius: 12px;
-    background: oklch(0.92 0.004 90);
+    background: oklch(0.92 0.004 90) center / cover;
     cursor: zoom-in;
   }
 
@@ -176,14 +182,26 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
     height: 100%;
     object-fit: cover;
     opacity: 0;
-    transform: scale(1.18);
     transition:
-      opacity 0.7s ease,
-      transform 1.1s var(--ease-out);
-    transition-delay: calc(var(--position) * 55ms);
+      opacity 0.25s ease,
+      transform 0.6s var(--ease-out);
   }
 
-  .tile:global(.is-loaded.is-on-screen) img {
+  .tile:global(.is-loaded) img {
+    opacity: 1;
+  }
+
+  /* Tiles rise into place with their blurred preview, without waiting for the download. */
+  a.tile {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+    transition:
+      opacity 0.35s ease,
+      transform 0.5s var(--ease-out);
+    transition-delay: calc(var(--position) * 30ms);
+  }
+
+  a.tile:global(.is-on-screen) {
     opacity: 1;
     transform: none;
   }
@@ -211,9 +229,8 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
     transform: none;
   }
 
-  .tile:global(.is-loaded.is-on-screen):hover img {
+  .tile:hover img {
     transform: scale(1.05);
-    transition-delay: 0s;
   }
 
   /* The end of a list, or a short one: equal tiles in rows of up to three. */
@@ -301,7 +318,7 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .tile img {
+    a.tile {
       transform: none;
       transition-delay: 0s;
     }

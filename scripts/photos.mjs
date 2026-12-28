@@ -43,7 +43,12 @@ if (!Number.isInteger(concurrency) || concurrency < 1) fail(['--concurrency must
 sharp.concurrency(1);
 
 const settings = hash(
-  JSON.stringify([config.widths, config.quality, sharp.versions.vips.split('.')[0]]),
+  JSON.stringify([
+    config.widths,
+    config.quality,
+    config.qualityByWidth,
+    sharp.versions.vips.split('.')[0],
+  ]),
 );
 
 function hash(data) {
@@ -172,7 +177,11 @@ async function processPhoto(id, file, fingerprint, social) {
     let data = await photo
       .clone()
       .resize({ width: target })
-      .webp({ quality: config.quality, effort: 5, smartSubsample: true })
+      .webp({
+        quality: config.qualityByWidth[target] ?? config.quality,
+        effort: 5,
+        smartSubsample: true,
+      })
       .toBuffer();
     // An original that is already a clean, compact WebP is copied instead of compressed again.
     const reusable =
@@ -196,6 +205,8 @@ async function processPhoto(id, file, fingerprint, social) {
     await writeSafely(photoFile(id, 'social.jpg'), data);
     bytes += data.length;
   }
+  // A dozen pixels, stored in the manifest, that pages show as a blur until the photo arrives.
+  const preview = await photo.clone().resize({ width: 12 }).webp({ quality: 20 }).toBuffer();
   return {
     original: file.split(path.sep).join('/'),
     originalHash: fingerprint,
@@ -205,6 +216,7 @@ async function processPhoto(id, file, fingerprint, social) {
     height,
     widths,
     ...(social && { social }),
+    preview: preview.toString('base64'),
     bytes,
   };
 }

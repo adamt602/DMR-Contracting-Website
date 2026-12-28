@@ -1,6 +1,7 @@
 ---
 /** A responsive photo. Lazy by default; set `priority` for the main photo at the top of a page. */
 import type { HTMLAttributes } from 'astro/types';
+import { previewImage } from '../../lib/photo-files';
 import { photoSizes, type Photo } from '../../lib/photos';
 
 interface Props extends Pick<HTMLAttributes<'img'>, 'class' | 'fetchpriority'> {
@@ -37,6 +38,6 @@ const image = {
     sizes={photoSizes[size]}
     srcset={photo.srcset}
     src={photo.src}
-    style={`aspect-ratio:${photo.width}/${photo.height}`}
+    style={`aspect-ratio:${photo.width}/${photo.height};background:${previewImage(photo.preview)} center/cover`}
   />
 )}

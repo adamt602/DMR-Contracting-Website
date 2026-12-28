@@ -11,6 +11,8 @@ export interface Photo extends PhotoFiles {
   height: number;
   /** Widths of the published versions, smallest first. */
   widths: number[];
+  /** Tiny version, as base64 WebP; see `previewImage`. */
+  preview: string;
   /** Sharing preview; only main project photos have one. */
   socialSrc?: string;
 }
@@ -19,6 +21,7 @@ interface ManifestEntry {
   width: number;
   height: number;
   widths: number[];
+  preview: string;
   social?: boolean;
 }
 
@@ -34,6 +37,7 @@ export function getPhoto(id: string): Photo {
     width: entry.width,
     height: entry.height,
     widths: entry.widths,
+    preview: entry.preview,
     ...photoFiles(id, entry.widths),
     socialSrc: entry.social ? `/images/${id}-social.jpg` : undefined,
   };
