@@ -1,37 +1,24 @@
 ---
 title: CrewDeck Privacy Policy
-description: How DMR Contracting Inc. handles information in DMR CrewDeck, an internal business application.
-status: draft
+description: How DMR Contracting Inc. handles information in CrewDeck, an internal business application for authorized personnel.
+status: approved
+effectiveDate: December 28, 2026
 ---
 
-[TO CONFIRM: company approval of this text.]
+CrewDeck is an internal business application operated by DMR Contracting Inc. for authorized personnel only.
 
-This policy applies to DMR CrewDeck, an internal business application operated by DMR Contracting Inc. ("DMR") for its authorized personnel.
+**Google information we receive.** If you sign in with Google, CrewDeck requests only the `openid` and `email` permissions. We receive your Google account identifier, your email address, and whether Google has verified that address. We do not access your Gmail, contacts, calendar, or files.
 
-## Google user data
+**How we use it.** We use it only to sign you in, confirm your identity, and show which Google account is connected.
 
-If you sign in with Google, CrewDeck receives your name, email address, profile picture, and Google account identifier. We use this information only to confirm your identity and give you access to your CrewDeck account. We store what is needed to link your Google account to your CrewDeck account. CrewDeck does not access your Gmail, Drive, Calendar, contacts, or other Google data.
+**Storage and protection.** We store your Google account identifier and email address. We do not keep Google access, refresh, or ID tokens. Connections to the CrewDeck website use HTTPS, and access to stored information is restricted.
 
-## Other information
+**Sharing.** We do not sell Google user data, use it for advertising, or use it to train AI models. We share it only with service providers that carry or secure our internet traffic, or when required by law.
 
-CrewDeck also holds account details, information entered while using it, and basic technical information needed to run and secure it. We use this information only for DMR business.
+**Retention and deletion.** We keep this information until you disconnect Google in CrewDeck or we delete it at your request. Backup copies may remain until those backups are deleted.
 
-## Sharing
+**Other information.** CrewDeck also processes work-related information about authorized personnel, including location, communications, and device information from company-issued phones. CrewDeck uses only the cookies and browser storage needed to operate. Service providers may process this information to help us operate CrewDeck.
 
-We do not sell your information or use it for advertising. We share it only with service providers that help us operate CrewDeck, or when the law requires it.
+**Contact.** For questions, corrections, or deletion requests, email [office@dmrcontractinginc.com](mailto:office@dmrcontractinginc.com).
 
-## Protection
-
-Access to CrewDeck is limited to people authorized by DMR, and information is encrypted when it is sent between your device and CrewDeck.
-
-## Keeping and deleting information
-
-We keep information while your account is active and as long as needed for business or legal reasons. You can remove CrewDeck's access in your Google account settings at any time. To request access to your information, a correction, or deletion, contact us. We may need to keep some records where the law requires it.
-
-## Changes
-
-We may update this policy. The current version is published on this page.
-
-## Contact
-
-Email [office@dmrcontractinginc.com](mailto:office@dmrcontractinginc.com) or call [661-269-1899](tel:+16612691899).
+**Changes.** We will post any changes on this page and update the effective date.
