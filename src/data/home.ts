@@ -148,11 +148,6 @@ export const testimonials = [
     role: 'Superintendent, Union Development Group',
   },
   {
-    quote: 'Their crews showed up on time, every time, across a 220,000 sq ft school campus.',
-    name: 'Priya Nair',
-    role: 'Construction Manager, Northgate USD',
-  },
-  {
     quote: 'We’ve used DMR on three office towers now. Consistent quality, no surprises.',
     name: 'James Whitfield',
     role: 'VP Development, Meridian Group',
@@ -161,11 +156,6 @@ export const testimonials = [
     quote: 'Fast, clean tenant improvement work in a fully occupied retail center.',
     name: 'Sara Boyd',
     role: 'Property Manager, Union Row',
-  },
-  {
-    quote: 'Their safety record and documentation made our federal review painless.',
-    name: 'Carlos Vega',
-    role: 'Contracting Officer, GSA',
   },
   {
     quote: 'Best acoustic ceiling install we’ve had on a multifamily project.',
