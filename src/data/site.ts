@@ -9,7 +9,7 @@ export const site = {
   email: 'office@dmrcontractinginc.com',
   location: 'Los Angeles, CA',
   license: 'DMR Contracting License# 1158674',
-  copyright: '© 2026 DMR Commercial Drywall. All rights reserved.',
+  copyright: '© 2026 DMR Contracting Inc. All rights reserved.',
   quoteFormEndpoint: 'https://formspree.io/f/mgogpewk',
 } as const;
 
@@ -27,7 +27,7 @@ export const footerServices = [
   'Metal Framing',
   'Drywall Installation',
   'Fire-Rated Assemblies',
-  'Finishing & Taping',
+  'Drywall Finishing',
 ] as const;
 
 /** Add X, Facebook, or other profiles here when they exist. */

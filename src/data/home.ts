@@ -54,7 +54,7 @@ export const services = [
   {
     name: 'Healthcare (HCAI / OSHPD)',
     description:
-      "Specialized healthcare construction meeting California's strict safety, compliance, and inspection standards.",
+      'Specialized healthcare construction meeting California’s strict safety, compliance, and inspection standards.',
     icon: '<path d="M12 2 4 5.5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10v-6z" /><path d="M12 8v6M9 11h6" />',
   },
   {

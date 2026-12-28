@@ -1,11 +1,6 @@
 ---
 import { testimonials } from '../../data/home';
-
-const initials = (name: string) =>
-  name
-    .split(' ')
-    .map((word) => word[0])
-    .join('');
+import ReviewerAvatar from './ReviewerAvatar.astro';
 ---
 
 <section aria-labelledby="reviews-title" data-reviews>
@@ -18,7 +13,7 @@ const initials = (name: string) =>
   {/* The script removes the tab stop: it is only for scrolling this row with the keyboard. */}
   <div class="window" role="region" aria-label="Reviews" tabindex="0" data-reviews-window>
     <ul>
-      {testimonials.map(({ quote, name, role }) => (
+      {testimonials.map(({ quote, name, role }, index) => (
         <li>
           <figure>
             <svg class="mark" viewBox="0 0 32 24" width="32" height="24" aria-hidden="true">
@@ -26,9 +21,7 @@ const initials = (name: string) =>
             </svg>
             <blockquote>{quote}</blockquote>
             <figcaption>
-              <span class="initials" aria-hidden="true">
-                {initials(name)}
-              </span>
+              <ReviewerAvatar index={index} />
               <span>
                 <strong>{name}</strong>
                 <span class="role">{role}</span>
@@ -147,19 +140,6 @@ const initials = (name: string) =>
     margin-top: auto;
     font-size: 15px;
     line-height: 1.4;
-  }
-
-  .initials {
-    display: grid;
-    flex-shrink: 0;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    border-radius: 50%;
-    background: oklch(var(--accent) / 0.12);
-    color: oklch(0.42 0.09 240);
-    font-size: 15px;
-    font-weight: 700;
   }
 
   strong,

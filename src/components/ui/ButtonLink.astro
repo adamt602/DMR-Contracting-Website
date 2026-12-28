@@ -2,14 +2,12 @@
 interface Props {
   href: string;
   variant?: 'dark' | 'light' | 'outline';
-  /** Smaller uppercase label. */
-  caps?: boolean;
 }
 
-const { href, variant = 'dark', caps = false } = Astro.props;
+const { href, variant = 'dark' } = Astro.props;
 ---
 
-<a class:list={['button', variant, { caps }]} href={href}>
+<a class:list={['button', variant]} href={href}>
   <slot />
 </a>
 
@@ -23,13 +21,13 @@ const { href, variant = 'dark', caps = false } = Astro.props;
     font-size: 15px;
     font-weight: 600;
     text-decoration: none;
-    transition: background 0.25s ease;
+    transition:
+      background 0.25s ease,
+      transform 0.2s var(--ease-out);
   }
 
-  .caps {
-    font-size: 13.5px;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
+  .button:active {
+    transform: scale(0.97);
   }
 
   .dark {

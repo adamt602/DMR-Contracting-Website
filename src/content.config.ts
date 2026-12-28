@@ -22,7 +22,6 @@ const projects = defineCollection({
     /** Card on the projects page. Omit to keep the project off that page. */
     listing: z
       .strictObject({
-        name: z.string().optional(),
         address: z.string().optional(),
         /** Also used as the filter button label. */
         category: z.string(),

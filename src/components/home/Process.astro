@@ -1,104 +1,185 @@
 ---
 import { processSteps } from '../../data/home';
+import WallBuild from './WallBuild.astro';
 ---
 
-<section>
-  <div class="heading">
-    <p class="eyebrow">Our Process</p>
-    <h2 class="section-title">From preconstruction to punch list.</h2>
+<section aria-labelledby="process-title" data-process>
+  <div class="inner">
+    <div class="heading">
+      <p class="eyebrow">Our Process</p>
+      <h2 class="section-title" id="process-title">
+        From preconstruction to punch list.
+      </h2>
+      <p class="intro">Watch a wall go up in six steps, or choose one.</p>
+    </div>
+    <div class="stage">
+      <WallBuild />
+    </div>
+    <ol>
+      {processSteps.map(({ name, description }, index) => (
+        <li>
+          <button type="button" data-process-step={index + 1}>
+            <span class="number">{index + 1}</span>
+            <span>
+              <strong>{name}</strong>
+              <span class="description">{description}</span>
+            </span>
+          </button>
+        </li>
+      ))}
+    </ol>
   </div>
-  <ol data-reveal>
-    {processSteps.map(({ name, description }) => (
-      <li>
-        <h3>{name}</h3>
-        <p>{description}</p>
-      </li>
-    ))}
-  </ol>
 </section>
+
+<script>
+  import '../../scripts/process';
+</script>
 
 <style>
   section {
     padding: var(--section-space) var(--gutter);
-    background: var(--color-paper-dim);
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  .inner {
+    display: grid;
+    grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr);
+    gap: 48px 56px;
+    align-items: center;
+    max-width: var(--content-width);
+    margin: 0 auto;
   }
 
   .heading {
-    margin-bottom: 72px;
+    grid-column: 1 / -1;
     text-align: center;
+  }
+
+  .eyebrow {
+    color: var(--color-accent-on-dark);
+  }
+
+  .intro {
+    margin-top: 16px;
+    color: var(--color-text-on-dark);
+    font-size: 17px;
+  }
+
+  .stage {
+    overflow: hidden;
+    border-radius: 24px;
+    box-shadow: 0 0 0 1px oklch(var(--paper) / 0.1);
   }
 
   ol {
-    position: relative;
     display: grid;
-    grid-template-columns: repeat(6, 1fr);
-    gap: 8px;
-    max-width: var(--content-width);
-    margin: 0 auto;
-    padding-top: 8px;
+    gap: 6px;
   }
 
-  li {
+  button {
     display: flex;
-    flex-direction: column;
+    position: relative;
+    gap: 18px;
     align-items: center;
-    counter-increment: step;
-    text-align: center;
+    width: 100%;
+    padding: 15px 18px;
+    overflow: hidden;
+    border: none;
+    border-radius: 16px;
+    background: none;
+    color: inherit;
+    text-align: left;
+    cursor: pointer;
+    transition: background 0.3s ease;
   }
 
-  li::before {
-    content: counter(step);
-    display: flex;
+  button:hover,
+  button[aria-current] {
+    background: oklch(var(--paper) / 0.08);
+  }
+
+  button:focus-visible {
+    outline-color: var(--color-accent-on-dark);
+    outline-offset: -2px;
+  }
+
+  /* Fills while a step is playing, so it is clear that the next one follows by itself. */
+  button::after {
+    content: '';
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    left: 0;
+    height: 3px;
+    background: var(--color-accent-on-dark);
+    transform: scaleX(0);
+    transform-origin: left;
+  }
+
+  [data-playing] button[aria-current]::after {
+    animation: fill var(--step-time) linear both;
+  }
+
+  @keyframes fill {
+    to {
+      transform: scaleX(1);
+    }
+  }
+
+  .number {
+    display: grid;
     flex-shrink: 0;
-    align-items: center;
-    justify-content: center;
-    width: 36px;
-    height: 36px;
-    margin-bottom: 16px;
+    place-items: center;
+    width: 40px;
+    height: 40px;
     border-radius: 50%;
+    background: oklch(var(--paper) / 0.1);
+    font-size: 16px;
+    font-weight: 700;
+    transition:
+      background 0.3s ease,
+      transform 0.4s var(--ease-out);
+  }
+
+  button:global(.is-done) .number,
+  button[aria-current] .number {
     background: var(--color-accent);
-    color: var(--color-paper);
-    font-size: 15px;
-    font-weight: 700;
   }
 
-  h3 {
-    margin-bottom: 6px;
-    font-size: 15px;
-    font-weight: 700;
+  button[aria-current] .number {
+    transform: scale(1.12);
   }
 
-  li p {
-    max-width: 170px;
-    color: var(--color-text-muted);
-    font-size: 14px;
+  strong,
+  .description {
+    display: block;
+  }
+
+  strong {
+    font-size: 17px;
+  }
+
+  .description {
+    margin-top: 2px;
+    color: var(--color-text-on-dark);
+    font-size: 15px;
     line-height: 1.4;
   }
 
   @media (max-width: 880px) {
-    .heading {
-      margin-bottom: 40px;
-    }
-
-    ol {
-      grid-template-columns: 1fr;
+    .inner {
+      grid-template-columns: minmax(0, 1fr);
       gap: 24px;
     }
 
-    li {
-      display: grid;
-      grid-template-columns: 36px 1fr;
-      column-gap: 16px;
-      text-align: left;
+    .stage {
+      margin: 0 -8px;
+      border-radius: 18px;
     }
 
-    li::before {
-      grid-row: span 2;
-      margin: 0;
-    }
-
-    li p {
-      max-width: none;
+    button {
+      padding: 11px 12px;
     }
   }
 </style>

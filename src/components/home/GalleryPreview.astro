@@ -1,8 +1,9 @@
 ---
+import '../../styles/photo-block.css';
 import { homeGalleryPhotos } from '../../data/gallery';
 import { getPhoto } from '../../lib/photos';
 import ButtonLink from '../ui/ButtonLink.astro';
-import PhotoColumns from '../ui/PhotoColumns.astro';
+import PhotoImage from '../ui/PhotoImage.astro';
 ---
 
 <section id="gallery">
@@ -11,11 +12,32 @@ import PhotoColumns from '../ui/PhotoColumns.astro';
     <h2 class="section-title">A closer look at the work.</h2>
     <p class="intro">Framing, finishing, and detail shots from recent commercial builds.</p>
   </div>
-  <PhotoColumns photos={homeGalleryPhotos.map(getPhoto)} columns={3} subject="Recent work" />
+  <div class="photo-block">
+    {homeGalleryPhotos.map(getPhoto).map((photo, index, { length }) => (
+      <a
+        href={photo.src}
+        data-photo-link
+        data-reveal
+        data-reveal-threshold="0.05"
+        data-reveal-stagger="5x70"
+      >
+        <PhotoImage
+          photo={photo}
+          alt={`Recent work, photo ${index + 1}`}
+          size={index === 0 || index === length - 1 ? 'halfWidth' : 'quarterWidth'}
+          class="cover-image"
+        />
+      </a>
+    ))}
+  </div>
   <div class="action">
     <ButtonLink href="/gallery">See All Photos →</ButtonLink>
   </div>
 </section>
+
+<script>
+  import '../../scripts/photo-links';
+</script>
 
 <style>
   section {
@@ -34,6 +56,20 @@ import PhotoColumns from '../ui/PhotoColumns.astro';
     margin: 16px auto 0;
     color: var(--color-text-muted);
     font-size: 17px;
+  }
+
+  a {
+    --reveal-duration: 0.6s;
+
+    cursor: zoom-in;
+  }
+
+  a :global(img) {
+    transition: transform 0.6s var(--ease-out);
+  }
+
+  a:hover :global(img) {
+    transform: scale(1.05);
   }
 
   .action {

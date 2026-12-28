@@ -108,6 +108,23 @@ button {
   letter-spacing: -0.02em;
 }
 
+/* Headings rise into place as they scroll into view, in browsers that support it. */
+@supports (animation-timeline: view()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .section-title {
+      animation: rise linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 140%;
+    }
+  }
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(36px);
+  }
+}
+
 /* Visible cue that a whole card is a link. */
 .card-action {
   margin-top: 16px;

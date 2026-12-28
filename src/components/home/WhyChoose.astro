@@ -7,15 +7,19 @@ const lobby = getPhoto('gallery/the-june-hotel/the-june-hotel-01-lobby');
 ---
 
 <section>
-  <div class="photo">
+  <div class="photo" data-reveal>
     <PhotoImage photo={lobby} alt="Finished hotel lobby" size="halfWidth" class="cover-image" />
   </div>
-  <div data-reveal>
+  <div>
     <p class="eyebrow">Why Choose DMR</p>
     <h2>Built for contractors who need it done right, on time.</h2>
     <ul>
       {reasons.map(({ title, description }) => (
-        <li>
+        <li data-reveal data-reveal-stagger="5x110">
+          <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true">
+            <circle cx="12" cy="12" r="12" />
+            <path d="m7 12.500 3.500 3.500L17 9" pathLength="1" />
+          </svg>
           <h3>{title}</h3>
           <p>{description}</p>
         </li>
@@ -62,18 +66,42 @@ const lobby = getPhoto('gallery/the-june-hotel/the-june-hotel-01-lobby');
 
   li {
     position: relative;
-    padding-left: 28px;
+    padding-left: 44px;
   }
 
-  li::before {
-    content: '';
+  li {
+    --reveal-shift: 18px;
+    --reveal-duration: 0.6s;
+  }
+
+  svg {
     position: absolute;
-    top: 9px;
+    top: -2px;
     left: 0;
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--color-accent);
+  }
+
+  circle {
+    fill: var(--color-accent);
+  }
+
+  path {
+    fill: none;
+    stroke: var(--color-white);
+    stroke-dasharray: 1;
+    stroke-linecap: round;
+    stroke-linejoin: round;
+    stroke-width: 2.4;
+  }
+
+  /* The check mark is drawn when its line appears. */
+  :global(.is-revealed) path {
+    animation: check 0.5s ease 0.25s backwards;
+  }
+
+  @keyframes check {
+    from {
+      stroke-dashoffset: 1;
+    }
   }
 
   h3 {

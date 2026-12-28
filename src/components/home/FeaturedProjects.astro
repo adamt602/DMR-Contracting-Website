@@ -15,9 +15,11 @@ const total = (await getProjectCards()).length;
     </div>
     <p>From single-suite tenant improvements to multi-story ground-up builds.</p>
   </div>
-  <div class="grid" data-reveal data-reveal-threshold="0.1">
+  <div class="grid">
     {projects.map((project) => (
-      <ProjectCard project={project} heading="h3" />
+      <div data-reveal data-reveal-threshold="0.1" data-reveal-stagger="3x110">
+        <ProjectCard project={project} heading="h3" />
+      </div>
     ))}
   </div>
   <div class="action">

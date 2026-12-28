@@ -2,9 +2,9 @@
 import { site } from '../../data/site';
 
 const steps = [
-  { title: '1. Review —', text: 'we read your scope and check availability.' },
-  { title: '2. Follow-up —', text: 'a project lead calls within one business day.' },
-  { title: '3. Estimate —', text: 'a detailed quote based on your timeline and scope.' },
+  { title: 'Review', text: 'We read your scope and check availability.' },
+  { title: 'Follow-up', text: 'A project lead calls within one business day.' },
+  { title: 'Estimate', text: 'A detailed quote based on your timeline and scope.' },
 ];
 ---
 
@@ -35,7 +35,8 @@ const steps = [
     <ol>
       {steps.map(({ title, text }) => (
         <li>
-          <strong>{title}</strong> {text}
+          <strong>{title}</strong>
+          <span>{text}</span>
         </li>
       ))}
     </ol>
@@ -116,7 +117,28 @@ const steps = [
     line-height: 1.5;
   }
 
+  li {
+    display: grid;
+    grid-template-columns: 32px 1fr;
+    column-gap: 14px;
+    counter-increment: step;
+  }
+
+  li::before {
+    content: counter(step);
+    display: grid;
+    grid-row: span 2;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    border-radius: 50%;
+    background: var(--color-accent);
+    color: var(--color-paper);
+    font-weight: 700;
+  }
+
   strong {
     color: var(--color-ink);
+    font-size: 15px;
   }
 </style>

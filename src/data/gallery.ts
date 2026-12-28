@@ -1,12 +1,15 @@
-/** Photos shown in the home page "Project Gallery" section. */
+/** Ten photos for the home page "Project Gallery" section; the first and last are shown large. */
 export const homeGalleryPhotos = [
-  'projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10',
-  'projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior',
-  'projects/the-garland-building/the-garland-building-11-stairs',
   'gallery/the-june-hotel/the-june-hotel-05-lobby',
+  'projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10',
   'gallery/framestore/framestore-01-rooftop',
-  'gallery/the-june-hotel/the-june-hotel-07-patio-bar',
   'projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01',
+  'gallery/the-june-hotel/the-june-hotel-02-lobby-bar',
+  'projects/the-garland-building/the-garland-building-04-lobby',
+  'projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02',
+  'projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite',
+  'projects/method-studios/method-studios-06-screening-room',
+  'projects/method-studios/method-studios-05-lobby',
 ];
 
 /** Photo sets in the gallery that do not have a project page. */

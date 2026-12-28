@@ -1,4 +1,5 @@
 ---
+import '../styles/photo-block.css';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import FilterBar from '../components/ui/FilterBar.astro';
 import PageHeader from '../components/ui/PageHeader.astro';
@@ -58,7 +59,7 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
     </div>
     {/* The empty tiles hold the space until the script fills the wall. */}
     <div class="wall" data-gallery-wall>
-      <div class="block">
+      <div class="photo-block">
         {Array.from({ length: BLOCK_SIZE }, () => (
           <div class="tile" />
         ))}
@@ -144,35 +145,9 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
     gap: 14px;
   }
 
-  /*
-   * Ten tiles in four rows: a large one at the top left and at the bottom right, and eight small
-   * ones around them. On phones: large, four pairs, large.
-   */
-  .wall :global(.block) {
-    display: grid;
-    grid-template-columns: repeat(4, minmax(0, 1fr));
-    gap: 14px;
-  }
-
   .tile {
-    display: block;
-    position: relative;
-    aspect-ratio: 3 / 2;
-    overflow: hidden;
-    border-radius: 12px;
     background: oklch(0.92 0.004 90) center / cover;
     cursor: zoom-in;
-  }
-
-  .tile:first-child,
-  .tile:last-child {
-    grid-column: span 2;
-    grid-row: span 2;
-    aspect-ratio: auto;
-  }
-
-  .tile:last-child {
-    grid-area: 3 / 3 / 5 / 5;
   }
 
   .tile img {
@@ -234,11 +209,11 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
   }
 
   /* The end of a list, or a short one: equal tiles in rows of up to three. */
-  .wall :global(.block.is-partial) {
+  .wall :global(.photo-block.is-partial) {
     grid-template-columns: repeat(min(var(--tiles), 3), minmax(0, 1fr));
   }
 
-  .wall :global(.block.is-partial) .tile {
+  .wall :global(.photo-block.is-partial) .tile {
     grid-area: auto;
     aspect-ratio: 3 / 2;
   }
@@ -296,23 +271,15 @@ const json = JSON.stringify(data).replaceAll('<', '\\u003c');
       padding: 11px 16px;
     }
 
-    .wall,
-    .wall :global(.block) {
+    .wall {
       gap: 8px;
     }
 
-    .wall :global(.block),
-    .wall :global(.block.is-partial) {
+    .wall :global(.photo-block.is-partial) {
       grid-template-columns: repeat(2, minmax(0, 1fr));
     }
 
-    .tile:first-child,
-    .tile:last-child {
-      grid-area: auto / span 2;
-      aspect-ratio: 3 / 2;
-    }
-
-    .wall :global(.block.is-partial) .tile:first-child:nth-last-child(odd) {
+    .wall :global(.photo-block.is-partial) .tile:first-child:nth-last-child(odd) {
       grid-column: span 2;
     }
   }

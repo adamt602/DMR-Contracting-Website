@@ -172,6 +172,18 @@ test('home page statistics count up to their final values', async ({ page }) => 
   await expect(values).toHaveText(['33+', '840+', '12M+', '0.8', '95%']);
 });
 
+test('the wall in the process section builds itself, or shows a chosen step', async ({ page }) => {
+  await page.goto('/');
+  const drawing = page.locator('[data-wall-build]');
+  await expect(drawing).toHaveAttribute('data-step', '0');
+  await drawing.scrollIntoViewIfNeeded();
+  await expect(drawing).toHaveAttribute('data-step', '2', { timeout: 6000 });
+  await page.getByRole('button', { name: /Drywall Install/ }).click();
+  await expect(drawing).toHaveAttribute('data-step', '4');
+  await page.waitForTimeout(3000);
+  await expect(drawing).toHaveAttribute('data-step', '4');
+});
+
 test.describe('client reviews', () => {
   const position = (page: Page) =>
     page

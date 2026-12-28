@@ -104,7 +104,7 @@ if (wall && template && data && count && more && shuffleButton) {
     const start = tiles.length;
     const length = Math.min(BLOCK_SIZE, order.length - start);
     const block = document.createElement('div');
-    block.className = length === BLOCK_SIZE ? 'block' : 'block is-partial';
+    block.className = length === BLOCK_SIZE ? 'photo-block' : 'photo-block is-partial';
     block.style.setProperty('--tiles', String(length));
     const added = Array.from({ length }, (_, offset) => createTile(start + offset));
     block.append(...added);

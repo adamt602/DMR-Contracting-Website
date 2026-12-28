@@ -77,8 +77,7 @@ The project then appears in the gallery and in the previous/next links automatic
 | `gallerySummary`  | One line shown with the project's photos in the gallery                          |
 | `galleryCategory` | Gallery filter; only needed when there is no `listing`                           |
 
-`listing.category` creates the filter button. `listing` can override `name` and
-`address` where the wording differs from the project page.
+`listing.category` creates the filter button. `listing.address` can be a shorter address.
 
 **Remove a project:** delete its JSON file and its folder in `photo-originals/`, then run
 `npm run images:optimize -- --prune`. If it is in

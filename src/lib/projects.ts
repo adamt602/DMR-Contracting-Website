@@ -68,7 +68,7 @@ function toCard({ id, data }: ProjectEntry): ProjectCard | undefined {
   return {
     ...data.listing,
     url: projectUrl(id),
-    name: data.listing.name ?? data.name,
+    name: data.name,
     address: data.listing.address ?? data.address,
     photo: getPhoto(data.listing.photo),
     hoverPhoto: getPhoto(data.listing.hoverPhoto),

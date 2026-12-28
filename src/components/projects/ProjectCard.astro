@@ -31,7 +31,10 @@ const { project, heading: Heading = 'h2', priority } = Astro.props;
   a {
     --photo-height: 280px;
 
-    display: block;
+    display: flex;
+    flex-direction: column;
+    box-sizing: border-box;
+    height: 100%;
     overflow: hidden;
     border-radius: 22px;
     background: var(--color-white);
@@ -51,6 +54,7 @@ const { project, heading: Heading = 'h2', priority } = Astro.props;
 
   .photo {
     position: relative;
+    flex-shrink: 0;
     height: var(--photo-height);
     overflow: hidden;
   }
@@ -78,8 +82,25 @@ const { project, heading: Heading = 'h2', priority } = Astro.props;
     text-transform: uppercase;
   }
 
+  /* The link text lines up along the bottom of neighboring cards. */
   .text {
+    display: flex;
+    flex: 1;
+    flex-direction: column;
     padding: 24px 26px 28px;
+  }
+
+  .text .card-action {
+    margin-top: auto;
+    padding-top: 16px;
+  }
+
+  .photo :global(.cover-image) {
+    transition: transform 0.7s var(--ease-out);
+  }
+
+  a:hover .photo :global(.cover-image) {
+    transform: scale(1.05);
   }
 
   h2,

@@ -64,14 +64,16 @@ function summarize(text: string, maxLength = 160) {
   </section>
 
   <nav class="more" aria-label="More projects">
-    <a href={previous.url} rel="prev">
-      <span>← Previous project</span>
-      <strong>{previous.name}</strong>
-    </a>
-    <a class="next" href={next.url} rel="next">
-      <span>Next project →</span>
-      <strong>{next.name}</strong>
-    </a>
+    {[
+      { project: previous, label: '← Previous project', rel: 'prev' },
+      { project: next, label: 'Next project →', rel: 'next' },
+    ].map(({ project: { url, name, heroPhoto }, label, rel }) => (
+      <a href={url} rel={rel}>
+        <PhotoImage photo={heroPhoto} alt="" size="halfWidth" class="cover-image" />
+        <span>{label}</span>
+        <strong>{name}</strong>
+      </a>
+    ))}
   </nav>
 </BaseLayout>
 
@@ -112,7 +114,7 @@ function summarize(text: string, maxLength = 160) {
     background: linear-gradient(
       180deg,
       oklch(0.06 0.005 250 / 0.55) 0%,
-      oklch(0.08 0.005 250 / 0.15) 45%,
+      oklch(0.08 0.005 250 / 0.4) 45%,
       oklch(var(--shade) / 0.9) 100%
     );
   }
@@ -245,8 +247,6 @@ function summarize(text: string, maxLength = 160) {
   }
 
   .photos {
-    --lightbox-blur: 6px;
-
     max-width: var(--content-width);
     margin: 0 auto;
     padding: 32px var(--gutter) 72px;
@@ -262,34 +262,49 @@ function summarize(text: string, maxLength = 160) {
   }
 
   .more a {
-    display: grid;
+    display: flex;
+    position: relative;
+    isolation: isolate;
+    flex-direction: column;
     gap: 6px;
-    align-content: start;
+    justify-content: flex-end;
+    min-height: 220px;
     padding: 26px 28px;
+    overflow: hidden;
     border-radius: 18px;
-    background: var(--color-white);
-    box-shadow: var(--shadow-card);
-    color: inherit;
+    color: var(--color-paper);
     text-decoration: none;
-    transition: box-shadow 0.25s ease;
   }
 
-  .more a:hover {
-    box-shadow: 0 16px 36px oklch(var(--ink) / 0.14);
+  .more a::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(0deg, oklch(var(--shade) / 0.85), oklch(var(--shade) / 0.25));
   }
 
-  .more .next {
+  .more :global(.cover-image) {
+    z-index: -2;
+    transition: transform 0.7s var(--ease-out);
+  }
+
+  .more a:hover :global(.cover-image) {
+    transform: scale(1.05);
+  }
+
+  .more [rel='next'] {
     text-align: right;
   }
 
   .more span {
-    color: var(--color-accent);
     font-size: 14px;
     font-weight: 600;
   }
 
   .more strong {
-    font-size: 18px;
+    font-size: 20px;
+    line-height: 1.25;
   }
 
   @media (max-width: 880px) {
@@ -297,6 +312,19 @@ function summarize(text: string, maxLength = 160) {
       gap: 36px;
       padding-top: 48px;
       grid-template-columns: 1fr;
+    }
+
+    .more {
+      gap: 12px;
+    }
+
+    .more a {
+      min-height: 180px;
+      padding: 18px;
+    }
+
+    .more strong {
+      font-size: 17px;
     }
   }
 </style>

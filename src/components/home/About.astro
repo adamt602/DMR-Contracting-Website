@@ -1,6 +1,17 @@
+---
+const headline =
+  'A commercial drywall specialist, built by a family that’s done this for decades.'.split(' ');
+---
+
 <section id="about">
   <p class="eyebrow">Who We Are</p>
-  <h2>A commercial drywall specialist, built by a family that's done this for decades.</h2>
+  <h2>
+    {headline.map((word, index) => (
+      <Fragment>
+        <span style={`--word:${index}`}>{word}</span>{' '}
+      </Fragment>
+    ))}
+  </h2>
   <p class="body">
     We work exclusively on commercial projects — offices, hospitals, schools, retail, and industrial
     facilities. No residential distractions. Just crews, systems, and quality control tuned for
@@ -27,6 +38,27 @@
     font-weight: 600;
     letter-spacing: -0.025em;
     line-height: 1.12;
+  }
+
+  /* The words darken one after another while the headline scrolls into view. */
+  @supports (animation-timeline: view()) {
+    @media (prefers-reduced-motion: no-preference) {
+      section {
+        view-timeline: --about;
+      }
+
+      h2 span {
+        animation: darken linear both;
+        animation-timeline: --about;
+        animation-range: entry calc(15% + var(--word) * 4%) entry calc(35% + var(--word) * 4%);
+      }
+    }
+  }
+
+  @keyframes darken {
+    from {
+      color: oklch(0.62 0.02 240);
+    }
   }
 
   .body {

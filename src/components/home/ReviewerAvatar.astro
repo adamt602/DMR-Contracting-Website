@@ -1,0 +1,41 @@
+---
+/** Drawn stand-in for a photo of the reviewer, until they send one. */
+interface Props {
+  index: number;
+}
+
+const { index } = Astro.props;
+const looks = [
+  { background: '#d5e4ee', hat: '#f2b632', vest: '#2a6592' },
+  { background: '#f1e3d0', hat: '#ffffff', vest: '#d9773a' },
+  { background: '#dce9dd', hat: '#2a6592', vest: '#23282d' },
+];
+const { background, hat, vest } = looks[index % looks.length];
+---
+
+<svg viewBox="0 0 56 56" width="56" height="56" aria-hidden="true">
+  <rect width="56" height="56" fill={background}></rect>
+  <path d="M8 56c0-11 8-16 20-16s20 5 20 16Z" fill={vest}></path>
+  <path d="M22 34h12v8a6 6 0 0 1-12 0Z" fill="#b9a794"></path>
+  <ellipse cx="28" cy="28" rx="9.500" ry="11" fill="#cdbba8"></ellipse>
+  <path d="M16 24a12 12 0 0 1 24 0Z" fill={hat}></path>
+  <path d="M25.500 11.500h5V21h-5Z" fill={hat} stroke="#000" stroke-opacity="0.12"></path>
+  <rect
+    x="13.500"
+    y="22.500"
+    width="29"
+    height="3.500"
+    rx="1.750"
+    fill={hat}
+    stroke="#000"
+    stroke-opacity="0.12"
+  ></rect>
+</svg>
+
+<style>
+  svg {
+    display: block;
+    flex-shrink: 0;
+    border-radius: 50%;
+  }
+</style>
