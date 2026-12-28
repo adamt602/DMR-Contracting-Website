@@ -15,10 +15,15 @@
     "lint": "eslint .",
     "format": "prettier --write .",
     "format:check": "prettier --check .",
+    "images:audit": "node scripts/photos.mjs audit",
+    "images:optimize": "node scripts/photos.mjs optimize",
+    "images:rebuild": "node scripts/photos.mjs optimize --force",
+    "images:check": "node scripts/photos.mjs check",
+    "images:report": "node scripts/photos.mjs report",
     "test:site": "node scripts/check-dist.mjs",
     "test:e2e": "playwright test",
     "test": "npm run build && npm run test:site && npm run test:e2e",
-    "verify": "npm run format:check && npm run lint && npm run check && npm test"
+    "verify": "npm run format:check && npm run lint && npm run check && npm run images:check && npm test"
   },
   "dependencies": {
     "astro": "^7.5.2",

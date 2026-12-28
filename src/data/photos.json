@@ -1,0 +1,5609 @@
+{
+  "gallery/beverly-laurel/beverly-laurel-01": {
+    "original": "gallery/beverly-laurel/beverly-laurel-01.jpg",
+    "originalHash": "8dcb28387f509561",
+    "originalBytes": 73128,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 54164
+  },
+  "gallery/downstream/downstream-01": {
+    "original": "gallery/downstream/downstream-01.jpg",
+    "originalHash": "098ec219e8e4c053",
+    "originalBytes": 132419,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 150800
+  },
+  "gallery/downstream/downstream-02": {
+    "original": "gallery/downstream/downstream-02.jpg",
+    "originalHash": "0134f883d937f394",
+    "originalBytes": 335827,
+    "settings": "869dda640a94c7bf",
+    "width": 1900,
+    "height": 891,
+    "widths": [
+      640,
+      960,
+      1280,
+      1900
+    ],
+    "bytes": 396492
+  },
+  "gallery/downstream/downstream-03-interior-stairset-shear": {
+    "original": "gallery/downstream/downstream-03-interior-stairset-shear.jpg",
+    "originalHash": "44de41b2e3f57abf",
+    "originalBytes": 107865,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 106948
+  },
+  "gallery/downstream/downstream-04-interior-openspace": {
+    "original": "gallery/downstream/downstream-04-interior-openspace.jpg",
+    "originalHash": "830d7512fee62276",
+    "originalBytes": 120395,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 121060
+  },
+  "gallery/downstream/downstream-05-interior-sawtooth": {
+    "original": "gallery/downstream/downstream-05-interior-sawtooth.jpg",
+    "originalHash": "01a915209110b94c",
+    "originalBytes": 99407,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 102130
+  },
+  "gallery/downstream/downstream-06-interior-mez": {
+    "original": "gallery/downstream/downstream-06-interior-mez.jpg",
+    "originalHash": "31c2e8f517e841b0",
+    "originalBytes": 120290,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 124564
+  },
+  "gallery/downstream/downstream-07": {
+    "original": "gallery/downstream/downstream-07.jpg",
+    "originalHash": "d5392f15b00bb883",
+    "originalBytes": 234440,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "bytes": 361726
+  },
+  "gallery/downstream/downstream-08-exterior-back-courtyard": {
+    "original": "gallery/downstream/downstream-08-exterior-back-courtyard.jpg",
+    "originalHash": "cfb9d027ee74f089",
+    "originalBytes": 179261,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 210164
+  },
+  "gallery/downstream/downstream-09-interior-kitchen": {
+    "original": "gallery/downstream/downstream-09-interior-kitchen.jpg",
+    "originalHash": "70d4576b5e4564ef",
+    "originalBytes": 118132,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 122286
+  },
+  "gallery/downstream/downstream-10-interior-openspace": {
+    "original": "gallery/downstream/downstream-10-interior-openspace.jpg",
+    "originalHash": "28ef80d6bb2b3dfb",
+    "originalBytes": 104407,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 99226
+  },
+  "gallery/framestore/framestore-01-rooftop": {
+    "original": "gallery/framestore/framestore-01-rooftop.jpg",
+    "originalHash": "bfc82455783e8922",
+    "originalBytes": 403674,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "bytes": 551306
+  },
+  "gallery/framestore/framestore-02-lounge": {
+    "original": "gallery/framestore/framestore-02-lounge.jpg",
+    "originalHash": "230f89098154d37f",
+    "originalBytes": 264749,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1273,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 578216
+  },
+  "gallery/the-june-hotel/the-june-hotel-01-lobby": {
+    "original": "gallery/the-june-hotel/the-june-hotel-01-lobby.jpg",
+    "originalHash": "e529490a884d5039",
+    "originalBytes": 2304402,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "bytes": 1914948
+  },
+  "gallery/the-june-hotel/the-june-hotel-02-lobby-bar": {
+    "original": "gallery/the-june-hotel/the-june-hotel-02-lobby-bar.jpg",
+    "originalHash": "932c073328c1f517",
+    "originalBytes": 578770,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1094,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 917850
+  },
+  "gallery/the-june-hotel/the-june-hotel-03-lobby-bar": {
+    "original": "gallery/the-june-hotel/the-june-hotel-03-lobby-bar.jpg",
+    "originalHash": "4655494eff70d5fa",
+    "originalBytes": 586376,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1439,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 926516
+  },
+  "gallery/the-june-hotel/the-june-hotel-04-lobby": {
+    "original": "gallery/the-june-hotel/the-june-hotel-04-lobby.jpg",
+    "originalHash": "07822c26a1f970c2",
+    "originalBytes": 783010,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1429,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 1390280
+  },
+  "gallery/the-june-hotel/the-june-hotel-05-lobby": {
+    "original": "gallery/the-june-hotel/the-june-hotel-05-lobby.jpg",
+    "originalHash": "1a8b6dc3f9c34e60",
+    "originalBytes": 403561,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1439,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 625454
+  },
+  "gallery/the-june-hotel/the-june-hotel-06-pool": {
+    "original": "gallery/the-june-hotel/the-june-hotel-06-pool.jpg",
+    "originalHash": "d3405d4851760d30",
+    "originalBytes": 654541,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1439,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 1067994
+  },
+  "gallery/the-june-hotel/the-june-hotel-07-patio-bar": {
+    "original": "gallery/the-june-hotel/the-june-hotel-07-patio-bar.jpg",
+    "originalHash": "bc4c7573854b2a40",
+    "originalBytes": 289221,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 938,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 449912
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+    "originalHash": "3a5214cefe1f43ab",
+    "originalBytes": 835395,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "social": true,
+    "bytes": 1362151
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-02-landscaping-drone": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-02-landscaping-drone.jpg",
+    "originalHash": "791eddf0b106371e",
+    "originalBytes": 281713,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1279,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 705080
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-03-front": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-03-front.jpg",
+    "originalHash": "9cd2a3a025ec5a73",
+    "originalBytes": 501670,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 1111022
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-04-landscaping": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-04-landscaping.jpg",
+    "originalHash": "3b575383d21ac76f",
+    "originalBytes": 426445,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 1174786
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-05-suite": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-05-suite.jpg",
+    "originalHash": "10d8cfae6104728b",
+    "originalBytes": 143480,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1284,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 356058
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite.jpg",
+    "originalHash": "05020c2808643ec2",
+    "originalBytes": 162739,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 388526
+  },
+  "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool": {
+    "original": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool.jpg",
+    "originalHash": "e92d9ad39921e341",
+    "originalBytes": 263192,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 708712
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-01": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-01.webp",
+    "originalHash": "f5af3cee39df2416",
+    "originalBytes": 46542,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 73332
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-02": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-02.webp",
+    "originalHash": "0945e49b0b725c96",
+    "originalBytes": 46674,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 71942
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-03": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-03.webp",
+    "originalHash": "5a3221528c54bb62",
+    "originalBytes": 32562,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 53216
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-04": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-04.webp",
+    "originalHash": "56b23ab6cce1ae9b",
+    "originalBytes": 32352,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "social": true,
+    "bytes": 98639
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-05": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-05.webp",
+    "originalHash": "3f1f8ccec4b0e6ec",
+    "originalBytes": 32594,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 52372
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-06": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-06.webp",
+    "originalHash": "24e77f06fe922218",
+    "originalBytes": 53102,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 83420
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-07": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-07.webp",
+    "originalHash": "ae1f733bcaf59e7d",
+    "originalBytes": 44652,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 70144
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-08": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-08.webp",
+    "originalHash": "507175a074011ceb",
+    "originalBytes": 46678,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 71638
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-09": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-09.webp",
+    "originalHash": "0b5409e00b4076bf",
+    "originalBytes": 47366,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 72770
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-10": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-10.webp",
+    "originalHash": "86951f9662b65ed9",
+    "originalBytes": 54890,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 87016
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-11": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-11.webp",
+    "originalHash": "85296c6b14a8ba4a",
+    "originalBytes": 30386,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 48416
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-12": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-12.webp",
+    "originalHash": "cf43f2da120b3466",
+    "originalBytes": 39066,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 58824
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-13": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-13.webp",
+    "originalHash": "c576a2267f488b34",
+    "originalBytes": 23962,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 38408
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-14": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-14.webp",
+    "originalHash": "4e04cf3a5f38bab0",
+    "originalBytes": 15272,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 24984
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-15": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-15.webp",
+    "originalHash": "1b500450cbe0cfca",
+    "originalBytes": 40372,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 61200
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-16": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-16.webp",
+    "originalHash": "4308d35e1e064fb1",
+    "originalBytes": 34302,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 52648
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-17": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-17.webp",
+    "originalHash": "8c4a07c43e7246fb",
+    "originalBytes": 16104,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 25818
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-18": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-18.webp",
+    "originalHash": "c7e64e781fef204d",
+    "originalBytes": 36234,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 58254
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-19": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-19.webp",
+    "originalHash": "3c122ec4331aab92",
+    "originalBytes": 26930,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 43880
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-20": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-20.webp",
+    "originalHash": "494b3115d3be9d7e",
+    "originalBytes": 51642,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 83258
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-21": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-21.webp",
+    "originalHash": "057f73e56faa8541",
+    "originalBytes": 52214,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 84044
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-22": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-22.webp",
+    "originalHash": "194e1bab42d942f2",
+    "originalBytes": 55652,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 86112
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-23": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-23.webp",
+    "originalHash": "85b7632c1f473405",
+    "originalBytes": 32720,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 52388
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-24": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-24.webp",
+    "originalHash": "accfe7afc9f293c2",
+    "originalBytes": 35918,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 639,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 58046
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-25": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-25.webp",
+    "originalHash": "60efcc9e4b2123bd",
+    "originalBytes": 107590,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 164468
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-26": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-26.webp",
+    "originalHash": "5c63c6747977ee12",
+    "originalBytes": 46030,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 69816
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-27": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-27.webp",
+    "originalHash": "2f176565e1674061",
+    "originalBytes": 56838,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 90374
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-28": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-28.webp",
+    "originalHash": "ba4655832a1b2e9c",
+    "originalBytes": 47212,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 75238
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-29": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-29.webp",
+    "originalHash": "202b83126774d31a",
+    "originalBytes": 65770,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 100828
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-30": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-30.webp",
+    "originalHash": "333d769ec0a3e17d",
+    "originalBytes": 119036,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 182430
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-31": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-31.webp",
+    "originalHash": "df266859d9bf90f1",
+    "originalBytes": 26270,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 41324
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-32": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-32.webp",
+    "originalHash": "e28c526b1197c84f",
+    "originalBytes": 77122,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 118094
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-33": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-33.webp",
+    "originalHash": "58a1faad06e16ca5",
+    "originalBytes": 66144,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 101808
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-34": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-34.webp",
+    "originalHash": "fb09038629261354",
+    "originalBytes": 73492,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 112910
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-35": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-35.webp",
+    "originalHash": "4447d375862ba0b9",
+    "originalBytes": 69440,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 107722
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-36": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-36.webp",
+    "originalHash": "7c08d3cf87321bf9",
+    "originalBytes": 17000,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 27850
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-37": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-37.webp",
+    "originalHash": "91643ca812945bd6",
+    "originalBytes": 30940,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 46644
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-38": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-38.webp",
+    "originalHash": "c7236e9d375e322b",
+    "originalBytes": 16472,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 642,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 26710
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-39": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-39.webp",
+    "originalHash": "e7071e93679a808c",
+    "originalBytes": 11840,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 639,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 19542
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-41": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-41.webp",
+    "originalHash": "bdb72c05054e3feb",
+    "originalBytes": 67514,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 99884
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-42": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-42.webp",
+    "originalHash": "ecf8c3306eb2e087",
+    "originalBytes": 38856,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 63276
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-43": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-43.webp",
+    "originalHash": "59cd51022a092662",
+    "originalBytes": 55440,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 85144
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-44": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-44.webp",
+    "originalHash": "12add3d3fc61713a",
+    "originalBytes": 72694,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 109684
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-45": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-45.webp",
+    "originalHash": "9cca5c278a034b81",
+    "originalBytes": 56638,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 89834
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-46": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-46.webp",
+    "originalHash": "ea9c3b6b542e3112",
+    "originalBytes": 56242,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 88224
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-47": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-47.webp",
+    "originalHash": "7f80d3b2c689071f",
+    "originalBytes": 33622,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 52316
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-48": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-48.webp",
+    "originalHash": "addbf4c2d222271a",
+    "originalBytes": 56394,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 88704
+  },
+  "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-49": {
+    "original": "projects/1919-santa-monica-boulevard-floors-1-3/1919-santa-monica-boulevard-floors-1-3-49.webp",
+    "originalHash": "e55c5bbe0b88614d",
+    "originalBytes": 48676,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 76566
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01.webp",
+    "originalHash": "ce02fdba82df678f",
+    "originalBytes": 40938,
+    "settings": "869dda640a94c7bf",
+    "width": 976,
+    "height": 650,
+    "widths": [
+      640,
+      976
+    ],
+    "bytes": 64972
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-02": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-02.webp",
+    "originalHash": "2b027f7d780a7b44",
+    "originalBytes": 62576,
+    "settings": "869dda640a94c7bf",
+    "width": 1148,
+    "height": 765,
+    "widths": [
+      640,
+      960,
+      1148
+    ],
+    "bytes": 129402
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+    "originalHash": "366179346e7fe1a6",
+    "originalBytes": 114852,
+    "settings": "869dda640a94c7bf",
+    "width": 1350,
+    "height": 900,
+    "widths": [
+      640,
+      960,
+      1350
+    ],
+    "social": true,
+    "bytes": 299325
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-04": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-04.webp",
+    "originalHash": "469591713a8d35ca",
+    "originalBytes": 144616,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 208622
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-05": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-05.webp",
+    "originalHash": "2a2f00127059669b",
+    "originalBytes": 79204,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 114918
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-06": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-06.webp",
+    "originalHash": "0ec195d17afe0d0e",
+    "originalBytes": 38198,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 600,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 62530
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-07": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-07.webp",
+    "originalHash": "4579f83e803edf22",
+    "originalBytes": 23686,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 600,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 38530
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-08": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-08.webp",
+    "originalHash": "e8bf87c2986cd2a6",
+    "originalBytes": 100342,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 146190
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-09": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-09.webp",
+    "originalHash": "96a80ca287c30103",
+    "originalBytes": 70354,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 103608
+  },
+  "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-10": {
+    "original": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-10.webp",
+    "originalHash": "7db75cbb9fbecdf5",
+    "originalBytes": 48404,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 70394
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-01.webp",
+    "originalHash": "b9b682f30064fbaf",
+    "originalBytes": 54496,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "social": true,
+    "bytes": 161408
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-02": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-02.webp",
+    "originalHash": "b798a1aeae844e1e",
+    "originalBytes": 59538,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 93388
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-03": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-03.webp",
+    "originalHash": "8bf95ae794c63596",
+    "originalBytes": 51622,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 81662
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-04": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-04.webp",
+    "originalHash": "01d4f337391b29d3",
+    "originalBytes": 42018,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 64746
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-05": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-05.webp",
+    "originalHash": "ada3d1cce732805b",
+    "originalBytes": 56416,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 88662
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-06": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-06.webp",
+    "originalHash": "9c2639f700fd5e78",
+    "originalBytes": 43754,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 70148
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-07": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-07.webp",
+    "originalHash": "0f21898f23053920",
+    "originalBytes": 39734,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 62772
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-08": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-08.webp",
+    "originalHash": "ff5e460c44a1d927",
+    "originalBytes": 81038,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 128328
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-09": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-09.webp",
+    "originalHash": "1d2709889e17889c",
+    "originalBytes": 38774,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 62806
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-10": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-10.webp",
+    "originalHash": "5a284d007f2e0f61",
+    "originalBytes": 43674,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 70544
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-11": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-11.webp",
+    "originalHash": "9e219a2a25f1b5f6",
+    "originalBytes": 34244,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 54520
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-12": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-12.webp",
+    "originalHash": "df20ca0f4a84cc62",
+    "originalBytes": 20092,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 32848
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-13": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-13.webp",
+    "originalHash": "070279b9efef8ecc",
+    "originalBytes": 43926,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 69042
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-14": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-14.webp",
+    "originalHash": "6ac0c64abc833af6",
+    "originalBytes": 27376,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 45842
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-15": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-15.webp",
+    "originalHash": "afa847350574b14e",
+    "originalBytes": 62158,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 99194
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-16": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-16.webp",
+    "originalHash": "93928718fb94587b",
+    "originalBytes": 26042,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 43170
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-17": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-17.webp",
+    "originalHash": "344ba735f7e6451a",
+    "originalBytes": 51422,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 81420
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-18": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-18.webp",
+    "originalHash": "a9ca0d3735d23eab",
+    "originalBytes": 78122,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 120546
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-19": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-19.webp",
+    "originalHash": "18abc1aaf3fd757c",
+    "originalBytes": 49880,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 78530
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-20": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-20.webp",
+    "originalHash": "e60dcc562aefa3af",
+    "originalBytes": 40404,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 64890
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-21": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-21.webp",
+    "originalHash": "f42daad557ac09de",
+    "originalBytes": 43042,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 68798
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-22": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-22.webp",
+    "originalHash": "4e109b7719a364ae",
+    "originalBytes": 68558,
+    "settings": "869dda640a94c7bf",
+    "width": 893,
+    "height": 595,
+    "widths": [
+      640,
+      893
+    ],
+    "bytes": 112750
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-23": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-23.webp",
+    "originalHash": "27c4ed51798bf6fe",
+    "originalBytes": 51862,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 82368
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-24": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-24.webp",
+    "originalHash": "e5b276c43de968f3",
+    "originalBytes": 45144,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 73880
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-25": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-25.webp",
+    "originalHash": "16f0cc9b5eb20ad1",
+    "originalBytes": 52410,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 83746
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-26": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-26.webp",
+    "originalHash": "f30c0268cc8f309f",
+    "originalBytes": 80108,
+    "settings": "869dda640a94c7bf",
+    "width": 945,
+    "height": 630,
+    "widths": [
+      640,
+      945
+    ],
+    "bytes": 121760
+  },
+  "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-27": {
+    "original": "projects/4676-admiralty-way-fourth-floor/4676-admiralty-way-fourth-floor-27.webp",
+    "originalHash": "8d208bb4ea73ec86",
+    "originalBytes": 47960,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 73056
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+    "originalHash": "0a7eaa1494e6170f",
+    "originalBytes": 104614,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "social": true,
+    "bytes": 277928
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-02": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-02.webp",
+    "originalHash": "5a48758f7df60a22",
+    "originalBytes": 74826,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 116682
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-03": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-03.webp",
+    "originalHash": "e5228df938861eae",
+    "originalBytes": 103336,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 155614
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-04": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-04.webp",
+    "originalHash": "d7dcbda694b82ca9",
+    "originalBytes": 86848,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 133984
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-05": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-05.webp",
+    "originalHash": "886c9d7ad70516d6",
+    "originalBytes": 69554,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 106704
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06.webp",
+    "originalHash": "122b9ff5d792b98a",
+    "originalBytes": 90482,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 135702
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-07": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-07.webp",
+    "originalHash": "7b3181a7886f713f",
+    "originalBytes": 28124,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 45086
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-08": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-08.webp",
+    "originalHash": "02bcceb8cfc78529",
+    "originalBytes": 30896,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 49064
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-09": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-09.webp",
+    "originalHash": "423d4eef46e888c5",
+    "originalBytes": 64134,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 98970
+  },
+  "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-10": {
+    "original": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-10.webp",
+    "originalHash": "4c1c561c8c11c6db",
+    "originalBytes": 88436,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 136372
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-01": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-01.webp",
+    "originalHash": "530df4211185b2a2",
+    "originalBytes": 66886,
+    "settings": "869dda640a94c7bf",
+    "width": 840,
+    "height": 560,
+    "widths": [
+      640,
+      840
+    ],
+    "bytes": 110682
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-02": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-02.webp",
+    "originalHash": "54e514cab2720add",
+    "originalBytes": 51968,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 83696
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-03": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-03.webp",
+    "originalHash": "c8bc6e2962161b24",
+    "originalBytes": 33076,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 51684
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-04": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-04.webp",
+    "originalHash": "64d0c43084385d1d",
+    "originalBytes": 37494,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 59664
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-05": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-05.webp",
+    "originalHash": "2fa187cfb36c96c2",
+    "originalBytes": 41416,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 65694
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-06": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-06.webp",
+    "originalHash": "8df1a6170e5e80f4",
+    "originalBytes": 38176,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 61684
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-07": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-07.webp",
+    "originalHash": "1a804886739beb2c",
+    "originalBytes": 38954,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 63012
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08.webp",
+    "originalHash": "34fe69195772748e",
+    "originalBytes": 67508,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 104792
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-09": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-09.webp",
+    "originalHash": "fff87f3a91817f02",
+    "originalBytes": 50066,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 80420
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+    "originalHash": "cb42f7e37c0f15a2",
+    "originalBytes": 104674,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "social": true,
+    "bytes": 275705
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-11": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-11.webp",
+    "originalHash": "0a1a2c644fcdc098",
+    "originalBytes": 118084,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 182660
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-12": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-12.webp",
+    "originalHash": "a9b8cde1b5cb7d32",
+    "originalBytes": 20450,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 33532
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-13": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-13.webp",
+    "originalHash": "6bf0b20396a1ef5d",
+    "originalBytes": 72402,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 111412
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-14": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-14.webp",
+    "originalHash": "02f530bd00b42070",
+    "originalBytes": 95614,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 147960
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-15": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-15.webp",
+    "originalHash": "3b7f7b7d98bb7679",
+    "originalBytes": 98210,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 150992
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-16": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-16.webp",
+    "originalHash": "adbbebe42e1ee031",
+    "originalBytes": 121106,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 185636
+  },
+  "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-17": {
+    "original": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-17.webp",
+    "originalHash": "abb9e80b752f0830",
+    "originalBytes": 123786,
+    "settings": "869dda640a94c7bf",
+    "width": 960,
+    "height": 640,
+    "widths": [
+      640,
+      960
+    ],
+    "bytes": 189480
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+    "originalHash": "08a9d70ff43893e6",
+    "originalBytes": 79850,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1227,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "social": true,
+    "bytes": 247754
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02.webp",
+    "originalHash": "aab195c615947d05",
+    "originalBytes": 185332,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1116,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 402742
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-03": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-03.webp",
+    "originalHash": "92ddab7196987438",
+    "originalBytes": 83116,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1064,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 181928
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-04": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-04.webp",
+    "originalHash": "a60ae1e24a2c1b3f",
+    "originalBytes": 118854,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 241950
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-05": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-05.webp",
+    "originalHash": "2511506d1d3f06e0",
+    "originalBytes": 108548,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 272190
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-06": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-06.webp",
+    "originalHash": "b134d263713d089e",
+    "originalBytes": 34992,
+    "settings": "869dda640a94c7bf",
+    "width": 1001,
+    "height": 665,
+    "widths": [
+      640,
+      1001
+    ],
+    "bytes": 53658
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-07": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-07.webp",
+    "originalHash": "c3fadbe6b81600f6",
+    "originalBytes": 125112,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1080,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 296668
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-08": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-08.webp",
+    "originalHash": "a6740ee297d9383f",
+    "originalBytes": 223998,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 505572
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-09": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-09.webp",
+    "originalHash": "e05a44a101a14582",
+    "originalBytes": 47788,
+    "settings": "869dda640a94c7bf",
+    "width": 852,
+    "height": 576,
+    "widths": [
+      640,
+      852
+    ],
+    "bytes": 77404
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-10": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-10.webp",
+    "originalHash": "2113241319f26616",
+    "originalBytes": 140170,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 318426
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-11": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-11.webp",
+    "originalHash": "a6160d341b4b6270",
+    "originalBytes": 63274,
+    "settings": "869dda640a94c7bf",
+    "width": 1027,
+    "height": 682,
+    "widths": [
+      640,
+      1027
+    ],
+    "bytes": 89720
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-12": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-12.webp",
+    "originalHash": "65dfd82b3964a254",
+    "originalBytes": 76772,
+    "settings": "869dda640a94c7bf",
+    "width": 1063,
+    "height": 706,
+    "widths": [
+      640,
+      1063
+    ],
+    "bytes": 109720
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-13": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-13.webp",
+    "originalHash": "ab498ca33eb33e43",
+    "originalBytes": 50634,
+    "settings": "869dda640a94c7bf",
+    "width": 906,
+    "height": 602,
+    "widths": [
+      640,
+      906
+    ],
+    "bytes": 81414
+  },
+  "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-14": {
+    "original": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-14.webp",
+    "originalHash": "eeecf52e578fe488",
+    "originalBytes": 36160,
+    "settings": "869dda640a94c7bf",
+    "width": 836,
+    "height": 582,
+    "widths": [
+      640,
+      836
+    ],
+    "bytes": 59202
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01.webp",
+    "originalHash": "8becd8d4fe1be952",
+    "originalBytes": 80792,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1065,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 217366
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-02": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-02.webp",
+    "originalHash": "9f56c8e3a19537bd",
+    "originalBytes": 69834,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 182320
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-03": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-03.webp",
+    "originalHash": "301fcf5a94efbedc",
+    "originalBytes": 60780,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 170586
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-04": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-04.webp",
+    "originalHash": "fef5c23ce966e450",
+    "originalBytes": 201942,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 472072
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-05": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-05.webp",
+    "originalHash": "4c0409fdb9b3987c",
+    "originalBytes": 73916,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 198732
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-06": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-06.webp",
+    "originalHash": "ac891cc8438ceb62",
+    "originalBytes": 256952,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 598804
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+    "originalHash": "f3dbb5624ecd8ab5",
+    "originalBytes": 61456,
+    "settings": "869dda640a94c7bf",
+    "width": 1013,
+    "height": 675,
+    "widths": [
+      640,
+      1013
+    ],
+    "social": true,
+    "bytes": 177004
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-08": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-08.webp",
+    "originalHash": "b5858e9713b80c66",
+    "originalBytes": 88548,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 230446
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-09": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-09.webp",
+    "originalHash": "59d8d4dfd69983bd",
+    "originalBytes": 62284,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1067,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 176976
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-10": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-10.webp",
+    "originalHash": "f33214f91889c8a0",
+    "originalBytes": 51498,
+    "settings": "869dda640a94c7bf",
+    "width": 976,
+    "height": 650,
+    "widths": [
+      640,
+      976
+    ],
+    "bytes": 80182
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-11": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-11.webp",
+    "originalHash": "d6f2e95012c8b85a",
+    "originalBytes": 46930,
+    "settings": "869dda640a94c7bf",
+    "width": 976,
+    "height": 650,
+    "widths": [
+      640,
+      976
+    ],
+    "bytes": 74846
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-12": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-12.webp",
+    "originalHash": "730dfbf3c4f14815",
+    "originalBytes": 22184,
+    "settings": "869dda640a94c7bf",
+    "width": 893,
+    "height": 595,
+    "widths": [
+      640,
+      893
+    ],
+    "bytes": 38252
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-13": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-13.webp",
+    "originalHash": "d410477763bf9393",
+    "originalBytes": 14680,
+    "settings": "869dda640a94c7bf",
+    "width": 893,
+    "height": 595,
+    "widths": [
+      640,
+      893
+    ],
+    "bytes": 25314
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-14": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-14.webp",
+    "originalHash": "c3dc01ebe50775da",
+    "originalBytes": 30806,
+    "settings": "869dda640a94c7bf",
+    "width": 893,
+    "height": 595,
+    "widths": [
+      640,
+      893
+    ],
+    "bytes": 51972
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-15": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-15.webp",
+    "originalHash": "719c06cd5d998ac8",
+    "originalBytes": 52828,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 600,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 86292
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-16": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-16.webp",
+    "originalHash": "ac5139acdfed938f",
+    "originalBytes": 34520,
+    "settings": "869dda640a94c7bf",
+    "width": 976,
+    "height": 650,
+    "widths": [
+      640,
+      976
+    ],
+    "bytes": 54424
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-17": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-17.webp",
+    "originalHash": "80f8edbc602d73bc",
+    "originalBytes": 70486,
+    "settings": "869dda640a94c7bf",
+    "width": 976,
+    "height": 650,
+    "widths": [
+      640,
+      976
+    ],
+    "bytes": 109520
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-18": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-18.webp",
+    "originalHash": "430636bc8ed2ffa0",
+    "originalBytes": 81224,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 600,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 131750
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-19": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-19.webp",
+    "originalHash": "a6003b4405349fbf",
+    "originalBytes": 42774,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 600,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 69062
+  },
+  "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-20": {
+    "original": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-20.webp",
+    "originalHash": "6f06c7bba0ed531d",
+    "originalBytes": 58060,
+    "settings": "869dda640a94c7bf",
+    "width": 893,
+    "height": 595,
+    "widths": [
+      640,
+      893
+    ],
+    "bytes": 94168
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01.webp",
+    "originalHash": "5ae7032526b07cd3",
+    "originalBytes": 60456,
+    "settings": "869dda640a94c7bf",
+    "width": 1005,
+    "height": 670,
+    "widths": [
+      640,
+      1005
+    ],
+    "social": true,
+    "bytes": 174677
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02.webp",
+    "originalHash": "11073af769b6eec2",
+    "originalBytes": 99050,
+    "settings": "869dda640a94c7bf",
+    "width": 1337,
+    "height": 891,
+    "widths": [
+      640,
+      960,
+      1337
+    ],
+    "bytes": 195460
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-03": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-03.webp",
+    "originalHash": "d2ff46b4c856495b",
+    "originalBytes": 61922,
+    "settings": "869dda640a94c7bf",
+    "width": 1067,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1067
+    ],
+    "bytes": 147214
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-04": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-04.webp",
+    "originalHash": "cfe3aa0b87d9a8fa",
+    "originalBytes": 68616,
+    "settings": "869dda640a94c7bf",
+    "width": 1068,
+    "height": 713,
+    "widths": [
+      640,
+      960,
+      1068
+    ],
+    "bytes": 150810
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-05": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-05.webp",
+    "originalHash": "e5197a891d0d4690",
+    "originalBytes": 68838,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "bytes": 131704
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-06": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-06.webp",
+    "originalHash": "d5a6ad9672def0cc",
+    "originalBytes": 48840,
+    "settings": "869dda640a94c7bf",
+    "width": 1001,
+    "height": 668,
+    "widths": [
+      640,
+      1001
+    ],
+    "bytes": 75980
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-07": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-07.webp",
+    "originalHash": "fbd6dc718c3254d1",
+    "originalBytes": 58450,
+    "settings": "869dda640a94c7bf",
+    "width": 1070,
+    "height": 713,
+    "widths": [
+      640,
+      960,
+      1070
+    ],
+    "bytes": 139542
+  },
+  "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-08": {
+    "original": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-08.webp",
+    "originalHash": "dab502dd6344b7de",
+    "originalBytes": 77326,
+    "settings": "869dda640a94c7bf",
+    "width": 1336,
+    "height": 890,
+    "widths": [
+      640,
+      960,
+      1336
+    ],
+    "bytes": 154630
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+    "originalHash": "b4825aa52ae12ffc",
+    "originalBytes": 89840,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 284816
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02.webp",
+    "originalHash": "fd28fcabb7ad2398",
+    "originalBytes": 49772,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 105902
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-03": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-03.webp",
+    "originalHash": "d3f4a8a9cbcdefad",
+    "originalBytes": 55838,
+    "settings": "869dda640a94c7bf",
+    "width": 840,
+    "height": 560,
+    "widths": [
+      640,
+      840
+    ],
+    "bytes": 87584
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-04": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-04.webp",
+    "originalHash": "e21c936611b4cba2",
+    "originalBytes": 59644,
+    "settings": "869dda640a94c7bf",
+    "width": 900,
+    "height": 506,
+    "widths": [
+      640,
+      900
+    ],
+    "bytes": 94632
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-05": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-05.webp",
+    "originalHash": "beb3f895d3228abd",
+    "originalBytes": 70278,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 153178
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-06": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-06.webp",
+    "originalHash": "97033cfcc5694b2c",
+    "originalBytes": 43604,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 94240
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-07": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-07.webp",
+    "originalHash": "cd6aaf32c4286d93",
+    "originalBytes": 69596,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 145170
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-08": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-08.webp",
+    "originalHash": "7cf9c1b703942c93",
+    "originalBytes": 116672,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 233722
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-09": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-09.webp",
+    "originalHash": "771a3aa837276191",
+    "originalBytes": 55912,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 121108
+  },
+  "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-10": {
+    "original": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-10.webp",
+    "originalHash": "fa1fa37ded599440",
+    "originalBytes": 138936,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 801,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 261916
+  },
+  "projects/aka-beverly-hills/aka-beverly-hills-01": {
+    "original": "projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
+    "originalHash": "c77ca8dc195a1e74",
+    "originalBytes": 540595,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "social": true,
+    "bytes": 832935
+  },
+  "projects/aka-beverly-hills/aka-beverly-hills-02-entrance": {
+    "original": "projects/aka-beverly-hills/aka-beverly-hills-02-entrance.jpg",
+    "originalHash": "ae3fa460dbe554ae",
+    "originalBytes": 440334,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1440,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 971568
+  },
+  "projects/aka-beverly-hills/aka-beverly-hills-03-lobby": {
+    "original": "projects/aka-beverly-hills/aka-beverly-hills-03-lobby.jpg",
+    "originalHash": "6a1ee41b9e8a90f7",
+    "originalBytes": 111589,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 208724
+  },
+  "projects/aka-beverly-hills/aka-beverly-hills-04-patio": {
+    "original": "projects/aka-beverly-hills/aka-beverly-hills-04-patio.jpg",
+    "originalHash": "e372c22cf60e8170",
+    "originalBytes": 164315,
+    "settings": "869dda640a94c7bf",
+    "width": 958,
+    "height": 1400,
+    "widths": [
+      640,
+      958
+    ],
+    "bytes": 268938
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+    "originalHash": "0529f43f04bbf154",
+    "originalBytes": 208115,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 304049
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02.jpg",
+    "originalHash": "3fcdacfacbde74eb",
+    "originalBytes": 190821,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 181030
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-03": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-03.jpg",
+    "originalHash": "a5957e65f2ae2a57",
+    "originalBytes": 200967,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 202770
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-04": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-04.jpg",
+    "originalHash": "524c260058265299",
+    "originalBytes": 161480,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 136002
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-05": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-05.jpg",
+    "originalHash": "f03e2388ae9ba93b",
+    "originalBytes": 168059,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 147178
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-06": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-06.jpg",
+    "originalHash": "1a27eb9bbbaeeb6b",
+    "originalBytes": 163726,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 138886
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-07": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-07.jpg",
+    "originalHash": "72dd13fcfb8b47de",
+    "originalBytes": 164794,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 131724
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-08": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-08.jpg",
+    "originalHash": "0a9220477478f447",
+    "originalBytes": 147645,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 122034
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-09": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-09.jpg",
+    "originalHash": "082bdb8eb75d7414",
+    "originalBytes": 155228,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 137906
+  },
+  "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-10": {
+    "original": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-10.jpg",
+    "originalHash": "d306b10e9a11e53b",
+    "originalBytes": 162956,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 127086
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+    "originalHash": "4bfa72187587b86b",
+    "originalBytes": 98200,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "social": true,
+    "bytes": 259234
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02.webp",
+    "originalHash": "76962fc7fe1876f1",
+    "originalBytes": 46214,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "bytes": 103408
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-03": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-03.webp",
+    "originalHash": "7ec1ae0f500157eb",
+    "originalBytes": 72662,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 148404
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04.webp",
+    "originalHash": "6964c380d1cc6078",
+    "originalBytes": 112900,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 211538
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-05": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-05.webp",
+    "originalHash": "0199d3443a919282",
+    "originalBytes": 85958,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "bytes": 165286
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-06": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-06.webp",
+    "originalHash": "d5a9b2428e37b9e0",
+    "originalBytes": 97092,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "bytes": 192844
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-07": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-07.webp",
+    "originalHash": "581a295bc8478915",
+    "originalBytes": 57714,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 120534
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-08": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-08.webp",
+    "originalHash": "ea75d312417428cf",
+    "originalBytes": 110184,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 213560
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-09": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-09.webp",
+    "originalHash": "b99014c02285bd4e",
+    "originalBytes": 60110,
+    "settings": "869dda640a94c7bf",
+    "width": 1344,
+    "height": 896,
+    "widths": [
+      640,
+      960,
+      1344
+    ],
+    "bytes": 126594
+  },
+  "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-10": {
+    "original": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-10.webp",
+    "originalHash": "e3499d268e5be7e2",
+    "originalBytes": 68108,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 147572
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+    "originalHash": "ecd7fdd360c49a51",
+    "originalBytes": 110436,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 233381
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02.jpg",
+    "originalHash": "c1c398579c2a7936",
+    "originalBytes": 93078,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 124148
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-03": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-03.jpg",
+    "originalHash": "4056bb0d2c1e2ad6",
+    "originalBytes": 159572,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 224514
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-04": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-04.jpg",
+    "originalHash": "442e380c4ac199b3",
+    "originalBytes": 83152,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 102980
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-05": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-05.jpg",
+    "originalHash": "46750d931be984c6",
+    "originalBytes": 97141,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 109446
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-06": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-06.jpg",
+    "originalHash": "9da476848a47d224",
+    "originalBytes": 105860,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 146782
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-07": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-07.jpg",
+    "originalHash": "6bc9dd9104efcc8e",
+    "originalBytes": 99020,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 137874
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-08": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-08.jpg",
+    "originalHash": "84697a8c555ae36c",
+    "originalBytes": 74659,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 79576
+  },
+  "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-09": {
+    "original": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-09.jpg",
+    "originalHash": "f06c2c9dd4d6d8e1",
+    "originalBytes": 131217,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 181520
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01.jpg",
+    "originalHash": "b554b33e60a0a75d",
+    "originalBytes": 127099,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 234205
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02.jpg",
+    "originalHash": "035a9eaed4faf98f",
+    "originalBytes": 125117,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 156760
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-03": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-03.jpg",
+    "originalHash": "d215b84a7268bf89",
+    "originalBytes": 109466,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 135308
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-04": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-04.jpg",
+    "originalHash": "4eb84b7752db2b26",
+    "originalBytes": 116711,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 140792
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-05": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-05.jpg",
+    "originalHash": "708150a8b3bc2c0a",
+    "originalBytes": 98614,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 116056
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-06": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-06.jpg",
+    "originalHash": "26aa122d50be5df5",
+    "originalBytes": 21206,
+    "settings": "869dda640a94c7bf",
+    "width": 360,
+    "height": 240,
+    "widths": [
+      360
+    ],
+    "bytes": 9786
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-07": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-07.jpg",
+    "originalHash": "5b116c9bcb10e75a",
+    "originalBytes": 109746,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 129168
+  },
+  "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-08": {
+    "original": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-08.jpg",
+    "originalHash": "b9b11e20f19fc509",
+    "originalBytes": 185576,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 259832
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-01.webp",
+    "originalHash": "0539e6912f3e5965",
+    "originalBytes": 138982,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "social": true,
+    "bytes": 404457
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-02": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-02.webp",
+    "originalHash": "efa0378c49d02941",
+    "originalBytes": 85510,
+    "settings": "869dda640a94c7bf",
+    "width": 1230,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1230
+    ],
+    "bytes": 182780
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-03": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-03.webp",
+    "originalHash": "b92cc73afd3cab75",
+    "originalBytes": 147124,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 305646
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-04": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-04.webp",
+    "originalHash": "6d80078f75376a2f",
+    "originalBytes": 63526,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 135064
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-05": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-05.webp",
+    "originalHash": "738e6766265496b5",
+    "originalBytes": 95960,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 209380
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-06": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-06.webp",
+    "originalHash": "fe93bc4810073901",
+    "originalBytes": 72844,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 150038
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-07": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-07.webp",
+    "originalHash": "3c598527b34e1cf4",
+    "originalBytes": 68570,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 140490
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-08": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-08.webp",
+    "originalHash": "2dbb0954d16d04cc",
+    "originalBytes": 93044,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 197492
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-09": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-09.webp",
+    "originalHash": "d14899c9f9774c52",
+    "originalBytes": 36750,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 78918
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-10": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-10.webp",
+    "originalHash": "e1b501434646e378",
+    "originalBytes": 77090,
+    "settings": "869dda640a94c7bf",
+    "width": 1230,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1230
+    ],
+    "bytes": 168106
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-11": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-11.webp",
+    "originalHash": "3e7c3e2c69e60d33",
+    "originalBytes": 75140,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 167638
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-12": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-12.webp",
+    "originalHash": "1d9b3ac131961bf6",
+    "originalBytes": 83786,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 170662
+  },
+  "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-13": {
+    "original": "projects/cedars-sinai-n-robertson-pact-3/cedars-sinai-n-robertson-pact-3-13.webp",
+    "originalHash": "56b74a81c627652d",
+    "originalBytes": 89082,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 185342
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+    "originalHash": "a1f7fa7b2faffda4",
+    "originalBytes": 77818,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 232064
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02.webp",
+    "originalHash": "0cfc9c49ad359e13",
+    "originalBytes": 102762,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 220278
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-03": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-03.webp",
+    "originalHash": "43ea83171bd5d0e0",
+    "originalBytes": 73634,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 156444
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-04": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-04.webp",
+    "originalHash": "c60e52b15f9aa232",
+    "originalBytes": 31554,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 68070
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-05": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-05.webp",
+    "originalHash": "863fee2dbb0341af",
+    "originalBytes": 84566,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 179650
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-06": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-06.webp",
+    "originalHash": "f86802cbfa661b32",
+    "originalBytes": 56498,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 128544
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-07": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-07.webp",
+    "originalHash": "2c44a7c9e139da87",
+    "originalBytes": 51392,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 114498
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-08": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-08.webp",
+    "originalHash": "fdf01565b6f34bec",
+    "originalBytes": 69724,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 152906
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-09": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-09.webp",
+    "originalHash": "ee63986f86d71292",
+    "originalBytes": 143692,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 306164
+  },
+  "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-10": {
+    "original": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-10.webp",
+    "originalHash": "130c9664f177d15a",
+    "originalBytes": 70052,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 146482
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+    "originalHash": "45d958961f561fd9",
+    "originalBytes": 159698,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "social": true,
+    "bytes": 306647
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02.jpg",
+    "originalHash": "5537092d5418dd83",
+    "originalBytes": 140560,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 177438
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-03": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-03.jpg",
+    "originalHash": "d29b068c00e82fe6",
+    "originalBytes": 161013,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 192992
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-04": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-04.jpg",
+    "originalHash": "0e1d097fce990a4e",
+    "originalBytes": 127280,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 160058
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-05": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-05.jpg",
+    "originalHash": "109d96293187422f",
+    "originalBytes": 183522,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 256918
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-06": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-06.jpg",
+    "originalHash": "e4bdff4c5069ffa8",
+    "originalBytes": 115140,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 134722
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-07": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-07.jpg",
+    "originalHash": "a9a6fb78e5f2de99",
+    "originalBytes": 262267,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 409174
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-08": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-08.jpg",
+    "originalHash": "5c80e1461a7ea61d",
+    "originalBytes": 186339,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 277590
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-09": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-09.jpg",
+    "originalHash": "ac3f15e0ef016b1c",
+    "originalBytes": 159994,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 217568
+  },
+  "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-10": {
+    "original": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-10.webp",
+    "originalHash": "ccd57880e5a6d9ac",
+    "originalBytes": 79426,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 210860
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-01.webp",
+    "originalHash": "e152b1ab243dc76c",
+    "originalBytes": 40316,
+    "settings": "869dda640a94c7bf",
+    "width": 1067,
+    "height": 712,
+    "widths": [
+      640,
+      960,
+      1067
+    ],
+    "social": true,
+    "bytes": 144533
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-02": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-02.webp",
+    "originalHash": "f91f4c41fbd7d0ad",
+    "originalBytes": 47484,
+    "settings": "869dda640a94c7bf",
+    "width": 1067,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1067
+    ],
+    "bytes": 112484
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-03": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-03.webp",
+    "originalHash": "06553c0202dee6ee",
+    "originalBytes": 50064,
+    "settings": "869dda640a94c7bf",
+    "width": 1054,
+    "height": 703,
+    "widths": [
+      640,
+      1054
+    ],
+    "bytes": 77536
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-04": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-04.webp",
+    "originalHash": "4697c4cdd2a0056b",
+    "originalBytes": 48366,
+    "settings": "869dda640a94c7bf",
+    "width": 1066,
+    "height": 710,
+    "widths": [
+      640,
+      1066
+    ],
+    "bytes": 73430
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-05": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-05.webp",
+    "originalHash": "7d82f8efa648eefe",
+    "originalBytes": 46104,
+    "settings": "869dda640a94c7bf",
+    "width": 1159,
+    "height": 773,
+    "widths": [
+      640,
+      960,
+      1159
+    ],
+    "bytes": 100436
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-06": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-06.webp",
+    "originalHash": "06fbbf6244bb9e43",
+    "originalBytes": 61832,
+    "settings": "869dda640a94c7bf",
+    "width": 1067,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1067
+    ],
+    "bytes": 141866
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-07": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-07.webp",
+    "originalHash": "33f3468b9b1a0441",
+    "originalBytes": 54144,
+    "settings": "869dda640a94c7bf",
+    "width": 1068,
+    "height": 712,
+    "widths": [
+      640,
+      960,
+      1068
+    ],
+    "bytes": 129854
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-08": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-08.webp",
+    "originalHash": "fccc5535c3545df6",
+    "originalBytes": 89068,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 833,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 178792
+  },
+  "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-09": {
+    "original": "projects/cedars-sinai-wilshire-boulevard/cedars-sinai-wilshire-boulevard-09.webp",
+    "originalHash": "826d2de2e1400ba7",
+    "originalBytes": 24848,
+    "settings": "869dda640a94c7bf",
+    "width": 1075,
+    "height": 717,
+    "widths": [
+      640,
+      960,
+      1075
+    ],
+    "bytes": 59544
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+    "originalHash": "7dbf31f651c97b33",
+    "originalBytes": 156894,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 833,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "social": true,
+    "bytes": 403371
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02.webp",
+    "originalHash": "be5adc5cd6c774f9",
+    "originalBytes": 130702,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 833,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 248372
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-03": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-03.webp",
+    "originalHash": "e315b79f72e93d9f",
+    "originalBytes": 167296,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 323554
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-04": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-04.webp",
+    "originalHash": "35f182f36c20d01f",
+    "originalBytes": 153468,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 833,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 293438
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-05": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-05.webp",
+    "originalHash": "652d7ff915b6763e",
+    "originalBytes": 74310,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 153482
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-06": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-06.webp",
+    "originalHash": "d310f3d56e447473",
+    "originalBytes": 93682,
+    "settings": "869dda640a94c7bf",
+    "width": 1250,
+    "height": 834,
+    "widths": [
+      640,
+      960,
+      1250
+    ],
+    "bytes": 187504
+  },
+  "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-07": {
+    "original": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-07.webp",
+    "originalHash": "4c0a9f1b7e4d5042",
+    "originalBytes": 184000,
+    "settings": "869dda640a94c7bf",
+    "width": 2500,
+    "height": 1667,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2500
+    ],
+    "bytes": 467492
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01.webp",
+    "originalHash": "7c0ae5f33c2541bd",
+    "originalBytes": 57240,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 150672
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-02": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-02.webp",
+    "originalHash": "14e0ba9a445e598a",
+    "originalBytes": 112998,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 290544
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-03": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-03.webp",
+    "originalHash": "5aae6a3e8d84c9de",
+    "originalBytes": 39894,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 103444
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-04": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-04.webp",
+    "originalHash": "0ceccdef2e519dd7",
+    "originalBytes": 81592,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 217094
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-05": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-05.webp",
+    "originalHash": "01b32dc74b50cc46",
+    "originalBytes": 168514,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 398284
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-06": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-06.webp",
+    "originalHash": "946ac6247fe88eec",
+    "originalBytes": 220142,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 499742
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+    "originalHash": "1d16467742e3d6c3",
+    "originalBytes": 93106,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "social": true,
+    "bytes": 305321
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-08": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-08.webp",
+    "originalHash": "3877a6267fdf4a1b",
+    "originalBytes": 52942,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 137962
+  },
+  "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-09": {
+    "original": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-09.webp",
+    "originalHash": "2b5e704884751087",
+    "originalBytes": 92310,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 231112
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior.jpg",
+    "originalHash": "31f8dd607f7e280b",
+    "originalBytes": 235479,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "bytes": 294386
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide.jpg",
+    "originalHash": "3a2d6dbed5c12870",
+    "originalBytes": 337375,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "bytes": 486560
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior.jpg",
+    "originalHash": "a9e328fd4ba4e23e",
+    "originalBytes": 106253,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 89780
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior.jpg",
+    "originalHash": "7282a932828973d8",
+    "originalBytes": 146387,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 146620
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior.jpg",
+    "originalHash": "788f44a43f441412",
+    "originalBytes": 88127,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 71668
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior.jpg",
+    "originalHash": "93a1f0ec5630ce22",
+    "originalBytes": 82232,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 65836
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior.jpg",
+    "originalHash": "ebb79ebd224ed80f",
+    "originalBytes": 82888,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 52532
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior.jpg",
+    "originalHash": "e60b1fe95cc3c233",
+    "originalBytes": 113794,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 109932
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior.jpg",
+    "originalHash": "18f574eed764005a",
+    "originalBytes": 71915,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 46882
+  },
+  "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10": {
+    "original": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg",
+    "originalHash": "093663085f67e8d6",
+    "originalBytes": 245521,
+    "settings": "869dda640a94c7bf",
+    "width": 1900,
+    "height": 891,
+    "widths": [
+      640,
+      960,
+      1280,
+      1900
+    ],
+    "social": true,
+    "bytes": 257136
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-01": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+    "originalHash": "df185f4ce7c67507",
+    "originalBytes": 46976,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "social": true,
+    "bytes": 164485
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-02": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-02.webp",
+    "originalHash": "de6d34d347b63cbf",
+    "originalBytes": 50472,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 114134
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-03": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-03.webp",
+    "originalHash": "4491203612f680cc",
+    "originalBytes": 34516,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 77556
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-04": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-04.webp",
+    "originalHash": "1855288c8a5aaa0a",
+    "originalBytes": 127512,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 260232
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-05": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-05.webp",
+    "originalHash": "85d4ac025be49a7c",
+    "originalBytes": 101342,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 203144
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-06": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-06.webp",
+    "originalHash": "03c7c82df6fb4eb1",
+    "originalBytes": 119218,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 239246
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-07": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-07.webp",
+    "originalHash": "1c8da85a425cbe1f",
+    "originalBytes": 53428,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 120326
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-08": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-08.webp",
+    "originalHash": "048cdd0be17dfa00",
+    "originalBytes": 61468,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 134708
+  },
+  "projects/healthcare-administrative-office/healthcare-administrative-office-09": {
+    "original": "projects/healthcare-administrative-office/healthcare-administrative-office-09.webp",
+    "originalHash": "f25f68aa653b493a",
+    "originalBytes": 65396,
+    "settings": "869dda640a94c7bf",
+    "width": 1229,
+    "height": 820,
+    "widths": [
+      640,
+      960,
+      1229
+    ],
+    "bytes": 146754
+  },
+  "projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite": {
+    "original": "projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite.jpg",
+    "originalHash": "ca703e9f74a29d24",
+    "originalBytes": 397047,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "bytes": 484102
+  },
+  "projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room": {
+    "original": "projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room.jpg",
+    "originalHash": "9ca1dc1e27ac587c",
+    "originalBytes": 274123,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1380,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "social": true,
+    "bytes": 659633
+  },
+  "projects/hollywood-roosevelt/hollywood-roosevelt-03-cabana-suite": {
+    "original": "projects/hollywood-roosevelt/hollywood-roosevelt-03-cabana-suite.jpg",
+    "originalHash": "c5f83f70543ccdeb",
+    "originalBytes": 188956,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 372082
+  },
+  "projects/hollywood-roosevelt/hollywood-roosevelt-04-towers": {
+    "original": "projects/hollywood-roosevelt/hollywood-roosevelt-04-towers.jpg",
+    "originalHash": "949a0353959bf5c2",
+    "originalBytes": 136653,
+    "settings": "869dda640a94c7bf",
+    "width": 975,
+    "height": 1400,
+    "widths": [
+      640,
+      975
+    ],
+    "bytes": 194232
+  },
+  "projects/hollywood-roosevelt/hollywood-roosevelt-05-tower-room": {
+    "original": "projects/hollywood-roosevelt/hollywood-roosevelt-05-tower-room.jpg",
+    "originalHash": "063bf4578ed5d9f8",
+    "originalBytes": 157210,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1280,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 318854
+  },
+  "projects/medical-call-center/medical-call-center-01-wilshire": {
+    "original": "projects/medical-call-center/medical-call-center-01-wilshire.webp",
+    "originalHash": "61a674f6c8054f9d",
+    "originalBytes": 197438,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 1000,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "social": true,
+    "bytes": 574464
+  },
+  "projects/medical-call-center/medical-call-center-02": {
+    "original": "projects/medical-call-center/medical-call-center-02.webp",
+    "originalHash": "6eb8a02e57ba5674",
+    "originalBytes": 81352,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 172828
+  },
+  "projects/medical-call-center/medical-call-center-03": {
+    "original": "projects/medical-call-center/medical-call-center-03.webp",
+    "originalHash": "b6c964ab39637134",
+    "originalBytes": 89970,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 173542
+  },
+  "projects/medical-call-center/medical-call-center-04": {
+    "original": "projects/medical-call-center/medical-call-center-04.webp",
+    "originalHash": "888699cc7ed2306e",
+    "originalBytes": 112546,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 215370
+  },
+  "projects/medical-call-center/medical-call-center-05": {
+    "original": "projects/medical-call-center/medical-call-center-05.webp",
+    "originalHash": "8931ec75d9ec4d35",
+    "originalBytes": 67002,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 132682
+  },
+  "projects/medical-call-center/medical-call-center-06": {
+    "original": "projects/medical-call-center/medical-call-center-06.webp",
+    "originalHash": "a6a52121ee88e8ac",
+    "originalBytes": 166968,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 312364
+  },
+  "projects/medical-call-center/medical-call-center-07": {
+    "original": "projects/medical-call-center/medical-call-center-07.webp",
+    "originalHash": "d4fc135e2a329346",
+    "originalBytes": 121262,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 229120
+  },
+  "projects/medical-call-center/medical-call-center-08": {
+    "original": "projects/medical-call-center/medical-call-center-08.webp",
+    "originalHash": "fd673008127f788b",
+    "originalBytes": 149346,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 289858
+  },
+  "projects/medical-call-center/medical-call-center-09": {
+    "original": "projects/medical-call-center/medical-call-center-09.webp",
+    "originalHash": "3b477aff60b2af3c",
+    "originalBytes": 152534,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 292962
+  },
+  "projects/medical-call-center/medical-call-center-10": {
+    "original": "projects/medical-call-center/medical-call-center-10.webp",
+    "originalHash": "ae0a551737d99be3",
+    "originalBytes": 91374,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 181912
+  },
+  "projects/medical-call-center/medical-call-center-11": {
+    "original": "projects/medical-call-center/medical-call-center-11.webp",
+    "originalHash": "eaf092aa076ec950",
+    "originalBytes": 46972,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 95682
+  },
+  "projects/medical-call-center/medical-call-center-12": {
+    "original": "projects/medical-call-center/medical-call-center-12.webp",
+    "originalHash": "17877b7b50b1edda",
+    "originalBytes": 92390,
+    "settings": "869dda640a94c7bf",
+    "width": 1200,
+    "height": 800,
+    "widths": [
+      640,
+      960,
+      1200
+    ],
+    "bytes": 179618
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01.jpg",
+    "originalHash": "fd49023729fb30b6",
+    "originalBytes": 193783,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "social": true,
+    "bytes": 457464
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-02": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-02.jpg",
+    "originalHash": "ebe08b00249189c6",
+    "originalBytes": 282772,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 515902
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-03": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-03.jpg",
+    "originalHash": "490760d0d466645d",
+    "originalBytes": 175446,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 330146
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-04": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-04.jpg",
+    "originalHash": "ebb6b90a86189cf6",
+    "originalBytes": 205360,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 336574
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-05": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-05.jpg",
+    "originalHash": "da13bd44a33883bd",
+    "originalBytes": 157827,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 301426
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-06": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-06.jpg",
+    "originalHash": "c3ba17f4268a3a87",
+    "originalBytes": 153043,
+    "settings": "869dda640a94c7bf",
+    "width": 929,
+    "height": 617,
+    "widths": [
+      640,
+      929
+    ],
+    "bytes": 127838
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-07": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-07.jpg",
+    "originalHash": "a7f4f048b375ccd4",
+    "originalBytes": 204515,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 333602
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-08": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-08.jpg",
+    "originalHash": "c6ad09d9091e6e6f",
+    "originalBytes": 278039,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1062,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 516702
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-09": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-09.jpg",
+    "originalHash": "58c384c09584d9e9",
+    "originalBytes": 243636,
+    "settings": "869dda640a94c7bf",
+    "width": 1600,
+    "height": 1063,
+    "widths": [
+      640,
+      960,
+      1280,
+      1600
+    ],
+    "bytes": 478178
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10.jpg",
+    "originalHash": "9d49a118a9d52f8d",
+    "originalBytes": 202810,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 602,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 199780
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-11": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-11.jpg",
+    "originalHash": "b1d197c79ed504cb",
+    "originalBytes": 266635,
+    "settings": "869dda640a94c7bf",
+    "width": 1010,
+    "height": 694,
+    "widths": [
+      640,
+      1010
+    ],
+    "bytes": 250990
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-12": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-12.jpg",
+    "originalHash": "f30ba36fee4f981d",
+    "originalBytes": 181668,
+    "settings": "869dda640a94c7bf",
+    "width": 1057,
+    "height": 702,
+    "widths": [
+      640,
+      1057
+    ],
+    "bytes": 116022
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-13": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-13.jpg",
+    "originalHash": "b35216059d03d7f5",
+    "originalBytes": 151806,
+    "settings": "869dda640a94c7bf",
+    "width": 1092,
+    "height": 726,
+    "widths": [
+      640,
+      960,
+      1092
+    ],
+    "bytes": 138900
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-14": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-14.jpg",
+    "originalHash": "be0309ee8c85b5d1",
+    "originalBytes": 138674,
+    "settings": "869dda640a94c7bf",
+    "width": 929,
+    "height": 617,
+    "widths": [
+      640,
+      929
+    ],
+    "bytes": 108356
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-15": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-15.jpg",
+    "originalHash": "5f8155332b86d814",
+    "originalBytes": 220437,
+    "settings": "869dda640a94c7bf",
+    "width": 1093,
+    "height": 726,
+    "widths": [
+      640,
+      960,
+      1093
+    ],
+    "bytes": 257902
+  },
+  "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-16": {
+    "original": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-16.jpg",
+    "originalHash": "e7e49e9c230b300a",
+    "originalBytes": 200334,
+    "settings": "869dda640a94c7bf",
+    "width": 1070,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1070
+    ],
+    "bytes": 236344
+  },
+  "projects/method-studios/method-studios-01": {
+    "original": "projects/method-studios/method-studios-01.jpg",
+    "originalHash": "029aad2591bc4d1e",
+    "originalBytes": 1468269,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 1800,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "social": true,
+    "bytes": 1183533
+  },
+  "projects/method-studios/method-studios-02-office": {
+    "original": "projects/method-studios/method-studios-02-office.jpg",
+    "originalHash": "4326c53b272f2c80",
+    "originalBytes": 523775,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1415,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 579282
+  },
+  "projects/method-studios/method-studios-03-kitchen-lounge": {
+    "original": "projects/method-studios/method-studios-03-kitchen-lounge.jpg",
+    "originalHash": "681efec5d1a81e34",
+    "originalBytes": 509114,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1262,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 610652
+  },
+  "projects/method-studios/method-studios-04-lounge": {
+    "original": "projects/method-studios/method-studios-04-lounge.jpg",
+    "originalHash": "ae5a57ac0c416fed",
+    "originalBytes": 459987,
+    "settings": "869dda640a94c7bf",
+    "width": 1400,
+    "height": 1503,
+    "widths": [
+      640,
+      960,
+      1400
+    ],
+    "bytes": 476350
+  },
+  "projects/method-studios/method-studios-05-lobby": {
+    "original": "projects/method-studios/method-studios-05-lobby.jpg",
+    "originalHash": "10919187b537b3a2",
+    "originalBytes": 546285,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1277,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 657776
+  },
+  "projects/method-studios/method-studios-06-screening-room": {
+    "original": "projects/method-studios/method-studios-06-screening-room.jpg",
+    "originalHash": "7cdc01883379fd7c",
+    "originalBytes": 361708,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1281,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 369930
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-01": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+    "originalHash": "a4888dff8b1dcdb5",
+    "originalBytes": 155968,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "social": true,
+    "bytes": 195501
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-02": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-02.jpg",
+    "originalHash": "17e84b219aed18e2",
+    "originalBytes": 117280,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 67130
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-03": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-03.jpg",
+    "originalHash": "26a0cc8c513badf6",
+    "originalBytes": 139978,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 97528
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-04": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-04.jpg",
+    "originalHash": "b16db872a89f2e92",
+    "originalBytes": 143865,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 101890
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-05": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-05.jpg",
+    "originalHash": "707bd1621715908a",
+    "originalBytes": 135998,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 100016
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-06": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-06.jpg",
+    "originalHash": "2ded1fe8dae24044",
+    "originalBytes": 157202,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 102388
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-07": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-07.jpg",
+    "originalHash": "8b38491773d07d9e",
+    "originalBytes": 129337,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 90864
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-08": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-08.jpg",
+    "originalHash": "acf3407152d3f2b4",
+    "originalBytes": 133746,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 99082
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-09": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-09.jpg",
+    "originalHash": "807b6329121c4895",
+    "originalBytes": 179067,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 145676
+  },
+  "projects/mink-advanced-imaging/mink-advanced-imaging-10": {
+    "original": "projects/mink-advanced-imaging/mink-advanced-imaging-10.jpg",
+    "originalHash": "074ce6c5c490ceea",
+    "originalBytes": 145152,
+    "settings": "869dda640a94c7bf",
+    "width": 983,
+    "height": 656,
+    "widths": [
+      640,
+      983
+    ],
+    "bytes": 108018
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-01.webp",
+    "originalHash": "b7d2eec751ac4653",
+    "originalBytes": 165746,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "social": true,
+    "bytes": 500607
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-02": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-02.webp",
+    "originalHash": "f1da20db1d50b717",
+    "originalBytes": 91754,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 229844
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-03": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-03.webp",
+    "originalHash": "184c97af91241e4d",
+    "originalBytes": 107600,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 268358
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-04": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-04.webp",
+    "originalHash": "87e31d3e0fd36085",
+    "originalBytes": 125470,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 312876
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-05": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-05.webp",
+    "originalHash": "8e27103da99c7302",
+    "originalBytes": 70422,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 194434
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-06": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-06.webp",
+    "originalHash": "253c92d3e9875063",
+    "originalBytes": 47194,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 118948
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-07": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-07.webp",
+    "originalHash": "5369db36bc519252",
+    "originalBytes": 78338,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 205096
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-08": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-08.webp",
+    "originalHash": "6700fe889a085cc7",
+    "originalBytes": 72486,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 184446
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-09": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-09.webp",
+    "originalHash": "199b5ecd3d664136",
+    "originalBytes": 85136,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 228896
+  },
+  "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-10": {
+    "original": "projects/n-robertson-rehabilitation-and-performance-center/n-robertson-rehabilitation-and-performance-center-10.webp",
+    "originalHash": "f9a6768173498659",
+    "originalBytes": 120024,
+    "settings": "869dda640a94c7bf",
+    "width": 1638,
+    "height": 1093,
+    "widths": [
+      640,
+      960,
+      1280,
+      1638
+    ],
+    "bytes": 291280
+  },
+  "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01": {
+    "original": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+    "originalHash": "fc56fb8b3c89c8cb",
+    "originalBytes": 53454,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "social": true,
+    "bytes": 138016
+  },
+  "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02": {
+    "original": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02.webp",
+    "originalHash": "15afccb8580914d5",
+    "originalBytes": 61766,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 91320
+  },
+  "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-03": {
+    "original": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-03.webp",
+    "originalHash": "0fe2ea6c059b5225",
+    "originalBytes": 65704,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 96682
+  },
+  "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-04": {
+    "original": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-04.webp",
+    "originalHash": "49840e18bb57a1cf",
+    "originalBytes": 60088,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 91948
+  },
+  "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-05": {
+    "original": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-05.webp",
+    "originalHash": "f21d8b32850e4ead",
+    "originalBytes": 67468,
+    "settings": "869dda640a94c7bf",
+    "width": 1050,
+    "height": 700,
+    "widths": [
+      640,
+      1050
+    ],
+    "bytes": 102818
+  },
+  "projects/the-aspen-institute/the-aspen-institute-01": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-01.webp",
+    "originalHash": "84cae6a29a7c5a97",
+    "originalBytes": 48322,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "social": true,
+    "bytes": 148728
+  },
+  "projects/the-aspen-institute/the-aspen-institute-02": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-02.webp",
+    "originalHash": "cd8983cfe8c87f4d",
+    "originalBytes": 87852,
+    "settings": "869dda640a94c7bf",
+    "width": 1210,
+    "height": 907,
+    "widths": [
+      640,
+      960,
+      1210
+    ],
+    "bytes": 168956
+  },
+  "projects/the-aspen-institute/the-aspen-institute-03": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-03.webp",
+    "originalHash": "8d5c94877ed733cd",
+    "originalBytes": 41838,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 74554
+  },
+  "projects/the-aspen-institute/the-aspen-institute-04": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-04.webp",
+    "originalHash": "58ea43e40d47118d",
+    "originalBytes": 58002,
+    "settings": "869dda640a94c7bf",
+    "width": 1821,
+    "height": 791,
+    "widths": [
+      640,
+      960,
+      1280,
+      1821
+    ],
+    "bytes": 138854
+  },
+  "projects/the-aspen-institute/the-aspen-institute-05": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-05.webp",
+    "originalHash": "01918a04aa7c34a0",
+    "originalBytes": 53188,
+    "settings": "869dda640a94c7bf",
+    "width": 1210,
+    "height": 907,
+    "widths": [
+      640,
+      960,
+      1210
+    ],
+    "bytes": 114336
+  },
+  "projects/the-aspen-institute/the-aspen-institute-06": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-06.webp",
+    "originalHash": "937aef2c6af01454",
+    "originalBytes": 48524,
+    "settings": "869dda640a94c7bf",
+    "width": 1871,
+    "height": 770,
+    "widths": [
+      640,
+      960,
+      1280,
+      1871
+    ],
+    "bytes": 111414
+  },
+  "projects/the-aspen-institute/the-aspen-institute-07": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-07.webp",
+    "originalHash": "08446687b5d697e0",
+    "originalBytes": 41136,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 72766
+  },
+  "projects/the-aspen-institute/the-aspen-institute-08": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-08.webp",
+    "originalHash": "1ade412a6edc33b5",
+    "originalBytes": 32904,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 59120
+  },
+  "projects/the-aspen-institute/the-aspen-institute-09": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-09.webp",
+    "originalHash": "013a32f1b10bd17f",
+    "originalBytes": 39594,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 69474
+  },
+  "projects/the-aspen-institute/the-aspen-institute-10": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-10.webp",
+    "originalHash": "ef810ec80765fece",
+    "originalBytes": 54904,
+    "settings": "869dda640a94c7bf",
+    "width": 1210,
+    "height": 907,
+    "widths": [
+      640,
+      960,
+      1210
+    ],
+    "bytes": 123124
+  },
+  "projects/the-aspen-institute/the-aspen-institute-11": {
+    "original": "projects/the-aspen-institute/the-aspen-institute-11.webp",
+    "originalHash": "76a1f1d5f092517d",
+    "originalBytes": 46590,
+    "settings": "869dda640a94c7bf",
+    "width": 907,
+    "height": 1210,
+    "widths": [
+      640,
+      907
+    ],
+    "bytes": 81262
+  },
+  "projects/the-garland-building/the-garland-building-01-broadway": {
+    "original": "projects/the-garland-building/the-garland-building-01-broadway.jpg",
+    "originalHash": "3553bf8a45f391b9",
+    "originalBytes": 516654,
+    "settings": "869dda640a94c7bf",
+    "width": 1900,
+    "height": 891,
+    "widths": [
+      640,
+      960,
+      1280,
+      1900
+    ],
+    "social": true,
+    "bytes": 827550
+  },
+  "projects/the-garland-building/the-garland-building-02-street": {
+    "original": "projects/the-garland-building/the-garland-building-02-street.jpg",
+    "originalHash": "3bce11295c6232ca",
+    "originalBytes": 423834,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "bytes": 610306
+  },
+  "projects/the-garland-building/the-garland-building-03-exterior": {
+    "original": "projects/the-garland-building/the-garland-building-03-exterior.jpg",
+    "originalHash": "13c411138b0b6419",
+    "originalBytes": 138837,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 133610
+  },
+  "projects/the-garland-building/the-garland-building-04-lobby": {
+    "original": "projects/the-garland-building/the-garland-building-04-lobby.jpg",
+    "originalHash": "bea1a819b309fcff",
+    "originalBytes": 162074,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 153868
+  },
+  "projects/the-garland-building/the-garland-building-05-lobby-rail": {
+    "original": "projects/the-garland-building/the-garland-building-05-lobby-rail.jpg",
+    "originalHash": "ec447e4050ed3a69",
+    "originalBytes": 140564,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 129374
+  },
+  "projects/the-garland-building/the-garland-building-06-lobby": {
+    "original": "projects/the-garland-building/the-garland-building-06-lobby.jpg",
+    "originalHash": "b562cb75706b60d9",
+    "originalBytes": 124894,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 108246
+  },
+  "projects/the-garland-building/the-garland-building-07-interior": {
+    "original": "projects/the-garland-building/the-garland-building-07-interior.jpg",
+    "originalHash": "0a8f5ddce767a819",
+    "originalBytes": 141156,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 120328
+  },
+  "projects/the-garland-building/the-garland-building-08-interior-windows": {
+    "original": "projects/the-garland-building/the-garland-building-08-interior-windows.jpg",
+    "originalHash": "9353ab69d9dbaa1d",
+    "originalBytes": 357723,
+    "settings": "869dda640a94c7bf",
+    "width": 1500,
+    "height": 711,
+    "widths": [
+      640,
+      960,
+      1280,
+      1500
+    ],
+    "bytes": 474296
+  },
+  "projects/the-garland-building/the-garland-building-09-stairs": {
+    "original": "projects/the-garland-building/the-garland-building-09-stairs.jpg",
+    "originalHash": "adb94bdbe8befbbf",
+    "originalBytes": 151736,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 144506
+  },
+  "projects/the-garland-building/the-garland-building-10-lobby-original": {
+    "original": "projects/the-garland-building/the-garland-building-10-lobby-original.jpg",
+    "originalHash": "e54580d39879343e",
+    "originalBytes": 155716,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 146830
+  },
+  "projects/the-garland-building/the-garland-building-11-stairs": {
+    "original": "projects/the-garland-building/the-garland-building-11-stairs.jpg",
+    "originalHash": "73c74092478c795d",
+    "originalBytes": 127829,
+    "settings": "869dda640a94c7bf",
+    "width": 800,
+    "height": 674,
+    "widths": [
+      640,
+      800
+    ],
+    "bytes": 114402
+  },
+  "projects/warby-parker-venice/warby-parker-venice-01": {
+    "original": "projects/warby-parker-venice/warby-parker-venice-01.jpg",
+    "originalHash": "e61b6ca792d0ddc4",
+    "originalBytes": 231818,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 1281,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "social": true,
+    "bytes": 544069
+  },
+  "projects/warby-parker-venice/warby-parker-venice-02": {
+    "original": "projects/warby-parker-venice/warby-parker-venice-02.jpg",
+    "originalHash": "37b279113c3854fb",
+    "originalBytes": 401117,
+    "settings": "869dda640a94c7bf",
+    "width": 1920,
+    "height": 2305,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920
+    ],
+    "bytes": 686990
+  },
+  "projects/warby-parker-venice/warby-parker-venice-03": {
+    "original": "projects/warby-parker-venice/warby-parker-venice-03.jpg",
+    "originalHash": "243cdc95f0eeb1d3",
+    "originalBytes": 8760111,
+    "settings": "869dda640a94c7bf",
+    "width": 3840,
+    "height": 3072,
+    "widths": [
+      640,
+      960,
+      1280,
+      1920,
+      2560
+    ],
+    "bytes": 897430
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+    "originalHash": "04599945a79e12a8",
+    "originalBytes": 59308,
+    "settings": "869dda640a94c7bf",
+    "width": 1003,
+    "height": 669,
+    "widths": [
+      640,
+      1003
+    ],
+    "social": true,
+    "bytes": 153462
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02.webp",
+    "originalHash": "827979c90fe9d448",
+    "originalBytes": 58498,
+    "settings": "869dda640a94c7bf",
+    "width": 1005,
+    "height": 670,
+    "widths": [
+      640,
+      1005
+    ],
+    "bytes": 90088
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-03": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-03.webp",
+    "originalHash": "370632b44f512465",
+    "originalBytes": 57432,
+    "settings": "869dda640a94c7bf",
+    "width": 1000,
+    "height": 667,
+    "widths": [
+      640,
+      1000
+    ],
+    "bytes": 88878
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-04": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-04.webp",
+    "originalHash": "ad33bfd347fb1b42",
+    "originalBytes": 35946,
+    "settings": "869dda640a94c7bf",
+    "width": 1002,
+    "height": 668,
+    "widths": [
+      640,
+      1002
+    ],
+    "bytes": 55440
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-05": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-05.webp",
+    "originalHash": "9d26cd5cd200aef7",
+    "originalBytes": 35296,
+    "settings": "869dda640a94c7bf",
+    "width": 1004,
+    "height": 669,
+    "widths": [
+      640,
+      1004
+    ],
+    "bytes": 52732
+  },
+  "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-06": {
+    "original": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-06.webp",
+    "originalHash": "890d416e01ad6133",
+    "originalBytes": 41716,
+    "settings": "869dda640a94c7bf",
+    "width": 1002,
+    "height": 668,
+    "widths": [
+      640,
+      1002
+    ],
+    "bytes": 65378
+  },
+  "site/home-hero-exterior": {
+    "original": "site/home-hero-exterior.png",
+    "originalHash": "de5d15561d57b3f8",
+    "originalBytes": 2062255,
+    "settings": "869dda640a94c7bf",
+    "width": 1650,
+    "height": 953,
+    "widths": [
+      640,
+      960,
+      1280,
+      1650
+    ],
+    "social": true,
+    "bytes": 400519
+  }
+}
