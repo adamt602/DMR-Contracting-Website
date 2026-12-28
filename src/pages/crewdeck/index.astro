@@ -7,47 +7,34 @@ import { crewdeckLinks } from '../../data/crewdeck';
 import { site } from '../../data/site';
 
 const apps = [
-  {
-    name: 'Employee Timekeeping',
-    description: 'Where DMR Contracting Inc. employees record their work time.',
-    action: 'Open Employee App',
-    href: crewdeckLinks.employeeApp,
-  },
-  {
-    name: 'Office Administration',
-    description: 'Where authorized office personnel manage timekeeping and related office work.',
-    action: 'Open Office App',
-    href: crewdeckLinks.officeApp,
-  },
+  { name: 'Employees', action: 'Employee Sign-In', href: crewdeckLinks.employeeApp },
+  { name: 'Office', action: 'Office Sign-In', href: crewdeckLinks.officeApp },
 ];
 ---
 
 <BaseLayout
   title="DMR CrewDeck | DMR Contracting Inc."
-  description="DMR CrewDeck is the internal employee timekeeping and office management application operated by DMR Contracting Inc. for its authorized personnel."
+  description="DMR CrewDeck is an internal business application operated by DMR Contracting Inc. for its authorized personnel."
   footerBanner={false}
 >
   <PageHeader
     eyebrow="Internal Application"
     title="DMR CrewDeck"
-    intro="The employee timekeeping and office management application operated by DMR Contracting Inc."
+    intro="An internal business application operated by DMR Contracting Inc."
   />
   <div class="content">
     <CrewdeckNav />
     <section>
       <h2>About CrewDeck</h2>
       <p>
-        DMR CrewDeck is an internal business application owned and operated by DMR Contracting Inc.,
-        a commercial framing and drywall contractor in Los Angeles, California. It gives employees
-        one place to record their work time and gives authorized office personnel the tools to
-        manage that information.
+        DMR CrewDeck is an internal business application owned and operated by DMR Contracting Inc.
+        for use by its own personnel.
       </p>
     </section>
     <ul class="apps">
-      {apps.map(({ name, description, action, href }) => (
+      {apps.map(({ name, action, href }) => (
         <li>
           <h2>{name}</h2>
-          <p>{description}</p>
           <ButtonLink href={href}>{action} →</ButtonLink>
         </li>
       ))}
@@ -62,9 +49,8 @@ const apps = [
     <section>
       <h2>Google Sign-In</h2>
       <p>
-        Google Sign-In is being set up for the office application so that authorized office
-        personnel can sign in with a Google account. Its purpose is authentication: confirming the
-        identity of the person signing in. See the{' '}
+        Google Sign-In is being set up so that authorized office personnel can sign in with a Google
+        account. Its purpose is to confirm the identity of the person signing in. See the{' '}
         <a href={crewdeckLinks.privacy}>CrewDeck Privacy Policy</a> and the{' '}
         <a href={crewdeckLinks.terms}>CrewDeck Terms of Service</a>.
       </p>

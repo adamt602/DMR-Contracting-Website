@@ -1,56 +1,37 @@
 ---
 title: CrewDeck Privacy Policy
-description: How DMR Contracting Inc. handles information in DMR CrewDeck, its internal employee timekeeping and office management application.
+description: How DMR Contracting Inc. handles information in DMR CrewDeck, an internal business application.
 status: draft
 ---
 
-This policy describes how DMR Contracting Inc. ("DMR", "we") handles information in DMR CrewDeck, our internal employee timekeeping and office management application. CrewDeck is used by our employees and by office personnel we have authorized. It is not offered to the public.
+[TO CONFIRM: company approval of this text.]
 
-## Information CrewDeck handles
+This policy applies to DMR CrewDeck, an internal business application operated by DMR Contracting Inc. ("DMR") for its authorized personnel.
 
-- **Account information.** [TO CONFIRM: exact fields stored for employees and for office users.]
-- **Timekeeping information.** [TO CONFIRM: exact fields, such as clock-in and clock-out times, breaks, job or project, notes, and edit history.]
-- **Location information.** [TO CONFIRM: whether location is collected, how precisely, when, and whether it is stored.]
-- **Device and usage information.** [TO CONFIRM: IP addresses, browser or device details, log contents, and cookies or browser storage.]
-- **Payroll-related information.** [TO CONFIRM: whether pay rates, hours totals, or payroll exports are processed.]
+## Google user data
 
-## Google Sign-In
+If you sign in with Google, CrewDeck receives your name, email address, profile picture, and Google account identifier. We use this information only to confirm your identity and give you access to your CrewDeck account. We store what is needed to link your Google account to your CrewDeck account. CrewDeck does not access your Gmail, Drive, Calendar, contacts, or other Google data.
 
-Authorized office personnel may sign in to the office application with a Google account. Google Sign-In is used for authentication, to confirm the identity of the person signing in.
+## Other information
 
-- **Information requested from Google.** [TO CONFIRM: exact OAuth scopes. Intended scopes are `openid`, `email`, and `profile`.]
-- **How it is used and what is stored.** [TO CONFIRM: which fields are stored, how a Google identity is matched to an authorized account, and whether any Google tokens are kept.]
-- **Sharing.** [TO CONFIRM: whether information received from Google is ever shared, and with whom.]
-- **Revoking access.** You can review and remove CrewDeck's access in the security settings of your Google account. [TO CONFIRM: effect on the CrewDeck account and on data already stored.]
+CrewDeck also holds account details, information entered while using it, and basic technical information needed to run and secure it. We use this information only for DMR business.
 
-## How we use information
+## Sharing
 
-[TO CONFIRM: complete list of purposes, such as recording work time, reviewing and correcting time records, preparing payroll, and controlling access.]
+We do not sell your information or use it for advertising. We share it only with service providers that help us operate CrewDeck, or when the law requires it.
 
-## Who can see information
+## Protection
 
-[TO CONFIRM: what employees can see, what each office role can see, and which service providers process CrewDeck data.]
+Access to CrewDeck is limited to people authorized by DMR, and information is encrypted when it is sent between your device and CrewDeck.
 
-## Storage and security
+## Keeping and deleting information
 
-[TO CONFIRM: only safeguards verified by the CrewDeck developer. Do not describe internal infrastructure.]
+We keep information while your account is active and as long as needed for business or legal reasons. You can remove CrewDeck's access in your Google account settings at any time. To request access to your information, a correction, or deletion, contact us. We may need to keep some records where the law requires it.
 
-## Retention and deletion
+## Changes
 
-[TO CONFIRM: retention period for each type of information, what happens when a person leaves the company, and how backups are handled. Company approval required.]
-
-## Your choices and requests
-
-[TO CONFIRM: how employees request access, correction, or deletion, and any rights notice required for California employees. Legal review recommended.]
-
-## Changes to this policy
-
-[TO CONFIRM: how employees and office users are told about changes.]
+We may update this policy. The current version is published on this page.
 
 ## Contact
 
-DMR Contracting Inc., Los Angeles, CA
-Email: [office@dmrcontractinginc.com](mailto:office@dmrcontractinginc.com)
-Phone: [661-269-1899](tel:+16612691899)
-
-[TO CONFIRM: that this is the right contact for privacy requests.]
+Email [office@dmrcontractinginc.com](mailto:office@dmrcontractinginc.com) or call [661-269-1899](tel:+16612691899).

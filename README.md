@@ -49,7 +49,7 @@ src/
 public/             Files served unchanged: CNAME, robots.txt, icons
 scripts/            Preview server and build checks
 tests/e2e/          Playwright tests
-docs/               CrewDeck questionnaire; image-migration.csv maps old photo names to new ones
+docs/               image-migration.csv maps old photo names to new ones
 ```
 
 ## Projects
@@ -99,11 +99,11 @@ Each project is one file, `src/content/projects/<slug>.json`, and the file name 
 Policies have a `status`. While it is `draft`, the live page only says the document is being
 finalized and is hidden from search engines; `npm run dev` shows the draft text. To publish:
 
-1. Resolve every `[TO CONFIRM: …]` note using verified answers to `docs/crewdeck/questionnaire.md`.
+1. Resolve every `[TO CONFIRM: …]` note with facts verified by the CrewDeck developer.
 2. Get the company's approval of the final text.
 3. Set `effectiveDate` and change `status` to `approved`. The build fails if notes remain.
 
-Never add employee data, credentials, endpoints, or infrastructure details. This repository is public.
+Keep these pages general: do not describe what CrewDeck does. Never add employee data, credentials, endpoints, or infrastructure details. This repository is public.
 
 ## URLs and redirects
 
