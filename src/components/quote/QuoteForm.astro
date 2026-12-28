@@ -58,7 +58,7 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
       maxlength={14}
       pattern={'\\([0-9]{3}\\) [0-9]{3}-[0-9]{4}'}
       title="Please enter a complete 10-digit phone number."
-      placeholder="(661) 309-3002"
+      placeholder="(661) 555-0100"
     />
   </div>
   <FormField label="Project address" name="address" type="text" placeholder="Street, city, state" />
@@ -78,7 +78,9 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
     placeholder="Scope, timeline, square footage — whatever helps us understand the job."
   />
   <p class="error" role="alert" data-quote-error hidden>
-    We could not send your request. Please try again or call {site.phone.display}.
+    We could not send your request. Please call
+    <a href={site.phone.href}>{site.phone.display}</a> or email
+    <a href={`mailto:${site.email}`}>{site.email}</a>.
   </p>
   <button type="submit">Send Request</button>
 </form>
@@ -132,6 +134,11 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
     color: oklch(0.5 0.16 25);
     font-size: 14px;
     line-height: 1.5;
+  }
+
+  .error a {
+    color: inherit;
+    font-weight: 600;
   }
 
   button {

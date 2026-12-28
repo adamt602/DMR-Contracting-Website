@@ -255,6 +255,18 @@ test.describe('quote form', () => {
     });
   });
 
+  test('hands over to the form service when it asks for a reCAPTCHA', async ({ page }) => {
+    await page.route(FORM_ENDPOINT, (route) =>
+      route.request().isNavigationRequest()
+        ? route.fulfill({ contentType: 'text/html', body: 'reCAPTCHA page' })
+        : route.fulfill({ status: 403, json: { error: 'reCAPTCHA must be disabled' } }),
+    );
+    const handover = page.waitForRequest((request) => request.isNavigationRequest());
+    await page.getByRole('button', { name: /Send Request/ }).click();
+    expect((await handover).postData()).toContain('jane%40example.com');
+    await expect(page.getByText('reCAPTCHA page')).toBeVisible();
+  });
+
   test('shows an error and keeps the form when sending fails', async ({ page }) => {
     await page.route(FORM_ENDPOINT, (route) => route.fulfill({ status: 500 }));
     await page.getByRole('button', { name: /Send Request/ }).click();

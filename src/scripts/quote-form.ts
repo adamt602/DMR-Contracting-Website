@@ -34,6 +34,12 @@ function initForm(form: HTMLFormElement, success: HTMLElement) {
         headers: { Accept: 'application/json', 'Content-Type': 'application/json' },
         body: JSON.stringify(Object.fromEntries(new FormData(form))),
       });
+      // Formspree refuses this kind of request while reCAPTCHA is on in its settings. A normal
+      // form submission still works: Formspree then shows the reCAPTCHA on its own page.
+      if (response.status === 403) {
+        form.submit();
+        return;
+      }
       if (!response.ok) throw new Error(`Form service responded with ${response.status}`);
       const firstName = success.querySelector('[data-quote-name]');
       if (firstName) firstName.textContent = name.value.split(' ')[0] || 'there';
