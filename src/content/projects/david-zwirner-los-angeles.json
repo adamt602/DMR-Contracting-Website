@@ -32,32 +32,29 @@
       "value": "Adaptive reuse & ground-up construction"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg",
+  "heroPhoto": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10",
   "photos": [
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior.jpg",
-    "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior.jpg"
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-03-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-04-lincoln-blvd-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-05-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-06-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-07-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-08-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-09-exterior",
+    "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10"
   ],
   "listing": {
     "category": "Art Gallery",
     "description": "Ground-up construction of a three-story, 14,000-square-foot flagship art gallery in Melrose Hill, with exhibition rooms, private offices, and a monumental mahogany-and-glass entrance.",
-    "size": "large",
-    "photo": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide.jpg",
-    "hoverPhoto": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10.jpg"
+    "photo": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-02-exterior-wide",
+    "hoverPhoto": "projects/david-zwirner-los-angeles/david-zwirner-los-angeles-10"
   },
   "featured": {
     "order": 1,
     "category": "Ground-Up Construction / Art Gallery",
     "description": "Ground-up construction of a three-story, 14,000-square-foot flagship art gallery in Melrose Hill, with six exhibition and viewing rooms, private offices, two kitchen commissaries, a rooftop entertaining area, and a monumental mahogany-and-glass entrance with an engineered sliding door for large-scale artwork installations."
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/david-zwirner-los-angeles/david-zwirner-los-angeles-01-exterior.jpg",
-    "summary": "Gallery build-out — adaptive reuse & ground-up construction in Melrose Hill."
-  }
+  "gallerySummary": "Gallery build-out — adaptive reuse & ground-up construction in Melrose Hill."
 }

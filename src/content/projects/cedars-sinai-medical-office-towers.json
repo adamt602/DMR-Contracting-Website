@@ -37,28 +37,23 @@
       "value": "Outpatient medical offices"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01.jpg",
+  "heroPhoto": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-03.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-04.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-05.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-06.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-07.jpg",
-    "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-08.jpg"
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-03",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-04",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-05",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-06",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-07",
+    "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-08"
   ],
   "listing": {
     "address": "8631–8635 W. Third Street, Los Angeles, CA 90048",
     "category": "Healthcare",
     "description": "An approximately 8,000-square-foot healthcare tenant improvement transforming a traditional clinical suite into a refined, hospitality-inspired environment with sculptural reception, curved forms and warm finishes.",
-    "size": "small",
-    "photo": "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02.jpg"
+    "photo": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01",
+    "hoverPhoto": "projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-medical-office-towers/cedars-sinai-medical-office-towers-01.jpg",
-    "address": "8631–8635 W. Third Street, Los Angeles, CA 90048",
-    "summary": "Healthcare tenant improvement — sculptural reception & clinical suites."
-  }
+  "gallerySummary": "Healthcare tenant improvement — sculptural reception & clinical suites."
 }

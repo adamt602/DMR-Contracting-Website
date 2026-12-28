@@ -1,18 +1,17 @@
 ---
-import { Image } from 'astro:assets';
 import BaseLayout from './BaseLayout.astro';
-import ProjectPhotoTile from '../components/projects/ProjectPhotoTile.astro';
-import ButtonLink from '../components/ui/ButtonLink.astro';
 import Lightbox from '../components/ui/Lightbox.astro';
 import PhotoColumns from '../components/ui/PhotoColumns.astro';
-import { hero } from '../lib/images';
+import PhotoImage from '../components/ui/PhotoImage.astro';
 import type { Project } from '../lib/projects';
 
 interface Props {
   project: Project;
+  previous: Project;
+  next: Project;
 }
 
-const { project } = Astro.props;
+const { project, previous, next } = Astro.props;
 const [lead, ...paragraphs] = project.description;
 
 function summarize(text: string, maxLength = 160) {
@@ -30,27 +29,19 @@ function summarize(text: string, maxLength = 160) {
 
   <section class="hero">
     <div class="hero-photo" data-parallax>
-      <Image
-        {...hero}
-        src={project.heroPhoto}
-        alt=""
-        class="cover-image"
-        loading="eager"
-        fetchpriority="high"
-      />
+      <PhotoImage photo={project.heroPhoto} alt="" size="hero" class="cover-image" priority />
     </div>
     <div class="hero-text">
-      <a class="back" href="/projects">
-        ← All Projects
-      </a>
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="/projects">← All Projects</a>
+      </nav>
       <p class="category">{project.category}</p>
       <h1>{project.name}</h1>
       <p class="address">{project.address}</p>
-      <p class="scroll-hint">Scroll to explore</p>
     </div>
   </section>
 
-  <section class="overview" data-overview>
+  <section class="overview">
     <div>
       <h2>Overview</h2>
       <p class="lead">{lead}</p>
@@ -68,18 +59,22 @@ function summarize(text: string, maxLength = 160) {
     </dl>
   </section>
 
-  <section class="photos" aria-label="Project photos">
-    <PhotoColumns columns={2}>
-      {project.photos.map((photo, index) => (
-        <ProjectPhotoTile photo={photo} alt={`${project.name} detail ${index + 1}`} />
-      ))}
-    </PhotoColumns>
+  <section class="photos">
+    <h2>Photos ({project.photos.length})</h2>
+    <PhotoColumns photos={project.photos} columns={2} subject={project.name} />
     <Lightbox />
   </section>
 
-  <div class="back-to-projects">
-    <ButtonLink href="/projects">← Back to All Projects</ButtonLink>
-  </div>
+  <nav class="more" aria-label="More projects">
+    <a href={previous.url} rel="prev">
+      <span>← Previous project</span>
+      <strong>{previous.name}</strong>
+    </a>
+    <a class="next" href={next.url} rel="next">
+      <span>Next project →</span>
+      <strong>{next.name}</strong>
+    </a>
+  </nav>
 </BaseLayout>
 
 <script>
@@ -100,8 +95,8 @@ function summarize(text: string, maxLength = 160) {
 
   .hero {
     position: relative;
-    height: 82vh;
-    min-height: 520px;
+    height: 64vh;
+    min-height: 440px;
     overflow: hidden;
   }
 
@@ -134,20 +129,25 @@ function summarize(text: string, maxLength = 160) {
     height: 100%;
     max-width: calc(var(--content-width) + 2 * var(--gutter));
     margin: 0 auto;
-    padding: 0 var(--gutter);
+    padding: 0 var(--gutter) 40px;
   }
 
-  .back {
-    width: fit-content;
-    margin-bottom: 24px;
-    color: oklch(0.85 0.02 90);
-    font-size: 13px;
-    font-weight: 500;
+  .breadcrumb {
+    margin-bottom: 20px;
+  }
+
+  .breadcrumb a {
+    display: inline-block;
+    padding: 8px 0;
+    color: var(--color-paper);
+    font-size: 16px;
+    font-weight: 600;
     text-decoration: none;
   }
 
-  .back:hover {
-    color: var(--color-paper);
+  .breadcrumb a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
   }
 
   .category {
@@ -176,39 +176,6 @@ function summarize(text: string, maxLength = 160) {
     animation: fade-up 0.8s ease 0.28s both;
   }
 
-  .scroll-hint {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    margin-top: 26px;
-    color: oklch(0.85 0.02 90 / 0.8);
-    font-size: 11.5px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-    animation: fade-up 0.8s ease 0.35s both;
-  }
-
-  .scroll-hint::before {
-    content: '';
-    width: 1px;
-    height: 26px;
-    background: oklch(0.92 0.006 80 / 0.5);
-    animation: scroll-line 2.2s ease-in-out infinite;
-  }
-
-  @keyframes scroll-line {
-    0%,
-    100% {
-      opacity: 0.3;
-      transform: scaleY(0.6);
-    }
-
-    50% {
-      opacity: 1;
-      transform: scaleY(1);
-    }
-  }
-
   .overview {
     display: grid;
     grid-template-columns: 1.3fr 1fr;
@@ -216,16 +183,6 @@ function summarize(text: string, maxLength = 160) {
     max-width: var(--content-width);
     margin: 0 auto;
     padding: 80px var(--gutter) 40px;
-    transition:
-      opacity 0.8s ease,
-      transform 0.8s ease;
-  }
-
-  @media (scripting: enabled) {
-    .overview:not(.is-visible) {
-      opacity: 0;
-      transform: translateY(24px);
-    }
   }
 
   h2 {
@@ -277,7 +234,7 @@ function summarize(text: string, maxLength = 160) {
   dt {
     margin-bottom: 6px;
     color: var(--color-text-faint);
-    font-size: 10.5px;
+    font-size: 12px;
     font-weight: 600;
     letter-spacing: 0.08em;
     text-transform: uppercase;
@@ -294,24 +251,53 @@ function summarize(text: string, maxLength = 160) {
 
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 32px var(--gutter) 140px;
+    padding: 32px var(--gutter) 72px;
   }
 
-  .back-to-projects {
-    --button-padding-x: 30px;
-
-    display: flex;
-    justify-content: center;
-    padding: 0 var(--gutter) 100px;
+  .more {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+    max-width: var(--content-width);
+    margin: 0 auto;
+    padding: 0 var(--gutter) 96px;
   }
 
-  .back-to-projects :global(a) {
-    font-size: 13.5px;
-    letter-spacing: 0.03em;
+  .more a {
+    display: grid;
+    gap: 6px;
+    align-content: start;
+    padding: 26px 28px;
+    border-radius: 18px;
+    background: var(--color-white);
+    box-shadow: var(--shadow-card);
+    color: inherit;
+    text-decoration: none;
+    transition: box-shadow 0.25s ease;
+  }
+
+  .more a:hover {
+    box-shadow: 0 16px 36px oklch(var(--ink) / 0.14);
+  }
+
+  .more .next {
+    text-align: right;
+  }
+
+  .more span {
+    color: var(--color-accent);
+    font-size: 14px;
+    font-weight: 600;
+  }
+
+  .more strong {
+    font-size: 18px;
   }
 
   @media (max-width: 880px) {
     .overview {
+      gap: 36px;
+      padding-top: 48px;
       grid-template-columns: 1fr;
     }
   }

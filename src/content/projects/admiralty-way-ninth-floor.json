@@ -37,30 +37,25 @@
       "value": "High-rise healthcare, admin & education TI"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
+  "heroPhoto": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01",
   "photos": [
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-03.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-04.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-05.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-06.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-07.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-08.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-09.webp",
-    "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-10.webp"
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-03",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-04",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-05",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-06",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-07",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-08",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-09",
+    "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-10"
   ],
   "listing": {
     "address": "Admiralty Way, Marina del Rey, CA",
     "category": "Healthcare",
     "description": "An 18,000-square-foot healthcare, administrative and education buildout with a sculptural black-slat reception ceiling, a large training room and sweeping marina views.",
-    "size": "large",
-    "photo": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
-    "hoverPhoto": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02.webp"
+    "photo": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01",
+    "hoverPhoto": "projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/admiralty-way-ninth-floor/admiralty-way-ninth-floor-01.webp",
-    "address": "Admiralty Way, Marina del Rey, CA",
-    "summary": "High-rise healthcare & education buildout — black-slat reception ceiling."
-  }
+  "gallerySummary": "High-rise healthcare & education buildout — black-slat reception ceiling."
 }

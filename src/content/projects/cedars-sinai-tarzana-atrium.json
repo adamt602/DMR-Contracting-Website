@@ -45,30 +45,25 @@
       "value": "Multispecialty TI — women’s & specialty care"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
+  "heroPhoto": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-03.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-04.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-05.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-06.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-07.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-08.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-09.webp",
-    "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-10.webp"
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-03",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-04",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-05",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-06",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-07",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-08",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-09",
+    "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-10"
   ],
   "listing": {
     "address": "5411 Etiwanda Avenue, Second Floor, Tarzana, CA 91356",
     "category": "Healthcare",
     "description": "An award-winning 14,000-square-foot multispecialty medical office with curved wood reception desks, a blue gradient feature wall and arched patient corridors.",
-    "size": "large",
-    "photo": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02.webp"
+    "photo": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01",
+    "hoverPhoto": "projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-tarzana-atrium/cedars-sinai-tarzana-atrium-01.webp",
-    "address": "5411 Etiwanda Avenue, Second Floor, Tarzana, CA 91356",
-    "summary": "Award-winning multispecialty medical office — curved reception & arched corridors."
-  }
+  "gallerySummary": "Award-winning multispecialty medical office — curved reception & arched corridors."
 }

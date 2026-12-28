@@ -1,16 +1,16 @@
-<div
-  class="lightbox"
-  role="dialog"
-  aria-modal="true"
-  aria-label="Photo"
-  data-lightbox-overlay
-  hidden
->
+<dialog class="lightbox" aria-label="Photo viewer" data-lightbox-overlay>
   <img alt="" />
-  <button type="button" aria-label="Close photo">
-    ×
+  <p aria-live="polite" data-lightbox-caption></p>
+  <button class="close" type="button" data-lightbox-close>
+    Close ×
   </button>
-</div>
+  <button class="step previous" type="button" aria-label="Previous photo" data-lightbox-step="-1">
+    ←
+  </button>
+  <button class="step next" type="button" aria-label="Next photo" data-lightbox-step="1">
+    →
+  </button>
+</dialog>
 
 <script>
   import '../../scripts/lightbox';
@@ -20,15 +20,22 @@
   .lightbox {
     position: fixed;
     inset: 0;
-    z-index: 200;
+    box-sizing: border-box;
+    width: 100%;
+    max-width: none;
+    height: 100%;
+    max-height: none;
+    padding: 72px 96px 64px;
+    border: none;
+    background: oklch(var(--shade) / 0.95);
+    color: var(--color-paper);
+  }
+
+  .lightbox[open] {
     display: flex;
     align-items: center;
     justify-content: center;
-    padding: 40px;
-    background: oklch(var(--shade) / 0.94);
-    backdrop-filter: blur(var(--lightbox-blur, 0));
-    cursor: zoom-out;
-    animation: fade-in 0.25s ease both;
+    animation: fade-in 0.2s ease both;
   }
 
   @keyframes fade-in {
@@ -41,19 +48,69 @@
     max-width: 100%;
     max-height: 100%;
     border-radius: 8px;
-    box-shadow: 0 20px 60px rgb(0 0 0 / 0.5);
+  }
+
+  p {
+    position: absolute;
+    right: 16px;
+    bottom: 22px;
+    left: 16px;
+    font-size: 15px;
+    text-align: center;
   }
 
   button {
     position: absolute;
-    top: 32px;
-    right: 40px;
-    padding: 8px;
     border: none;
-    background: none;
+    border-radius: 100px;
+    background: oklch(0.3 0.005 250);
     color: var(--color-paper);
-    font-size: 36px;
-    line-height: 1;
+    font-weight: 600;
     cursor: pointer;
+  }
+
+  button:hover {
+    background: var(--color-accent);
+  }
+
+  button:focus-visible {
+    outline-color: var(--color-paper);
+  }
+
+  .close {
+    top: 16px;
+    right: 24px;
+    padding: 12px 20px;
+    font-size: 15px;
+  }
+
+  .step {
+    top: calc(50% - 26px);
+    width: 52px;
+    height: 52px;
+    font-size: 20px;
+  }
+
+  .previous {
+    left: 24px;
+  }
+
+  .next {
+    right: 24px;
+  }
+
+  @media (max-width: 880px) {
+    .lightbox {
+      padding: 76px 12px 124px;
+    }
+
+    .step {
+      top: auto;
+      bottom: 56px;
+    }
+
+    .close {
+      right: 12px;
+    }
   }
 </style>

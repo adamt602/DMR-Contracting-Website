@@ -23,7 +23,7 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
   </div>
   <div class="row">
     <FormField
-      label="Full name*"
+      label="Full name"
       name="name"
       type="text"
       autocomplete="name"
@@ -42,7 +42,7 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
   </div>
   <div class="row">
     <FormField
-      label="Email*"
+      label="Email"
       name="email"
       type="email"
       autocomplete="email"
@@ -80,9 +80,7 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
   <p class="error" role="alert" data-quote-error hidden>
     We could not send your request. Please try again or call {site.phone.display}.
   </p>
-  <button type="submit" data-magnetic>
-    Submit Request →
-  </button>
+  <button type="submit">Send Request</button>
 </form>
 
 <div class="card success" tabindex="-1" data-quote-success hidden>
@@ -144,10 +142,8 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
     border-radius: 100px;
     background: var(--color-ink);
     color: var(--color-paper);
-    font-size: 13.5px;
+    font-size: 16px;
     font-weight: 600;
-    letter-spacing: 0.04em;
-    text-transform: uppercase;
     cursor: pointer;
     transition: background 0.3s ease;
   }

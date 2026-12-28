@@ -1,5 +1,6 @@
-import type { ImageMetadata } from 'astro';
-import { getCollection, getEntry, type CollectionEntry } from 'astro:content';
+import { getCollection, type CollectionEntry } from 'astro:content';
+import { additionalPhotoSets } from '../data/gallery';
+import { getPhoto, type Photo } from './photos';
 
 /**
  * The only module that knows where project content comes from. Pages and components use the
@@ -14,8 +15,8 @@ export interface Project {
   address: string;
   description: string[];
   details: { label: string; value: string }[];
-  heroPhoto: ImageMetadata;
-  photos: ImageMetadata[];
+  heroPhoto: Photo;
+  photos: Photo[];
 }
 
 export interface ProjectCard {
@@ -24,16 +25,15 @@ export interface ProjectCard {
   category: string;
   address: string;
   description: string;
-  size: 'small' | 'large';
-  photo: ImageMetadata;
-  hoverPhoto: ImageMetadata;
+  photo: Photo;
+  hoverPhoto: Photo;
 }
 
-export interface GalleryItem {
-  photo: ImageMetadata;
-  mobilePhoto?: ImageMetadata;
-  /** Present when the photo links to a project instead of opening the lightbox. */
-  project?: { url: string; name: string; address: string; summary: string };
+export interface GallerySet {
+  name: string;
+  photos: Photo[];
+  /** Present when the photos belong to a project with its own page. */
+  project?: { url: string; address: string; summary?: string };
 }
 
 type ProjectEntry = CollectionEntry<'projects'>;
@@ -55,8 +55,8 @@ function toProject({ id, data }: ProjectEntry): Project {
     address,
     description,
     details,
-    heroPhoto,
-    photos,
+    heroPhoto: getPhoto(heroPhoto),
+    photos: photos.map(getPhoto),
   };
 }
 
@@ -67,6 +67,8 @@ function toCard({ id, data }: ProjectEntry): ProjectCard | undefined {
     url: projectUrl(id),
     name: data.listing.name ?? data.name,
     address: data.listing.address ?? data.address,
+    photo: getPhoto(data.listing.photo),
+    hoverPhoto: getPhoto(data.listing.hoverPhoto),
   };
 }
 
@@ -88,34 +90,16 @@ export async function getFeaturedProjectCards(): Promise<ProjectCard[]> {
     .map(({ card, featured: { category, description } }) => ({ ...card, category, description }));
 }
 
-export async function getGallery(id: 'full' | 'home-preview'): Promise<GalleryItem[]> {
-  const gallery = await getEntry('galleries', id);
-  if (!gallery) throw new Error(`Unknown gallery: ${id}`);
-  const entries = await getEntries();
-
-  const linkedProjects = new Map(
-    entries.flatMap(({ id: slug, data }) => {
-      const tile = data.galleryTile;
-      if (!tile) return [];
-      const project = {
-        url: projectUrl(slug),
-        name: tile.name ?? data.name,
-        address: tile.address ?? data.address,
-        summary: tile.summary,
-      };
-      return [[tile.photo.src, project] as const];
-    }),
-  );
-
-  return gallery.data.sections.flatMap((section) => {
-    if ('photos' in section) {
-      return section.photos.map((item) => ({
-        ...item,
-        project: linkedProjects.get(item.photo.src),
-      }));
-    }
-    const entry = entries.find(({ id: slug }) => slug === section.project.id);
-    if (!entry) throw new Error(`Gallery "${id}" references missing project ${section.project.id}`);
-    return entry.data.photos.map((photo) => ({ photo, project: linkedProjects.get(photo.src) }));
-  });
+/** Every photo, grouped by building: projects first, then sets without a project page. */
+export async function getGallery(): Promise<GallerySet[]> {
+  const projects = (await getEntries()).map(({ id, data }) => ({
+    name: data.name,
+    photos: data.photos.map(getPhoto),
+    project: { url: projectUrl(id), address: data.address, summary: data.gallerySummary },
+  }));
+  const others = additionalPhotoSets.map(({ name, photos }) => ({
+    name,
+    photos: photos.map(getPhoto),
+  }));
+  return [...projects, ...others];
 }

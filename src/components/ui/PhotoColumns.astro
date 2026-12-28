@@ -1,40 +1,57 @@
 ---
-/** Masonry-style photo columns; a single column on mobile. */
+/** Uncropped photos in columns that open in the lightbox; a single column on mobile. */
+import { splitIntoColumns, type Photo } from '../../lib/photos';
+import PhotoTile from './PhotoTile.astro';
+
 interface Props {
+  photos: Photo[];
   columns: 2 | 3;
+  /** What the photos show; used in descriptions and in the lightbox. */
+  subject: string;
+  /** Position of the first photo when this continues an earlier set. */
+  startAt?: number;
+  /** Set for photos that are visible as soon as the page opens. */
+  priority?: boolean;
 }
 
-const { columns } = Astro.props;
+const { photos, columns, subject, startAt = 0, priority } = Astro.props;
+const tiles = photos.map((photo, index) => ({
+  ...photo,
+  alt: `${subject}, photo ${startAt + index + 1}`,
+}));
 ---
 
 <div class="columns" style={`--columns:${columns}`}>
-  <slot />
+  {splitIntoColumns(tiles, columns).map((column) => (
+    <div class="column">
+      {column.map(({ alt, ...photo }) => (
+        <PhotoTile
+          photo={photo}
+          alt={alt}
+          size={columns === 3 ? 'thirdWidth' : 'halfWidth'}
+          priority={priority}
+        />
+      ))}
+    </div>
+  ))}
 </div>
 
 <style>
   .columns {
-    column-count: var(--columns);
-    column-gap: 20px;
+    display: grid;
+    grid-template-columns: repeat(var(--columns), minmax(0, 1fr));
+    gap: 20px;
+    align-items: start;
   }
 
-  .columns > :global(*) {
-    display: block;
-    position: relative;
-    break-inside: avoid;
-    margin-bottom: 20px;
-    overflow: hidden;
-    box-shadow: var(--shadow-tile);
-  }
-
-  .columns :global(img) {
-    display: block;
-    width: 100%;
-    height: auto;
+  .column {
+    display: grid;
+    gap: 20px;
   }
 
   @media (max-width: 880px) {
     .columns {
-      column-count: 1;
+      grid-template-columns: minmax(0, 1fr);
     }
   }
 </style>

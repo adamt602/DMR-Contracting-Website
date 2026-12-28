@@ -29,36 +29,31 @@
       "value": "Metal framing, drywall, acoustic ceilings, soffits, taping & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01.jpg",
+  "heroPhoto": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01",
   "photos": [
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-02.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-03.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-04.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-05.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-06.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-07.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-08.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-09.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-11.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-12.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-13.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-14.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-15.jpg",
-    "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-16.jpg"
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-02",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-03",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-04",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-05",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-06",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-07",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-08",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-09",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-11",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-12",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-13",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-14",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-15",
+    "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-16"
   ],
   "listing": {
     "address": "Greater Los Angeles, CA",
     "category": "Healthcare",
     "description": "An 8,000-square-foot outpatient clinical buildout with a wraparound reception counter, honey-toned wood flooring and dark-framed interior glazing.",
-    "size": "small",
-    "photo": "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10.jpg"
+    "photo": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01",
+    "hoverPhoto": "projects/medical-office-tenant-improvement/medical-office-tenant-improvement-10"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/medical-office-tenant-improvement/medical-office-tenant-improvement-01.jpg",
-    "address": "Greater Los Angeles, CA",
-    "summary": "Outpatient clinical buildout — wraparound reception & daylit corridors."
-  }
+  "gallerySummary": "Outpatient clinical buildout — wraparound reception & daylit corridors."
 }

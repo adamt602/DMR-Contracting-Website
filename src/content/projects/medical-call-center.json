@@ -29,32 +29,27 @@
       "value": "Medical call center / healthcare workplace tenant improvement"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
+  "heroPhoto": "projects/medical-call-center/medical-call-center-01-wilshire",
   "photos": [
-    "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-02.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-03.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-04.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-05.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-06.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-07.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-08.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-09.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-10.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-11.webp",
-    "../../assets/images/projects/medical-call-center/medical-call-center-12.webp"
+    "projects/medical-call-center/medical-call-center-01-wilshire",
+    "projects/medical-call-center/medical-call-center-02",
+    "projects/medical-call-center/medical-call-center-03",
+    "projects/medical-call-center/medical-call-center-04",
+    "projects/medical-call-center/medical-call-center-05",
+    "projects/medical-call-center/medical-call-center-06",
+    "projects/medical-call-center/medical-call-center-07",
+    "projects/medical-call-center/medical-call-center-08",
+    "projects/medical-call-center/medical-call-center-09",
+    "projects/medical-call-center/medical-call-center-10",
+    "projects/medical-call-center/medical-call-center-11",
+    "projects/medical-call-center/medical-call-center-12"
   ],
   "listing": {
     "address": "6500 Wilshire Boulevard, Los Angeles, CA",
     "category": "Healthcare",
     "description": "A 19,000-square-foot high-rise workplace buildout for Cedars-Sinai with open call-center workstations, glass-front offices and a layered conference-room ceiling with sculptural pendants.",
-    "size": "large",
-    "photo": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
-    "hoverPhoto": "../../assets/images/projects/medical-call-center/medical-call-center-07.webp"
+    "photo": "projects/medical-call-center/medical-call-center-01-wilshire",
+    "hoverPhoto": "projects/medical-call-center/medical-call-center-07"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/medical-call-center/medical-call-center-01-wilshire.webp",
-    "address": "6500 Wilshire Boulevard, Los Angeles, CA",
-    "summary": "High-rise workplace buildout — open call center & layered conference ceilings."
-  }
+  "gallerySummary": "High-rise workplace buildout — open call center & layered conference ceilings."
 }

@@ -1,12 +1,12 @@
 ---
-import { Image } from 'astro:assets';
-import { hero } from '../../lib/images';
+import { getPhoto } from '../../lib/photos';
 import ButtonLink from '../ui/ButtonLink.astro';
-import exterior from '../../assets/images/site/home-hero-exterior.png';
-import broadway from '../../assets/images/projects/the-garland-building/the-garland-building-01-broadway.jpg';
-import rooftop from '../../assets/images/gallery/framestore/framestore-01-rooftop.jpg';
-
-const slides = [exterior, broadway, rooftop];
+import PhotoImage from '../ui/PhotoImage.astro';
+const slides = [
+  'site/home-hero-exterior',
+  'projects/the-garland-building/the-garland-building-01-broadway',
+  'gallery/framestore/framestore-01-rooftop',
+].map(getPhoto);
 const headline = 'Precision drywall for buildings that matter.'.split(' ');
 ---
 
@@ -14,12 +14,12 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
   {slides.map((photo, index) => (
     <div class:list={['slide', { 'is-active': index === 0 }]} data-hero-slide>
       <div class="photo" data-parallax>
-        <Image
-          {...hero}
-          src={photo}
+        <PhotoImage
+          photo={photo}
           alt=""
+          size="hero"
           class="cover-image"
-          loading={index === 0 ? 'eager' : 'lazy'}
+          priority={index === 0}
           fetchpriority={index === 0 ? 'high' : 'low'}
         />
       </div>
@@ -39,20 +39,22 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
         developers, and institutions who can't afford delays.
       </p>
       <div class="action">
-        <ButtonLink href="/projects" variant="light" caps>
-          Explore Our Projects →
+        <ButtonLink href="/get-a-quote" variant="light">
+          Get a Quote
+        </ButtonLink>
+        <ButtonLink href="/projects" variant="outline">
+          See Our Projects
         </ButtonLink>
       </div>
     </div>
-    <p class="scroll-hint">(Scroll Down)</p>
   </div>
 </section>
 
 <style>
   section {
     position: relative;
-    height: 100vh;
-    min-height: 760px;
+    height: 92vh;
+    min-height: 620px;
     overflow: hidden;
   }
 
@@ -137,42 +139,12 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
     --button-hover: var(--color-paper);
 
     display: flex;
+    flex-wrap: wrap;
+    gap: 14px;
     animation: fade-up 0.9s ease 0.6s both;
   }
 
   .action :global(a:hover) {
     box-shadow: 0 0 0 8px oklch(var(--paper) / 0.12);
-  }
-
-  .scroll-hint {
-    display: flex;
-    gap: 10px;
-    align-items: center;
-    padding: 0 var(--gutter) 32px;
-    color: oklch(0.92 0.006 80 / 0.7);
-    font-size: 11.5px;
-    letter-spacing: 0.1em;
-    text-transform: uppercase;
-  }
-
-  .scroll-hint::before {
-    content: '';
-    width: 1px;
-    height: 28px;
-    background: oklch(0.92 0.006 80 / 0.5);
-    animation: scroll-line 2.2s ease-in-out infinite;
-  }
-
-  @keyframes scroll-line {
-    0%,
-    100% {
-      transform: scaleY(0.3);
-      opacity: 0.4;
-    }
-
-    50% {
-      transform: scaleY(1);
-      opacity: 1;
-    }
   }
 </style>

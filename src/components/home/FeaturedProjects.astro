@@ -1,9 +1,10 @@
 ---
-import { getFeaturedProjectCards } from '../../lib/projects';
-import FeaturedProjectCard from '../projects/FeaturedProjectCard.astro';
+import { getFeaturedProjectCards, getProjectCards } from '../../lib/projects';
+import ProjectCard from '../projects/ProjectCard.astro';
 import ButtonLink from '../ui/ButtonLink.astro';
 
 const projects = await getFeaturedProjectCards();
+const total = (await getProjectCards()).length;
 ---
 
 <section id="projects">
@@ -16,11 +17,11 @@ const projects = await getFeaturedProjectCards();
   </div>
   <div class="grid" data-reveal data-reveal-threshold="0.1">
     {projects.map((project) => (
-      <FeaturedProjectCard project={project} />
+      <ProjectCard project={project} heading="h3" />
     ))}
   </div>
   <div class="action">
-    <ButtonLink href="/projects">View All Projects →</ButtonLink>
+    <ButtonLink href="/projects">View All {total} Projects →</ButtonLink>
   </div>
 </section>
 
@@ -28,7 +29,7 @@ const projects = await getFeaturedProjectCards();
   section {
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 0 var(--gutter) 160px;
+    padding: var(--section-space) var(--gutter);
   }
 
   .heading {
@@ -52,9 +53,8 @@ const projects = await getFeaturedProjectCards();
 
   .grid {
     display: grid;
-    grid-template-columns: repeat(auto-fit, minmax(340px, 1fr));
+    grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr));
     gap: 32px;
-    perspective: 1200px;
   }
 
   .action {

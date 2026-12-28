@@ -19,7 +19,7 @@ import { stats } from '../../data/home';
   section {
     max-width: 1200px;
     margin: 0 auto;
-    padding: 0 var(--gutter) 160px;
+    padding: 0 var(--gutter) var(--section-space);
   }
 
   ul {
@@ -57,5 +57,24 @@ import { stats } from '../../data/home';
     color: var(--color-text-muted);
     font-size: 14px;
     font-weight: 500;
+  }
+
+  @media (max-width: 880px) {
+    ul {
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+    }
+
+    li {
+      padding: 24px 20px;
+    }
+
+    li:last-child {
+      grid-column: 1 / -1;
+    }
+
+    .value {
+      font-size: 36px;
+    }
   }
 </style>

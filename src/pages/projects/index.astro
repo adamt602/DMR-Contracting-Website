@@ -4,12 +4,16 @@ import ProjectCard from '../../components/projects/ProjectCard.astro';
 import { getProjectCards } from '../../lib/projects';
 
 const projects = await getProjectCards();
+const categories = [...new Set(projects.map(({ category }) => category))];
 const filters = [
-  { label: 'All', category: '' },
-  ...[...new Set(projects.map(({ category }) => category))].map((category) => ({
-    label: category,
-    category,
-  })),
+  { label: 'All', category: '', count: projects.length },
+  ...categories
+    .map((category) => ({
+      label: category,
+      category,
+      count: projects.filter((project) => project.category === category).length,
+    }))
+    .sort((a, b) => b.count - a.count),
 ];
 ---
 
@@ -27,16 +31,19 @@ const filters = [
       </p>
     </div>
     <div class="filters" role="group" aria-label="Filter projects by category">
-      {filters.map(({ label, category }, index) => (
+      {filters.map(({ label, category, count }, index) => (
         <button type="button" data-filter={category} aria-pressed={index === 0 ? 'true' : 'false'}>
-          {label}
+          {label} ({count})
         </button>
       ))}
     </div>
+    <p class="count" aria-live="polite" data-project-count>
+      Showing {projects.length} projects
+    </p>
   </section>
   <section class="grid" aria-label="Projects" data-project-grid>
-    {projects.map((project) => (
-      <ProjectCard project={project} />
+    {projects.map((project, index) => (
+      <ProjectCard project={project} priority={index < 3} />
     ))}
   </section>
 </BaseLayout>
@@ -53,7 +60,7 @@ const filters = [
   }
 
   .intro {
-    padding: 190px var(--gutter) 56px;
+    padding: 140px var(--gutter) 24px;
   }
 
   .heading {
@@ -85,12 +92,12 @@ const filters = [
   }
 
   button {
-    padding: 10px 20px;
+    padding: 12px 20px;
     border: 1px solid oklch(0.85 0.003 90);
     border-radius: 100px;
     background: var(--color-white);
     color: oklch(0.4 0.005 250);
-    font-size: 13px;
+    font-size: 15px;
     font-weight: 600;
     white-space: nowrap;
     cursor: pointer;
@@ -103,16 +110,16 @@ const filters = [
     color: var(--color-paper);
   }
 
-  .grid {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    gap: 36px;
-    padding: 16px var(--gutter) 160px;
+  .count {
+    margin-top: 24px;
+    color: var(--color-text-muted);
+    font-size: 15px;
   }
 
-  @media (max-width: 880px) {
-    .grid {
-      grid-template-columns: 1fr;
-    }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+    gap: 32px;
+    padding: 16px var(--gutter) var(--section-space);
   }
 </style>

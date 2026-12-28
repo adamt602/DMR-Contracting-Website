@@ -32,20 +32,19 @@
       "value": "Hospitality renovation & adaptive reuse"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
+  "heroPhoto": "projects/aka-beverly-hills/aka-beverly-hills-01",
   "photos": [
-    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
-    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-02-entrance.jpg",
-    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-03-lobby.jpg",
-    "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-04-patio.jpg"
+    "projects/aka-beverly-hills/aka-beverly-hills-01",
+    "projects/aka-beverly-hills/aka-beverly-hills-02-entrance",
+    "projects/aka-beverly-hills/aka-beverly-hills-03-lobby",
+    "projects/aka-beverly-hills/aka-beverly-hills-04-patio"
   ],
   "listing": {
     "name": "AKA Hotel Beverly Hills",
     "category": "Hospitality",
     "description": "Transformation of an existing apartment complex into a 115,000-square-foot luxury extended-stay hotel with 88 fully furnished suites.",
-    "size": "large",
-    "photo": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/aka-beverly-hills/aka-beverly-hills-02-entrance.jpg"
+    "photo": "projects/aka-beverly-hills/aka-beverly-hills-01",
+    "hoverPhoto": "projects/aka-beverly-hills/aka-beverly-hills-02-entrance"
   },
   "featured": {
     "order": 4,

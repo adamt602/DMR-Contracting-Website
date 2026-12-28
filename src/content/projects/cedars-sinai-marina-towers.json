@@ -41,29 +41,24 @@
       "value": "Outpatient medical offices"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
+  "heroPhoto": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-03.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-04.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-05.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-06.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-07.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-08.jpg",
-    "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-09.jpg"
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-03",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-04",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-05",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-06",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-07",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-08",
+    "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-09"
   ],
   "listing": {
     "address": "4676 Admiralty Way, Marina del Rey, CA 90292",
     "category": "Healthcare",
     "description": "A 25,000-square-foot outpatient medical build-out overlooking the harbor, designed by Perkins&Will with sculptural reception, amber glass fixtures and a coastal-inspired material palette.",
-    "size": "large",
-    "photo": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02.jpg"
+    "photo": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01",
+    "hoverPhoto": "projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-marina-towers/cedars-sinai-marina-towers-01.jpg",
-    "address": "4676 Admiralty Way, Marina del Rey, CA 90292",
-    "summary": "Full-floor healthcare build-out overlooking the harbor."
-  }
+  "gallerySummary": "Full-floor healthcare build-out overlooking the harbor."
 }

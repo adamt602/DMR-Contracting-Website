@@ -1,11 +1,9 @@
 ---
-import { getGallery } from '../../lib/projects';
-import GalleryTile from '../gallery/GalleryTile.astro';
+import { homeGalleryPhotos } from '../../data/gallery';
+import { getPhoto } from '../../lib/photos';
 import ButtonLink from '../ui/ButtonLink.astro';
 import Lightbox from '../ui/Lightbox.astro';
 import PhotoColumns from '../ui/PhotoColumns.astro';
-
-const items = await getGallery('home-preview');
 ---
 
 <section id="gallery">
@@ -14,14 +12,9 @@ const items = await getGallery('home-preview');
     <h2 class="section-title">A closer look at the work.</h2>
     <p class="intro">Framing, finishing, and detail shots from recent commercial builds.</p>
   </div>
-  <PhotoColumns columns={3}>
-    {/* Every photo opens in the lightbox here, including those with a project page. */}
-    {items.map(({ photo }) => (
-      <GalleryTile item={{ photo }} />
-    ))}
-  </PhotoColumns>
+  <PhotoColumns photos={homeGalleryPhotos.map(getPhoto)} columns={3} subject="Recent work" />
   <div class="action">
-    <ButtonLink href="/gallery">View Full Gallery</ButtonLink>
+    <ButtonLink href="/gallery">See All Photos →</ButtonLink>
   </div>
   <Lightbox />
 </section>
@@ -30,7 +23,7 @@ const items = await getGallery('home-preview');
   section {
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 160px var(--gutter);
+    padding: var(--section-space) var(--gutter);
   }
 
   .heading {

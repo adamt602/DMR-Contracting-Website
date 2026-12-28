@@ -53,30 +53,25 @@
       "value": "ENR California Best Projects — Award of Merit, Healthcare"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
+  "heroPhoto": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-03.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-04.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-05.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-06.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-07.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-08.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-09.jpg",
-    "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-10.jpg"
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-03",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-04",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-05",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-06",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-07",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-08",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-09",
+    "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-10"
   ],
   "listing": {
     "address": "4640 Admiralty Way, Suite 102, Marina del Rey, CA 90292",
     "category": "Healthcare",
     "description": "An award-winning 4,450-square-foot breast imaging center with a dramatic botanical installation, sculptural reception alcove and brass pendant lighting.",
-    "size": "small",
-    "photo": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02.jpg"
+    "photo": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01",
+    "hoverPhoto": "projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-breast-imaging-center/cedars-sinai-breast-imaging-center-01.jpg",
-    "address": "4640 Admiralty Way, Suite 102, Marina del Rey, CA 90292",
-    "summary": "Award-winning breast imaging center — botanical reception & clinical suites."
-  }
+  "gallerySummary": "Award-winning breast imaging center — botanical reception & clinical suites."
 }

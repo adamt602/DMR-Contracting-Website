@@ -41,30 +41,25 @@
       "value": "CT, MRI, Ultrasound, X-ray, Mammography, DEXA"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
+  "heroPhoto": "projects/mink-advanced-imaging/mink-advanced-imaging-01",
   "photos": [
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-02.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-03.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-04.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-05.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-06.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-07.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-08.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-09.jpg",
-    "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-10.jpg"
+    "projects/mink-advanced-imaging/mink-advanced-imaging-01",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-02",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-03",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-04",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-05",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-06",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-07",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-08",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-09",
+    "projects/mink-advanced-imaging/mink-advanced-imaging-10"
   ],
   "listing": {
     "address": "4640 Admiralty Way, Suite 100, Marina del Rey, CA 90292",
     "category": "Healthcare",
     "description": "A 12,000-square-foot diagnostic imaging center for Cedars-Sinai partner RadNet, pairing CT, MRI and X-ray suites with a warm, hospitality-inspired reception and staff lounge.",
-    "size": "small",
-    "photo": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-02.jpg"
+    "photo": "projects/mink-advanced-imaging/mink-advanced-imaging-01",
+    "hoverPhoto": "projects/mink-advanced-imaging/mink-advanced-imaging-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/mink-advanced-imaging/mink-advanced-imaging-01.jpg",
-    "address": "4640 Admiralty Way, Suite 100, Marina del Rey, CA 90292",
-    "summary": "Diagnostic imaging center — CT, MRI, X-ray & warm hospitality interior."
-  }
+  "gallerySummary": "Diagnostic imaging center — CT, MRI, X-ray & warm hospitality interior."
 }

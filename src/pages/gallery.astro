@@ -1,49 +1,144 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import GalleryTile from '../components/gallery/GalleryTile.astro';
 import Lightbox from '../components/ui/Lightbox.astro';
 import PageHeader from '../components/ui/PageHeader.astro';
 import PhotoColumns from '../components/ui/PhotoColumns.astro';
 import { getGallery } from '../lib/projects';
 
-const items = await getGallery('full');
+/** Photos shown for each building before "Show more". */
+const PREVIEW_COUNT = 3;
+
+const sets = await getGallery();
 const intro =
   'Framing, finishing, lobbies, and detail shots from commercial builds across office, hospitality, retail, and adaptive reuse projects.';
 ---
 
-<BaseLayout
-  title="Project Gallery | DMR Contracting Inc."
-  description={intro}
-  magneticStrength={0.3}
->
+<BaseLayout title="Project Gallery | DMR Contracting Inc." description={intro}>
   <PageHeader eyebrow="Project Gallery" title="The full body of work." intro={intro} />
-  <section aria-label="Photos">
-    <PhotoColumns columns={3}>
-      {items.map((item) => (
-        <div data-reveal data-reveal-threshold="0.05" data-reveal-stagger="5x60">
-          <GalleryTile item={item} />
+  <div class="sets">
+    {sets.map(({ name, photos, project }, index) => (
+      <section data-lightbox-group>
+        <div class="heading">
+          <div>
+            <h2>{name}</h2>
+            {project && <p class="address">{project.address}</p>}
+            {project?.summary && <p>{project.summary}</p>}
+          </div>
+          {project && (
+            <a href={project.url} aria-label={`View project: ${name}`}>
+              View project →
+            </a>
+          )}
         </div>
-      ))}
-    </PhotoColumns>
-  </section>
+        <PhotoColumns
+          photos={photos.slice(0, PREVIEW_COUNT)}
+          columns={3}
+          subject={name}
+          priority={index === 0}
+        />
+        {photos.length > PREVIEW_COUNT && (
+          <details>
+            <summary>
+              <span class="more">
+                Show {photos.length - PREVIEW_COUNT} more{' '}
+                {photos.length - PREVIEW_COUNT === 1 ? 'photo' : 'photos'}
+              </span>
+              <span class="fewer">Show fewer photos</span>
+              <span class="visually-hidden"> of {name}</span>
+            </summary>
+            <PhotoColumns
+              photos={photos.slice(PREVIEW_COUNT)}
+              columns={3}
+              subject={name}
+              startAt={PREVIEW_COUNT}
+            />
+          </details>
+        )}
+      </section>
+    ))}
+  </div>
   <Lightbox />
 </BaseLayout>
 
 <style>
-  section {
+  .sets {
+    display: grid;
+    gap: 72px;
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 0 var(--gutter) 160px;
+    padding: 0 var(--gutter) var(--section-space);
   }
 
-  [data-reveal] {
-    --reveal-shift: 20px;
-    --reveal-duration: 0.55s;
-
-    border-radius: 16px;
+  .heading {
+    display: flex;
+    gap: 24px;
+    align-items: flex-end;
+    justify-content: space-between;
+    margin-bottom: 20px;
   }
 
-  [data-reveal] > :global(a) {
-    display: block;
+  h2 {
+    font-size: 24px;
+    letter-spacing: -0.01em;
+  }
+
+  .heading p {
+    margin-top: 6px;
+    color: var(--color-text-muted);
+    font-size: 15px;
+    line-height: 1.45;
+  }
+
+  .heading a {
+    flex-shrink: 0;
+    padding: 8px 0;
+    color: var(--color-accent);
+    font-size: 15.5px;
+    font-weight: 600;
+    text-decoration: none;
+  }
+
+  .heading a:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  summary {
+    width: fit-content;
+    margin: 20px auto 0;
+    padding: 13px 26px;
+    border: 1.5px solid var(--color-ink);
+    border-radius: 100px;
+    font-size: 15px;
+    font-weight: 600;
+    list-style: none;
+    cursor: pointer;
+    transition: background 0.2s ease;
+  }
+
+  summary::-webkit-details-marker {
+    display: none;
+  }
+
+  summary:hover {
+    background: var(--color-ink);
+    color: var(--color-paper);
+  }
+
+  details[open] summary {
+    margin-bottom: 20px;
+  }
+
+  details:not([open]) .fewer,
+  details[open] .more {
+    display: none;
+  }
+
+  @media (max-width: 880px) {
+    .heading {
+      flex-direction: column;
+      gap: 4px;
+      align-items: flex-start;
+    }
   }
 </style>

@@ -33,40 +33,35 @@
       "value": "Framing, drywall, insulation, acoustic ceilings & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
+  "heroPhoto": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07",
   "photos": [
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-02.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-03.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-04.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-05.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-06.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-08.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-09.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-10.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-11.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-12.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-13.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-14.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-15.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-16.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-17.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-18.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-19.webp",
-    "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-20.webp"
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-02",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-03",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-04",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-05",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-06",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-08",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-09",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-10",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-11",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-12",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-13",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-14",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-15",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-16",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-17",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-18",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-19",
+    "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-20"
   ],
   "listing": {
     "address": "Los Angeles, CA",
     "category": "Healthcare",
     "description": "An 18,000-square-foot outpatient clinic build-out with a reclaimed-wood feature wall, sculpted white lounge walls and a sculptural ceiling canopy.",
-    "size": "large",
-    "photo": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
-    "hoverPhoto": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01.webp"
+    "photo": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07",
+    "hoverPhoto": "projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-01"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/12746-w-jefferson-boulevard-medical-center/12746-w-jefferson-boulevard-medical-center-07.webp",
-    "address": "Los Angeles, CA",
-    "summary": "Outpatient clinic build-out — reclaimed-wood feature wall."
-  }
+  "gallerySummary": "Outpatient clinic build-out — reclaimed-wood feature wall."
 }

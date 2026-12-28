@@ -1,0 +1,42 @@
+---
+/** A responsive photo. Lazy by default; set `priority` for the main photo at the top of a page. */
+import type { HTMLAttributes } from 'astro/types';
+import { photoSizes, type Photo } from '../../lib/photos';
+
+interface Props extends Pick<HTMLAttributes<'img'>, 'class' | 'fetchpriority'> {
+  photo: Photo;
+  alt: string;
+  size: keyof typeof photoSizes;
+  priority?: boolean;
+  /** Download only on devices with a pointer that can hover. */
+  hoverOnly?: boolean;
+}
+
+const { photo, alt, size, priority = false, hoverOnly = false, ...attributes } = Astro.props;
+const EMPTY_IMAGE =
+  'data:image/gif;base64,R0lGODlhAQABAIAAAAAAAP///yH5BAEAAAAALAAAAAABAAEAAAIBRAA7';
+const image = {
+  alt,
+  width: photo.width,
+  height: photo.height,
+  loading: priority ? 'eager' : 'lazy',
+  decoding: 'async',
+  fetchpriority: priority ? 'high' : undefined,
+  ...attributes,
+} as const;
+---
+
+{hoverOnly ? (
+  <picture>
+    <source media="(hover: hover)" srcset={photo.srcset} sizes={photoSizes[size]} />
+    <img {...image} src={EMPTY_IMAGE} />
+  </picture>
+) : (
+  <img
+    {...image}
+    sizes={photoSizes[size]}
+    srcset={photo.srcset}
+    src={photo.src}
+    style={`aspect-ratio:${photo.width}/${photo.height}`}
+  />
+)}

@@ -25,25 +25,20 @@
       "value": "Reception, waiting room, registration, radiography suite"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
+  "heroPhoto": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01",
   "photos": [
-    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
-    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02.webp",
-    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-03.webp",
-    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-04.webp",
-    "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-05.webp"
+    "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01",
+    "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02",
+    "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-03",
+    "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-04",
+    "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-05"
   ],
   "listing": {
     "address": "Anaheim, CA",
     "category": "Healthcare",
     "description": "A 7,500-square-foot diagnostic buildout with a sculpted waiting-room ceiling, monolithic reception desk and a digital radiography suite.",
-    "size": "small",
-    "photo": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
-    "hoverPhoto": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02.webp"
+    "photo": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01",
+    "hoverPhoto": "projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/park-terrace-diagnostic-center/park-terrace-diagnostic-center-01.webp",
-    "address": "Anaheim, CA",
-    "summary": "Diagnostic buildout — sculpted ceiling & radiography suite."
-  }
+  "gallerySummary": "Diagnostic buildout — sculpted ceiling & radiography suite."
 }

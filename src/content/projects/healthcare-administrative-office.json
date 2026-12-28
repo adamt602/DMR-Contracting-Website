@@ -29,27 +29,23 @@
       "value": "Metal framing, drywall, T-bar & drywall ceilings, taping & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
+  "heroPhoto": "projects/healthcare-administrative-office/healthcare-administrative-office-01",
   "photos": [
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-02.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-03.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-04.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-05.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-06.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-07.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-08.webp",
-    "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-09.webp"
+    "projects/healthcare-administrative-office/healthcare-administrative-office-01",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-02",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-03",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-04",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-05",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-06",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-07",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-08",
+    "projects/healthcare-administrative-office/healthcare-administrative-office-09"
   ],
   "listing": {
     "category": "Healthcare",
     "description": "A 9,000-square-foot healthcare workplace buildout with blue lounge reception seating, black-framed glazing with abstract privacy graphics and a warm-toned employee break room.",
-    "size": "small",
-    "photo": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
-    "hoverPhoto": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-07.webp"
+    "photo": "projects/healthcare-administrative-office/healthcare-administrative-office-01",
+    "hoverPhoto": "projects/healthcare-administrative-office/healthcare-administrative-office-07"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/healthcare-administrative-office/healthcare-administrative-office-01.webp",
-    "summary": "Healthcare workplace — blue lounge reception & glazed corridors."
-  }
+  "gallerySummary": "Healthcare workplace — blue lounge reception & glazed corridors."
 }

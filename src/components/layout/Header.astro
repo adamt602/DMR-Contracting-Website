@@ -1,5 +1,5 @@
 ---
-import { mainNavigation } from '../../data/site';
+import { mainNavigation, quoteLink, site } from '../../data/site';
 import Logo from '../ui/Logo.astro';
 
 interface Props {
@@ -31,6 +31,18 @@ const links = mainNavigation.map(({ label, href }) => ({
       </a>
     ))}
   </nav>
+  <div class="actions">
+    <a class="phone" href={site.phone.href}>
+      {site.phone.display}
+    </a>
+    <a
+      class="quote"
+      href={quoteLink.href}
+      aria-current={path === quoteLink.href ? 'page' : undefined}
+    >
+      {quoteLink.label}
+    </a>
+  </div>
   <button
     class="toggle"
     type="button"
@@ -50,6 +62,12 @@ const links = mainNavigation.map(({ label, href }) => ({
       {label}
     </a>
   ))}
+  <a href={quoteLink.href} aria-current={path === quoteLink.href ? 'page' : undefined}>
+    {quoteLink.label}
+  </a>
+  <a class="menu-phone" href={site.phone.href}>
+    Call {site.phone.display}
+  </a>
 </nav>
 
 <script>
@@ -77,15 +95,59 @@ const links = mainNavigation.map(({ label, href }) => ({
   .links {
     position: relative;
     display: flex;
-    gap: 48px;
+    gap: clamp(22px, 3vw, 44px);
     align-items: center;
+    margin-left: auto;
+  }
+
+  .actions {
+    display: flex;
+    gap: 24px;
+    align-items: center;
+    margin-left: clamp(20px, 3vw, 40px);
+  }
+
+  .actions a {
+    color: var(--header-text);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    white-space: nowrap;
+  }
+
+  .phone:hover {
+    text-decoration: underline;
+    text-underline-offset: 4px;
+  }
+
+  .actions .quote {
+    padding: 11px 22px;
+    border-radius: 100px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    transition: background 0.25s ease;
+  }
+
+  .actions .quote:hover {
+    background: var(--color-accent);
+  }
+
+  .overlay:not(.is-scrolled) .actions .quote {
+    background: var(--color-paper);
+    color: var(--color-ink);
+  }
+
+  @media (max-width: 1080px) {
+    .phone {
+      display: none;
+    }
   }
 
   .links a {
     padding-bottom: 3px;
     border-bottom: 1px solid transparent;
     color: var(--header-text);
-    font-size: 13.5px;
+    font-size: 15px;
     font-weight: 500;
     text-decoration: none;
   }
@@ -106,7 +168,7 @@ const links = mainNavigation.map(({ label, href }) => ({
     flex-direction: column;
     gap: 5px;
     align-items: flex-end;
-    padding: 8px;
+    padding: 14px 8px;
     border: none;
     background: none;
     cursor: pointer;
@@ -142,7 +204,7 @@ const links = mainNavigation.map(({ label, href }) => ({
 
   .overlay .links a {
     position: relative;
-    padding: 9px 18px;
+    padding: 9px clamp(10px, 1.2vw, 18px);
     border: none;
     border-radius: 100px;
     transition: color 0.3s ease;
@@ -243,12 +305,18 @@ const links = mainNavigation.map(({ label, href }) => ({
     border-bottom: none;
   }
 
+  .mobile-menu .menu-phone {
+    color: var(--color-accent);
+    font-size: 20px;
+  }
+
   .mobile-menu a.current {
     color: var(--color-accent);
   }
 
   @media (max-width: 880px) {
-    .links {
+    .links,
+    .actions {
       display: none;
     }
 

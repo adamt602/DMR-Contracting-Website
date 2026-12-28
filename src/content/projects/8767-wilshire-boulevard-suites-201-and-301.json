@@ -33,37 +33,32 @@
       "value": "Framing, drywall, insulation, acoustic ceilings & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
+  "heroPhoto": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10",
   "photos": [
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-01.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-02.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-03.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-04.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-05.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-06.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-07.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-09.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-11.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-12.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-13.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-14.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-15.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-16.webp",
-    "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-17.webp"
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-01",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-02",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-03",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-04",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-05",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-06",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-07",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-09",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-11",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-12",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-13",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-14",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-15",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-16",
+    "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-17"
   ],
   "listing": {
     "address": "Beverly Hills, CA",
     "category": "Healthcare",
     "description": "A two-suite, 24,000-square-foot healthcare buildout with a curved wood-slat ceiling canopy, sinuous patient lounges and a landscaped outdoor terrace.",
-    "size": "large",
-    "photo": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
-    "hoverPhoto": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08.webp"
+    "photo": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10",
+    "hoverPhoto": "projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-08"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/8767-wilshire-boulevard-suites-201-and-301/8767-wilshire-boulevard-suites-201-and-301-10.webp",
-    "address": "Beverly Hills, CA",
-    "summary": "Healthcare buildout — curved wood-slat ceiling canopy & terrace."
-  }
+  "gallerySummary": "Healthcare buildout — curved wood-slat ceiling canopy & terrace."
 }

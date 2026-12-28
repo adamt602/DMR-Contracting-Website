@@ -4,27 +4,16 @@ import '../styles/global.css';
 import Seo from '../components/layout/Seo.astro';
 import Header from '../components/layout/Header.astro';
 import Footer from '../components/layout/Footer.astro';
-import CursorFollower from '../components/layout/CursorFollower.astro';
+import ContactBar from '../components/layout/ContactBar.astro';
 
 interface Props extends ComponentProps<typeof Seo> {
   /** `overlay` is transparent on top of the home page hero. */
   header?: 'solid' | 'overlay';
-  /** Shows the "Ready to start your next project?" banner above the footer. */
-  footerBanner?: boolean;
-  cursorFollower?: boolean;
-  /** How far `[data-magnetic]` buttons follow the pointer, as a fraction of the distance. */
-  magneticStrength?: number;
-  magneticScale?: number;
+  /** Shows the quote banner above the footer, and the call and quote bar on phones. */
+  callToAction?: boolean;
 }
 
-const {
-  header = 'solid',
-  footerBanner = true,
-  cursorFollower = true,
-  magneticStrength = 0.15,
-  magneticScale,
-  ...seo
-} = Astro.props;
+const { header = 'solid', callToAction = true, ...seo } = Astro.props;
 ---
 
 <!doctype html>
@@ -37,18 +26,18 @@ const {
     <meta name="theme-color" content="#f9f8f6" />
     <Seo {...seo} />
   </head>
-  <body data-magnetic-strength={magneticStrength} data-magnetic-scale={magneticScale}>
+  <body>
     <div class="page">
       <a class="skip-link" href="#main">
         Skip to content
       </a>
-      {cursorFollower && <CursorFollower />}
       <div class="page-transition" data-page-transition></div>
       <Header variant={header} />
       <main id="main" tabindex="-1">
         <slot />
       </main>
-      <Footer banner={footerBanner} />
+      <Footer banner={callToAction} />
+      {callToAction && <ContactBar />}
     </div>
     <script>
       import '../scripts/page-transition';

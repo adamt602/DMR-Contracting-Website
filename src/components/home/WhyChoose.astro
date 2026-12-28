@@ -1,19 +1,14 @@
 ---
-import { Image } from 'astro:assets';
-import { photoColumns2 } from '../../lib/images';
+import PhotoImage from '../ui/PhotoImage.astro';
+import { getPhoto } from '../../lib/photos';
 import { reasons } from '../../data/home';
-import lobby from '../../assets/images/gallery/the-june-hotel/the-june-hotel-01-lobby.jpg';
+
+const lobby = getPhoto('gallery/the-june-hotel/the-june-hotel-01-lobby');
 ---
 
 <section>
   <div class="photo">
-    <Image
-      {...photoColumns2}
-      src={lobby}
-      alt="Finished hotel lobby"
-      class="cover-image"
-      sizes="(max-width: 880px) 1100px, 690px"
-    />
+    <PhotoImage photo={lobby} alt="Finished hotel lobby" size="halfWidth" class="cover-image" />
   </div>
   <div data-reveal>
     <p class="eyebrow">Why Choose DMR</p>
@@ -37,7 +32,7 @@ import lobby from '../../assets/images/gallery/the-june-hotel/the-june-hotel-01-
     align-items: center;
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 160px var(--gutter);
+    padding: var(--section-space) var(--gutter);
   }
 
   .photo {
@@ -91,5 +86,16 @@ import lobby from '../../assets/images/gallery/the-june-hotel/the-june-hotel-01-
     color: var(--color-text-muted);
     font-size: 15px;
     line-height: 1.5;
+  }
+
+  @media (max-width: 880px) {
+    section {
+      grid-template-columns: minmax(0, 1fr);
+      gap: 40px;
+    }
+
+    .photo {
+      height: 260px;
+    }
   }
 </style>

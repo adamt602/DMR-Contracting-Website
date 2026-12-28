@@ -1,8 +1,5 @@
 ---
 import { testimonials } from '../../data/home';
-
-// The list is rendered twice so the belt can loop; the copy is hidden from assistive technology.
-const copies = [false, true];
 ---
 
 <section>
@@ -10,93 +7,51 @@ const copies = [false, true];
     <p class="eyebrow">Client Feedback</p>
     <h2 class="section-title">Trusted by the GCs who hire us again.</h2>
   </div>
-  <div class="window" data-reveal>
-    <div class="belt">
-      {copies.map((duplicate) => (
-        <ul aria-hidden={duplicate || undefined}>
-          {testimonials.map(({ quote, name, role, avatar }) => (
-            <li>
-              <blockquote>“{quote}”</blockquote>
-              <div class="person">
-                <img src={avatar} alt="" width="40" height="40" loading="lazy" />
-                <div>
-                  <p class="name">{name}</p>
-                  <p class="role">{role}</p>
-                </div>
-              </div>
-            </li>
-          ))}
-        </ul>
-      ))}
-    </div>
-  </div>
+  <ul>
+    {testimonials.map(({ quote, name, role }) => (
+      <li>
+        <blockquote>“{quote}”</blockquote>
+        <div>
+          <p class="name">{name}</p>
+          <p class="role">{role}</p>
+        </div>
+      </li>
+    ))}
+  </ul>
 </section>
 
 <style>
   section {
     max-width: var(--content-width);
     margin: 0 auto;
-    padding: 160px var(--gutter);
+    padding: var(--section-space) var(--gutter);
   }
 
   .heading {
-    margin-bottom: 56px;
+    margin-bottom: 48px;
     text-align: center;
   }
 
-  .window {
-    --reveal-shift: 0;
-
-    overflow: hidden;
-    mask-image: linear-gradient(90deg, transparent, black 8%, black 92%, transparent);
-  }
-
-  .belt,
   ul {
-    display: flex;
-    gap: 28px;
-    width: max-content;
-  }
-
-  .belt {
-    animation: belt 48s linear infinite;
-  }
-
-  @keyframes belt {
-    to {
-      transform: translateX(-50%);
-    }
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr));
+    gap: 20px;
   }
 
   li {
     display: flex;
     flex-direction: column;
-    flex-shrink: 0;
-    gap: 22px;
-    width: 360px;
-    padding: 36px 32px;
+    gap: 18px;
+    justify-content: space-between;
+    padding: 28px 26px;
     border-radius: 20px;
     background: var(--color-white);
     box-shadow: var(--shadow-card);
   }
 
   blockquote {
-    color: oklch(0.25 0.005 250);
     font-size: 16px;
-    line-height: 1.6;
-  }
-
-  .person {
-    display: flex;
-    gap: 14px;
-    align-items: center;
-    margin-top: auto;
-  }
-
-  img {
-    flex-shrink: 0;
-    border-radius: 50%;
-    object-fit: cover;
+    line-height: 1.55;
   }
 
   .name {
@@ -106,6 +61,6 @@ const copies = [false, true];
 
   .role {
     color: var(--color-text-muted);
-    font-size: 13px;
+    font-size: 13.5px;
   }
 </style>

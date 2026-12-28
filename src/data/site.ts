@@ -19,8 +19,9 @@ export const mainNavigation = [
   { label: 'Gallery', href: '/gallery' },
   { label: 'Services', href: '/#services' },
   { label: 'About', href: '/#about' },
-  { label: 'Get a Quote', href: '/get-a-quote' },
 ] as const;
+
+export const quoteLink = { label: 'Get a Quote', href: '/get-a-quote' } as const;
 
 export const footerServices = [
   'Metal Framing',
@@ -29,24 +30,13 @@ export const footerServices = [
   'Finishing & Taping',
 ] as const;
 
-interface OptionalLink {
-  label: string;
-  /** Leave unset until a real destination exists; the item then renders without a link. */
-  href?: string;
-}
-
-export const socialLinks: (OptionalLink & { icon: 'instagram' | 'x' | 'facebook' })[] = [
+/** Add X, Facebook, or other profiles here when they exist. */
+export const socialLinks = [
   {
     label: 'Instagram',
     icon: 'instagram',
     href: 'https://www.instagram.com/dmrconstructioninc/',
   },
-  { label: 'X', icon: 'x' },
-  { label: 'Facebook', icon: 'facebook' },
-];
+] as const;
 
-export const legalLinks: OptionalLink[] = [
-  { label: 'DMR CrewDeck', href: '/crewdeck' },
-  { label: 'Privacy Policy' },
-  { label: 'Terms of Service' },
-];
+export const legalLinks = [{ label: 'DMR CrewDeck', href: '/crewdeck' }] as const;

@@ -28,28 +28,24 @@
       "value": "Retail build-out"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg",
+  "heroPhoto": "projects/warby-parker-venice/warby-parker-venice-01",
   "photos": [
-    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg",
-    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-02.jpg",
-    "../../assets/images/projects/warby-parker-venice/warby-parker-venice-03.jpg"
+    "projects/warby-parker-venice/warby-parker-venice-01",
+    "projects/warby-parker-venice/warby-parker-venice-02",
+    "projects/warby-parker-venice/warby-parker-venice-03"
   ],
   "listing": {
     "name": "Warby Parker Abbot Kinney",
     "address": "1422 Abbot Kinney Boulevard, Los Angeles, CA 90291",
     "category": "Retail",
     "description": "Retail build-out transforming an Abbot Kinney storefront into Warby Parker’s first stand-alone West Coast location.",
-    "size": "small",
-    "photo": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-02.jpg",
-    "hoverPhoto": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-01.jpg"
+    "photo": "projects/warby-parker-venice/warby-parker-venice-02",
+    "hoverPhoto": "projects/warby-parker-venice/warby-parker-venice-01"
   },
   "featured": {
     "order": 3,
     "category": "Retail Build-Out",
     "description": "Retail build-out transforming an Abbot Kinney storefront into Warby Parker’s first stand-alone West Coast location — a 2,700-square-foot store combining a clean, modern retail environment with a custom exterior façade showcasing a mural by Los Angeles artist Geoff McFetridge."
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/warby-parker-venice/warby-parker-venice-03.jpg",
-    "summary": "Retail build-out on Abbot Kinney — a two-story flagship shop."
-  }
+  "gallerySummary": "Retail build-out on Abbot Kinney — a two-story flagship shop."
 }

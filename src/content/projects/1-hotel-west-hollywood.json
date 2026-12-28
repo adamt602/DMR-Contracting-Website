@@ -32,30 +32,26 @@
       "value": "Hotel renovation & rebranding"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
+  "heroPhoto": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01",
   "photos": [
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-02-landscaping-drone.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-03-front.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-04-landscaping.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-05-suite.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite.jpg",
-    "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool.jpg"
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-02-landscaping-drone",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-03-front",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-04-landscaping",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-05-suite",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-06-suite",
+    "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool"
   ],
   "listing": {
     "category": "Hospitality",
     "description": "Renovation and sustainable rebranding of two existing 10-story towers into a nature-inspired luxury hotel with 283 guest rooms.",
-    "size": "large",
-    "photo": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool.jpg"
+    "photo": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01",
+    "hoverPhoto": "projects/1-hotel-west-hollywood/1-hotel-west-hollywood-07-pool"
   },
   "featured": {
     "order": 6,
     "category": "Hotel Renovation / Rebranding",
     "description": "Renovation and sustainable rebranding of two existing 10-story towers into a nature-inspired luxury hotel, encompassing 283 guest rooms, corridors, elevator lobbies, the pool deck, and extensive exterior landscaping using reclaimed materials and native plants."
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/1-hotel-west-hollywood/1-hotel-west-hollywood-01.jpg",
-    "summary": "Hotel renovation & rebranding — guest towers, pool deck & landscape."
-  }
+  "gallerySummary": "Hotel renovation & rebranding — guest towers, pool deck & landscape."
 }

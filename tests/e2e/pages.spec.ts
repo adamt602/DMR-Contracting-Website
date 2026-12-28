@@ -43,6 +43,11 @@ for (const path of pages) {
       return results.filter(Boolean);
     });
     expect(broken).toEqual([]);
+    const overflow = await page.evaluate(() => {
+      const { scrollWidth, clientWidth } = document.querySelector('.page')!;
+      return scrollWidth - clientWidth;
+    });
+    expect(overflow).toBe(0);
     expect(problems).toEqual([]);
   });
 }
@@ -61,11 +66,10 @@ for (const path of [
     await page.emulateMedia({ reducedMotion: 'reduce' });
     await page.goto(path);
     // Reveal hidden sections so their content is checked too.
-    await page.addStyleTag({ content: '[data-reveal],[data-overview]{opacity:1!important}' });
-    const { violations } = await new AxeBuilder({ page })
-      // Colors come from the established brand design and are preserved as they are.
-      .disableRules(['color-contrast'])
-      .analyze();
+    await page.addStyleTag({
+      content: '[data-reveal]{opacity:1!important;transform:none!important}',
+    });
+    const { violations } = await new AxeBuilder({ page }).analyze();
     const serious = violations.filter(
       ({ impact }) => impact === 'serious' || impact === 'critical',
     );

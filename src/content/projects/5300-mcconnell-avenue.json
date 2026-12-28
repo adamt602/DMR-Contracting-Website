@@ -29,30 +29,25 @@
       "value": "Open timber-frame floor, kitchen & amenity area, restrooms"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
+  "heroPhoto": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01",
   "photos": [
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-02.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-03.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-04.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-05.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-07.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-08.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-09.webp",
-    "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-10.webp"
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-02",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-03",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-04",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-05",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-07",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-08",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-09",
+    "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-10"
   ],
   "listing": {
     "address": "Los Angeles, CA",
     "category": "Creative Office",
     "description": "A 33,000-square-foot adaptive-reuse creative office with exposed timber beams and ductwork, large roof skylights, polished concrete floors and a ribbed-cabinetry central kitchen.",
-    "size": "large",
-    "photo": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
-    "hoverPhoto": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06.webp"
+    "photo": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01",
+    "hoverPhoto": "projects/5300-mcconnell-avenue/5300-mcconnell-avenue-06"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/5300-mcconnell-avenue/5300-mcconnell-avenue-01.webp",
-    "address": "Los Angeles, CA",
-    "summary": "Adaptive-reuse creative office — exposed timber & rooftop skylights."
-  }
+  "gallerySummary": "Adaptive-reuse creative office — exposed timber & rooftop skylights."
 }

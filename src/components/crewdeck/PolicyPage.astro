@@ -16,7 +16,7 @@ const { title, description, approved, effectiveDate, Content } = await getPolicy
   title={`${title} | DMR Contracting Inc.`}
   description={description}
   noindex={!approved}
-  footerBanner={false}
+  callToAction={false}
 >
   <PageHeader eyebrow="DMR CrewDeck" title={title} />
   <article>
@@ -56,7 +56,7 @@ const { title, description, approved, effectiveDate, Content } = await getPolicy
   article {
     max-width: 760px;
     margin: 0 auto;
-    padding: 0 var(--gutter) 160px;
+    padding: 0 var(--gutter) var(--section-space);
   }
 
   .effective {

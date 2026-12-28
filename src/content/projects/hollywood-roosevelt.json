@@ -24,16 +24,13 @@
       "value": "Framing, drywall & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room.jpg",
+  "heroPhoto": "projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room",
   "photos": [
-    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite.jpg",
-    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room.jpg",
-    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-03-cabana-suite.jpg",
-    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-04-towers.jpg",
-    "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-05-tower-room.jpg"
+    "projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite",
+    "projects/hollywood-roosevelt/hollywood-roosevelt-02-cabana-room",
+    "projects/hollywood-roosevelt/hollywood-roosevelt-03-cabana-suite",
+    "projects/hollywood-roosevelt/hollywood-roosevelt-04-towers",
+    "projects/hollywood-roosevelt/hollywood-roosevelt-05-tower-room"
   ],
-  "galleryTile": {
-    "photo": "../../assets/images/projects/hollywood-roosevelt/hollywood-roosevelt-01-cabana-suite.jpg",
-    "summary": "Historic hotel renovation — guest rooms, suites & cabana accommodations."
-  }
+  "gallerySummary": "Historic hotel renovation — guest rooms, suites & cabana accommodations."
 }

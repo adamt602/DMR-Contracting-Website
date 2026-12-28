@@ -33,32 +33,26 @@
       "value": "Fourth-floor healthcare & medical-office buildout"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
+  "heroPhoto": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03",
   "photos": [
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-02.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-04.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-05.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-06.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-07.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-08.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-09.webp",
-    "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-10.webp"
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-02",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-04",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-05",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-06",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-07",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-08",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-09",
+    "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-10"
   ],
   "listing": {
     "name": "1919 Santa Monica Boulevard",
     "address": "Santa Monica, CA",
     "category": "Healthcare",
     "description": "An 11,000-square-foot medical-office buildout with honey-toned woodwork, a wood-slat ceiling and a sculptural conference room.",
-    "size": "large",
-    "photo": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
-    "hoverPhoto": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01.webp"
+    "photo": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03",
+    "hoverPhoto": "projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-01"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/1919-santa-monica-boulevard/1919-santa-monica-boulevard-03.webp",
-    "name": "1919 Santa Monica Boulevard",
-    "address": "Santa Monica, CA",
-    "summary": "Medical-office buildout — honey wood reception & conference room."
-  }
+  "gallerySummary": "Medical-office buildout — honey wood reception & conference room."
 }

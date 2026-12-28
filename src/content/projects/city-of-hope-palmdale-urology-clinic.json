@@ -37,29 +37,24 @@
       "value": "Healthcare TI — first-generation shell build-out"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
+  "heroPhoto": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07",
   "photos": [
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-02.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-03.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-04.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-05.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-06.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-08.webp",
-    "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-09.webp"
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-02",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-03",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-04",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-05",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-06",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-08",
+    "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-09"
   ],
   "listing": {
     "address": "38660 Medical Center Drive, Suite A380, Palmdale, CA 93551",
     "category": "Healthcare",
     "description": "A 5,700-square-foot urology clinic build-out on a first-generation shell floor, with sage-toned exam rooms, a glass-enclosed staff pavilion and sweeping Antelope Valley views.",
-    "size": "small",
-    "photo": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
-    "hoverPhoto": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01.webp"
+    "photo": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07",
+    "hoverPhoto": "projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-01"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/city-of-hope-palmdale-urology-clinic/city-of-hope-palmdale-urology-clinic-07.webp",
-    "address": "38660 Medical Center Drive, Suite A380, Palmdale, CA 93551",
-    "summary": "Urology clinic build-out — glass staff pavilion & valley views."
-  }
+  "gallerySummary": "Urology clinic build-out — glass staff pavilion & valley views."
 }

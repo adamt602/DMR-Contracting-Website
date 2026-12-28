@@ -41,30 +41,25 @@
       "value": "Tarzana & San Fernando Valley"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
+  "heroPhoto": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-03.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-04.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-05.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-06.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-07.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-08.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-09.jpg",
-    "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-10.webp"
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-03",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-04",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-05",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-06",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-07",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-08",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-09",
+    "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-10"
   ],
   "listing": {
     "address": "18133 Ventura Boulevard, Suite 405, Tarzana, CA 91356",
     "category": "Healthcare",
     "description": "An approximately 18,000-square-foot healthcare tenant improvement bringing primary-care and internal-medicine services into a modern clinical environment, with metal framing, drywall, insulation, taping and finishing.",
-    "size": "small",
-    "photo": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02.jpg"
+    "photo": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01",
+    "hoverPhoto": "projects/cedars-sinai-tarzana/cedars-sinai-tarzana-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-tarzana/cedars-sinai-tarzana-01.jpg",
-    "address": "18133 Ventura Boulevard, Suite 405, Tarzana, CA 91356",
-    "summary": "Medical-office tenant improvement — framing, drywall & finishing."
-  }
+  "gallerySummary": "Medical-office tenant improvement — framing, drywall & finishing."
 }

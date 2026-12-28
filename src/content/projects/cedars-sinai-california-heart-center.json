@@ -33,28 +33,24 @@
       "value": "Framing, drywall, insulation, taping & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
+  "heroPhoto": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01",
   "photos": [
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-03.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-05.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-06.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-07.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-08.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-09.webp",
-    "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-10.webp"
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-02",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-03",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-05",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-06",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-07",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-08",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-09",
+    "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-10"
   ],
   "listing": {
     "category": "Healthcare",
     "description": "A 23,000-square-foot outpatient cardiovascular facility with a luminous golden botanical feature wall, curved information desks and etched glass partitions.",
-    "size": "large",
-    "photo": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
-    "hoverPhoto": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04.webp"
+    "photo": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01",
+    "hoverPhoto": "projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-04"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/cedars-sinai-california-heart-center/cedars-sinai-california-heart-center-01.webp",
-    "summary": "Cardiovascular center — golden botanical wall & curved reception."
-  }
+  "gallerySummary": "Cardiovascular center — golden botanical wall & curved reception."
 }

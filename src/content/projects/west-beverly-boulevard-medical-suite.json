@@ -33,26 +33,21 @@
       "value": "Healthcare TI — diagnostic imaging suite"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
+  "heroPhoto": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01",
   "photos": [
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02.webp",
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-03.webp",
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-04.webp",
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-05.webp",
-    "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-06.webp"
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01",
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02",
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-03",
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-04",
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-05",
+    "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-06"
   ],
   "listing": {
     "address": "West Beverly Boulevard, Los Angeles, CA",
     "category": "Healthcare",
     "description": "A 3,000-square-foot diagnostic imaging suite built around a ceiling-suspended digital X-ray system with a spa-like accessible restroom.",
-    "size": "small",
-    "photo": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
-    "hoverPhoto": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02.webp"
+    "photo": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01",
+    "hoverPhoto": "projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/west-beverly-boulevard-medical-suite/west-beverly-boulevard-medical-suite-01.webp",
-    "address": "West Beverly Boulevard, Los Angeles, CA",
-    "summary": "Diagnostic imaging suite — digital radiography & spa-like restroom."
-  }
+  "gallerySummary": "Diagnostic imaging suite — digital radiography & spa-like restroom."
 }

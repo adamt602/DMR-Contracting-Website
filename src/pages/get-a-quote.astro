@@ -8,13 +8,7 @@ const intro =
   'Share a few details and our team will follow up within one business day with next steps and a scope-based estimate.';
 ---
 
-<BaseLayout
-  title="Get a Quote | DMR Contracting Inc."
-  description={intro}
-  footerBanner={false}
-  cursorFollower={false}
-  magneticStrength={0.25}
->
+<BaseLayout title="Get a Quote | DMR Contracting Inc." description={intro} callToAction={false}>
   <div class="header">
     <PageHeader eyebrow="Get a Quote" title="Tell us about your project." intro={intro} />
   </div>
@@ -39,7 +33,7 @@ const intro =
     align-items: start;
     max-width: 1100px;
     margin: 0 auto;
-    padding: 0 var(--gutter) 160px;
+    padding: 0 var(--gutter) var(--section-space);
   }
 
   @media (max-width: 880px) {

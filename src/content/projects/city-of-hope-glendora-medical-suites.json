@@ -37,25 +37,21 @@
       "value": "Framing, drywall, insulation, taping & finishing"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
+  "heroPhoto": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01",
   "photos": [
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-03.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-04.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-05.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-06.webp",
-    "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-07.webp"
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-03",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-04",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-05",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-06",
+    "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-07"
   ],
   "listing": {
     "category": "Healthcare",
     "description": "A 12,000-square-foot outpatient oncology suite with a walnut-clad reception counter, citron-yellow accents and daylit exam rooms.",
-    "size": "small",
-    "photo": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
-    "hoverPhoto": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02.webp"
+    "photo": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01",
+    "hoverPhoto": "projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/city-of-hope-glendora-medical-suites/city-of-hope-glendora-medical-suites-01.webp",
-    "summary": "Oncology suite — walnut reception counter & citron-yellow accents."
-  }
+  "gallerySummary": "Oncology suite — walnut reception counter & citron-yellow accents."
 }

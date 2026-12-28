@@ -4,12 +4,21 @@ import { getProjects, type Project } from '../../lib/projects';
 
 export async function getStaticPaths() {
   const projects = await getProjects();
-  return projects.map((project) => ({ params: { slug: project.slug }, props: { project } }));
+  return projects.map((project, index) => ({
+    params: { slug: project.slug },
+    props: {
+      project,
+      previous: projects.at(index - 1),
+      next: projects[(index + 1) % projects.length],
+    },
+  }));
 }
 
 interface Props {
   project: Project;
+  previous: Project;
+  next: Project;
 }
 ---
 
-<ProjectLayout project={Astro.props.project} />
+<ProjectLayout {...Astro.props} />

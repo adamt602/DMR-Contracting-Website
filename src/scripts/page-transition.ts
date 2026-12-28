@@ -1,6 +1,6 @@
 import { reducedMotion } from './media';
 
-const FADE_MS = 420;
+const FADE_MS = 120;
 const overlay = document.querySelector<HTMLElement>('[data-page-transition]');
 
 /** Fades the page out before following links to other pages of this site. */

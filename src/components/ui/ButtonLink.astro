@@ -1,7 +1,7 @@
 ---
 interface Props {
   href: string;
-  variant?: 'dark' | 'light';
+  variant?: 'dark' | 'light' | 'outline';
   /** Smaller uppercase label. */
   caps?: boolean;
 }
@@ -9,7 +9,7 @@ interface Props {
 const { href, variant = 'dark', caps = false } = Astro.props;
 ---
 
-<a class:list={['button', variant, { caps }]} href={href} data-magnetic>
+<a class:list={['button', variant, { caps }]} href={href}>
   <slot />
 </a>
 
@@ -44,6 +44,15 @@ const { href, variant = 'dark', caps = false } = Astro.props;
   .light {
     background: var(--color-paper);
     color: var(--color-ink-deep);
+  }
+
+  .outline {
+    box-shadow: inset 0 0 0 1.5px oklch(var(--paper) / 0.75);
+    color: var(--color-paper);
+  }
+
+  .outline:hover {
+    background: oklch(var(--paper) / 0.15);
   }
 
   .light:hover {

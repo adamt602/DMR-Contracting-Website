@@ -29,34 +29,29 @@
       "value": "Healthcare tenant improvement & medical office buildout"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
+  "heroPhoto": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01",
   "photos": [
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-03.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-04.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-05.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-06.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-07.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-08.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-09.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-10.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-11.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-12.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-13.webp",
-    "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-14.webp"
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-03",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-04",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-05",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-06",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-07",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-08",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-09",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-10",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-11",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-12",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-13",
+    "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-14"
   ],
   "listing": {
     "address": "Los Angeles, CA",
     "category": "Healthcare",
     "description": "A 7,500-square-foot medical office buildout with warm honey-toned millwork, black-framed interior glazing and daylit exam rooms.",
-    "size": "small",
-    "photo": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
-    "hoverPhoto": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02.webp"
+    "photo": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01",
+    "hoverPhoto": "projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/12660-riverside-drive-suite-215/12660-riverside-drive-suite-215-01.webp",
-    "address": "Los Angeles, CA",
-    "summary": "Medical office buildout — honey-toned millwork & privacy glazing."
-  }
+  "gallerySummary": "Medical office buildout — honey-toned millwork & privacy glazing."
 }

@@ -32,22 +32,21 @@
       "value": "Adaptive reuse & creative workplace"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/method-studios/method-studios-01.jpg",
+  "heroPhoto": "projects/method-studios/method-studios-01",
   "photos": [
-    "../../assets/images/projects/method-studios/method-studios-01.jpg",
-    "../../assets/images/projects/method-studios/method-studios-02-office.jpg",
-    "../../assets/images/projects/method-studios/method-studios-03-kitchen-lounge.jpg",
-    "../../assets/images/projects/method-studios/method-studios-04-lounge.jpg",
-    "../../assets/images/projects/method-studios/method-studios-05-lobby.jpg",
-    "../../assets/images/projects/method-studios/method-studios-06-screening-room.jpg"
+    "projects/method-studios/method-studios-01",
+    "projects/method-studios/method-studios-02-office",
+    "projects/method-studios/method-studios-03-kitchen-lounge",
+    "projects/method-studios/method-studios-04-lounge",
+    "projects/method-studios/method-studios-05-lobby",
+    "projects/method-studios/method-studios-06-screening-room"
   ],
   "listing": {
     "name": "Method Studios",
     "category": "Creative Office",
     "description": "Adaptive reuse of an existing warehouse into a state-of-the-art post-production and visual-effects facility.",
-    "size": "small",
-    "photo": "../../assets/images/projects/method-studios/method-studios-01.jpg",
-    "hoverPhoto": "../../assets/images/projects/method-studios/method-studios-06-screening-room.jpg"
+    "photo": "projects/method-studios/method-studios-01",
+    "hoverPhoto": "projects/method-studios/method-studios-06-screening-room"
   },
   "featured": {
     "order": 5,

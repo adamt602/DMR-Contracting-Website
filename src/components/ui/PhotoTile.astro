@@ -1,0 +1,68 @@
+---
+/** A photo that opens in the lightbox. */
+import type { photoSizes, Photo } from '../../lib/photos';
+import PhotoImage from './PhotoImage.astro';
+
+interface Props {
+  photo: Photo;
+  alt: string;
+  size: keyof typeof photoSizes;
+  priority?: boolean;
+}
+
+const { photo, alt, size, priority } = Astro.props;
+---
+
+<a href={photo.src} data-lightbox data-reveal data-reveal-threshold="0.05">
+  <PhotoImage photo={photo} alt={alt} size={size} priority={priority} />
+  <span class="enlarge" aria-hidden="true">
+    ⤢
+  </span>
+</a>
+
+<style>
+  a {
+    --reveal-shift: 16px;
+    --reveal-duration: 0.45s;
+
+    display: block;
+    position: relative;
+    overflow: hidden;
+    border-radius: 16px;
+    box-shadow: var(--shadow-tile);
+    cursor: zoom-in;
+  }
+
+  a :global(img) {
+    display: block;
+    width: 100%;
+    height: auto;
+    transition: transform 0.5s ease;
+  }
+
+  a:hover :global(img) {
+    transform: scale(1.03);
+  }
+
+  .enlarge {
+    position: absolute;
+    right: 12px;
+    bottom: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 34px;
+    height: 34px;
+    border-radius: 50%;
+    background: oklch(var(--shade) / 0.6);
+    color: var(--color-paper);
+    font-size: 16px;
+    opacity: 0;
+    transition: opacity 0.2s ease;
+  }
+
+  a:hover .enlarge,
+  a:focus-visible .enlarge {
+    opacity: 1;
+  }
+</style>

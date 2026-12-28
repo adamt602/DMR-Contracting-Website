@@ -33,28 +33,23 @@
       "value": "Healthcare TI & diagnostic imaging buildout"
     }
   ],
-  "heroPhoto": "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01.webp",
+  "heroPhoto": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01",
   "photos": [
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-03.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-04.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-05.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-06.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-07.webp",
-    "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-08.webp"
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-03",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-04",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-05",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-06",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-07",
+    "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-08"
   ],
   "listing": {
     "address": "Admiralty Way, Marina del Rey, CA",
     "category": "Healthcare",
     "description": "A 10,000-square-foot coastal-inspired medical buildout with a walnut-clad reception pavilion, harbor-blue accents and a tide-like tiled restroom.",
-    "size": "small",
-    "photo": "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01.webp",
-    "hoverPhoto": "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02.webp"
+    "photo": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01",
+    "hoverPhoto": "projects/admiralty-way-medical-suite/admiralty-way-medical-suite-02"
   },
-  "galleryTile": {
-    "photo": "../../assets/images/projects/admiralty-way-medical-suite/admiralty-way-medical-suite-01.webp",
-    "address": "Admiralty Way, Marina del Rey, CA",
-    "summary": "Coastal-inspired medical buildout — walnut reception pavilion."
-  }
+  "gallerySummary": "Coastal-inspired medical buildout — walnut reception pavilion."
 }

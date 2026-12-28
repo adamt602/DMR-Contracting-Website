@@ -52,7 +52,7 @@ export const services = [
     icon: '<rect x="4" y="4" width="16" height="16" rx="1" /><line x1="4" y1="14" x2="20" y2="8" />',
   },
   {
-    name: 'OSHPD aka HCAI',
+    name: 'Healthcare (HCAI / OSHPD)',
     description:
       "Specialized healthcare construction meeting California's strict safety, compliance, and inspection standards.",
     icon: '<path d="M12 2 4 5.5v6c0 5 3.4 8.7 8 10 4.6-1.3 8-5 8-10v-6z" /><path d="M12 8v6M9 11h6" />',
@@ -135,49 +135,41 @@ export const testimonials = [
       'DMR is the first drywall sub we call for any large commercial job. They hit every deadline.',
     name: 'Mark Ellison',
     role: 'Project Executive, Ellison Construction',
-    avatar: 'https://i.pravatar.cc/100?img=12',
   },
   {
     quote:
       'Their finish quality on our hospital tower was the best we’ve seen from a subcontractor.',
     name: 'Diane Cho',
     role: 'Owner’s Rep, St. Alden Health',
-    avatar: 'https://i.pravatar.cc/100?img=47',
   },
   {
     quote: 'Reliable, safe, and easy to coordinate with across a 40-suite retail buildout.',
     name: 'Tom Reyes',
     role: 'Superintendent, Union Development Group',
-    avatar: 'https://i.pravatar.cc/100?img=52',
   },
   {
     quote: 'Their crews showed up on time, every time, across a 220,000 sq ft school campus.',
     name: 'Priya Nair',
     role: 'Construction Manager, Northgate USD',
-    avatar: 'https://i.pravatar.cc/100?img=45',
   },
   {
     quote: 'We’ve used DMR on three office towers now. Consistent quality, no surprises.',
     name: 'James Whitfield',
     role: 'VP Development, Meridian Group',
-    avatar: 'https://i.pravatar.cc/100?img=33',
   },
   {
     quote: 'Fast, clean tenant improvement work in a fully occupied retail center.',
     name: 'Sara Boyd',
     role: 'Property Manager, Union Row',
-    avatar: 'https://i.pravatar.cc/100?img=29',
   },
   {
     quote: 'Their safety record and documentation made our federal review painless.',
     name: 'Carlos Vega',
     role: 'Contracting Officer, GSA',
-    avatar: 'https://i.pravatar.cc/100?img=51',
   },
   {
     quote: 'Best acoustic ceiling install we’ve had on a multifamily project.',
     name: 'Elena Marsh',
     role: 'GC Project Lead, Baypoint Developers',
-    avatar: 'https://i.pravatar.cc/100?img=44',
   },
 ];

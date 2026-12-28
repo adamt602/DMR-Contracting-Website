@@ -30,6 +30,7 @@ for (const [oldFile, target] of Object.entries(legacy)) {
 const htmlFiles = [...files].filter((file) => file.endsWith('.html'));
 const pages = htmlFiles.filter((file) => !read(file).includes('http-equiv="refresh"'));
 const titles = new Map();
+const usedPhotos = new Set();
 
 for (const page of pages) {
   const html = read(page);
@@ -37,7 +38,11 @@ for (const page of pages) {
   for (const [, srcset] of html.matchAll(/\ssrcset="([^"]*)"/g)) {
     urls.push(...srcset.split(', ').map((candidate) => candidate.split(' ')[0]));
   }
+  for (const [, url] of html.matchAll(/property="og:image" content="([^"]+)"/g)) {
+    urls.push(new URL(url).pathname);
+  }
   for (const url of new Set(urls)) {
+    if (url.startsWith('/images/')) usedPhotos.add(url.slice(1));
     if (url === '' || url === '#') problems.push(`${page}: empty link`);
     if (!url.startsWith('/')) continue;
     const { pathname, hash } = new URL(url.replaceAll('&amp;', '&'), 'https://x');
@@ -56,6 +61,12 @@ for (const page of pages) {
   if (/<img(?![^>]*\salt)/.test(html)) problems.push(`${page}: image without alt text`);
   if (html.includes('[TO CONFIRM') || html.includes('Draft — not in effect')) {
     problems.push(`${page}: contains draft policy text`);
+  }
+}
+
+for (const file of files) {
+  if (/^images\/.*\.(webp|jpg)$/.test(file) && !usedPhotos.has(file)) {
+    problems.push(`${file}: published but not used on any page`);
   }
 }
 
