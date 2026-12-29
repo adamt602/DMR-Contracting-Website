@@ -1,4 +1,5 @@
 ---
+import { getPhoto } from '../../lib/photos';
 import {
   footerServices,
   legalLinks,
@@ -8,6 +9,7 @@ import {
   socialLinks,
 } from '../../data/site';
 import ButtonLink from '../ui/ButtonLink.astro';
+import PhotoImage from '../ui/PhotoImage.astro';
 import Logo from '../ui/Logo.astro';
 import SocialIcon from '../ui/SocialIcon.astro';
 
@@ -23,6 +25,14 @@ const navigation = [...mainNavigation, quoteLink];
   {banner && (
     <div class="banner-row">
       <div class="banner" data-spotlight>
+        <div class="backdrop">
+          <PhotoImage
+            photo={getPhoto('site/dark-background')}
+            alt=""
+            size="contentWidth"
+            class="cover-image"
+          />
+        </div>
         <div class="spotlight-glow" />
         <div class="banner-text">
           <p class="banner-title">Ready to start your next project?</p>
@@ -109,7 +119,7 @@ const navigation = [...mainNavigation, quoteLink];
     align-items: center;
     justify-content: space-between;
     overflow: hidden;
-    padding: 40px 44px;
+    padding: 64px 56px;
     border: 1px solid oklch(var(--paper) / 0.1);
     border-radius: 24px;
     background: oklch(var(--white) / 0.04);
@@ -125,8 +135,17 @@ const navigation = [...mainNavigation, quoteLink];
     );
   }
 
-  /* Keep the text and button above the glow. */
-  .banner > :global(:not(.spotlight-glow)) {
+  .backdrop {
+    position: absolute;
+    inset: 0;
+  }
+
+  .backdrop :global(img) {
+    object-position: 50% 45%;
+  }
+
+  /* Keep the text and button above the photo and glow. */
+  .banner > :global(:not(.spotlight-glow, .backdrop)) {
     position: relative;
     flex-shrink: 0;
   }
@@ -243,6 +262,10 @@ const navigation = [...mainNavigation, quoteLink];
   }
 
   @media (max-width: 880px) {
+    .banner {
+      padding: 44px 28px;
+    }
+
     .columns {
       grid-template-columns: 1fr;
       gap: 36px;

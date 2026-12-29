@@ -1,4 +1,6 @@
 ---
+import PhotoImage from '../ui/PhotoImage.astro';
+import { getPhoto } from '../../lib/photos';
 import { site } from '../../data/site';
 
 const steps = [
@@ -10,6 +12,14 @@ const steps = [
 
 <div class="panels">
   <div class="contact">
+    <div class="photo">
+      <PhotoImage
+        photo={getPhoto('site/materials')}
+        alt="Stacked drywall and steel studs, ready to install"
+        size="thirdWidth"
+        class="cover-image"
+      />
+    </div>
     <h2>Prefer to talk now?</h2>
     <a href={site.phone.href}>
       <svg width="16" height="16" viewBox="0 0 24 24" aria-hidden="true">
@@ -56,9 +66,21 @@ const steps = [
   }
 
   .contact {
-    padding: 36px;
+    overflow: hidden;
+    padding: 0 36px 36px;
     background: var(--color-ink);
     color: var(--color-paper);
+  }
+
+  .photo {
+    position: relative;
+    height: 200px;
+    margin: 0 -36px 32px;
+  }
+
+  /* Keeps the materials in view and crops the ceiling. */
+  .photo :global(img) {
+    object-position: 50% 85%;
   }
 
   .contact h2 {

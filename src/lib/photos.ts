@@ -48,6 +48,7 @@ export const photoSizes = {
   hero: '(max-width: 880px) 75vh, 100vw',
   quarterWidth: '(max-width: 880px) 45vw, min(25vw, 336px)',
   thirdWidth: '(max-width: 880px) calc(100vw - 48px), min(33vw, 454px)',
+  contentWidth: '(max-width: 1440px) 100vw, 1344px',
   halfWidth: '(max-width: 880px) calc(100vw - 48px), min(50vw, 690px)',
 };
 

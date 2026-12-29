@@ -6383,6 +6383,40 @@
     "preview": "UklGRkIAAABXRUJQVlA4IDYAAAAQAgCdASoMAAgABUB8JYwC7AED+muXTnsAAP7nVnoMzGsvAh9PkVfmecXapQj94RMcM32AAAA=",
     "bytes": 75902
   },
+  "site/dark-background": {
+    "original": "site/dark-background.png",
+    "originalHash": "30129cbaaa1949ae",
+    "originalBytes": 1942267,
+    "settings": "b9a70a64581dd82c",
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "preview": "UklGRioAAABXRUJQVlA4IB4AAAAwAQCdASoMAAgABwB8JZQAA3AA/u9ddI1cvob5hAA=",
+    "bytes": 23564
+  },
+  "site/drywall-finishing": {
+    "original": "site/drywall-finishing.png",
+    "originalHash": "b901bcd2d45aac56",
+    "originalBytes": 1813362,
+    "settings": "b9a70a64581dd82c",
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "preview": "UklGRjYAAABXRUJQVlA4ICoAAADQAQCdASoMAAgABUB8JZQC7AELKUsJAAD8f7rgg6+izm0pxm/Yl+1TAAA=",
+    "bytes": 62246
+  },
   "site/home-hero-exterior": {
     "original": "site/home-hero-exterior.png",
     "originalHash": "de5d15561d57b3f8",
@@ -6400,5 +6434,39 @@
     "social": true,
     "preview": "UklGRkwAAABXRUJQVlA4IEAAAADwAQCdASoMAAcABUB8JYgCdAEVkdGAPXAA3g+X19WRPFIRFaphKWOM3Erwdw7Q5vNBuLA4SjFrAnHwui8toAAA",
     "bytes": 412621
+  },
+  "site/materials": {
+    "original": "site/materials.png",
+    "originalHash": "dd7684406a8e5d80",
+    "originalBytes": 2088478,
+    "settings": "b9a70a64581dd82c",
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "preview": "UklGRjYAAABXRUJQVlA4ICoAAACwAQCdASoMAAgABUB8JaQAApy2yc4QAP5mRrUP1E3fxYveKM7635OgAAA=",
+    "bytes": 347118
+  },
+  "site/metal-framing": {
+    "original": "site/metal-framing.png",
+    "originalHash": "cb89720b8e11f56b",
+    "originalBytes": 2145505,
+    "settings": "b9a70a64581dd82c",
+    "width": 1536,
+    "height": 1024,
+    "widths": [
+      480,
+      640,
+      960,
+      1280,
+      1536
+    ],
+    "preview": "UklGRjgAAABXRUJQVlA4ICwAAADQAQCdASoMAAgABUB8JaQAAsRBblKKAAD4X6RbeghNu+uwX1tmj25ctuAAAA==",
+    "bytes": 356430
   }
 }

@@ -19,7 +19,9 @@ function link(
   keyframes: { transform?: string[]; opacity?: number[] },
   range?: typeof LEAVING | typeof PASSING,
 ) {
-  const target = element.closest('section') ?? element;
+  // Follows the frame around the photo, because the photo itself is moving.
+  const frame = range === PASSING ? element.parentElement : element.closest('section');
+  const target = frame ?? element;
   scroll(
     animate(element, keyframes, { ease: 'linear' }),
     range ? { target, offset: [...range] } : undefined,

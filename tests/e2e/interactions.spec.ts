@@ -170,7 +170,10 @@ test.describe('gallery', () => {
     // Leaves first, so that photos still arriving from the first visit are not counted.
     await page.goto('about:blank');
     let photos = 0;
-    page.on('request', (request) => (photos += Number(request.url().includes('/images/'))));
+    // Leaves out /images/site/, which holds the background of the footer.
+    page.on('request', (request) => {
+      photos += Number(/\/images\/(?!site\/)/.test(request.url()));
+    });
     await page.goto('/gallery', { waitUntil: 'networkidle' });
     expect(photos).toBeLessThanOrEqual(10);
   });
