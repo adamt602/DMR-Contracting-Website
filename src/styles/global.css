@@ -71,9 +71,12 @@ button {
   }
 }
 
-/* Clips decorative overflow such as the testimonial belt. */
+/*
+ * Cuts off anything wider than the screen. `clip` rather than `hidden`, which would turn this into
+ * a scroll area of its own and stop every animation that follows the scroll position.
+ */
 .page {
-  overflow-x: hidden;
+  overflow-x: clip;
 }
 
 .skip-link {

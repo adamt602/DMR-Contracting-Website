@@ -13,7 +13,7 @@ const { project, heading: Heading = 'h2', priority } = Astro.props;
 ---
 
 <a href={project.url} data-category={project.category}>
-  <div class="photo">
+  <div class="photo" data-morph>
     <HoverPhoto photo={project.photo} hoverPhoto={project.hoverPhoto} priority={priority} />
     <div class="caption">
       <p>{project.category}</p>

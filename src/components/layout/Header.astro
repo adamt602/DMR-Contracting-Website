@@ -56,19 +56,25 @@ const links = mainNavigation.map(({ label, href }) => ({
   </button>
 </header>
 <nav class="mobile-menu" id="mobile-menu" aria-label="Mobile" data-mobile-menu hidden>
-  {links.map(({ label, href, current, exact }) => (
-    <a href={href} class:list={{ current }} aria-current={exact ? 'page' : undefined}>
+  {links.map(({ label, href, current, exact }, index) => (
+    <a
+      href={href}
+      style={`--item:${index}`}
+      class:list={{ current }}
+      aria-current={exact ? 'page' : undefined}
+    >
       {label}
     </a>
   ))}
   <a
     class="menu-quote"
+    style="--item:5"
     href={quoteLink.href}
     aria-current={path === quoteLink.href ? 'page' : undefined}
   >
     {quoteLink.label}
   </a>
-  <a class="menu-phone" href={site.phone.href}>
+  <a class="menu-phone" style="--item:6" href={site.phone.href}>
     Call {site.phone.display}
   </a>
 </nav>
@@ -261,6 +267,11 @@ const links = mainNavigation.map(({ label, href }) => ({
     font-size: clamp(24px, 7vw, 32px);
     font-weight: 700;
     text-decoration: none;
+  }
+
+  /* The links arrive one after another when the menu opens. */
+  .mobile-menu a {
+    animation: fade-up 0.4s var(--ease-out) calc(var(--item) * 35ms) backwards;
   }
 
   .mobile-menu a:last-child {

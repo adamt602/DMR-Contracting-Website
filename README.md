@@ -6,6 +6,7 @@ multipage site built with [Astro](https://astro.build) and TypeScript, hosted on
 There is no server, database, or UI framework. Astro renders every page to HTML at build time;
 small scripts in `src/scripts/` add the menu, gallery, filters, form, and animations.
 [PhotoSwipe](https://photoswipe.com) is the full-screen photo viewer, and [Embla](https://www.embla-carousel.com) moves the reviews.
+[Motion](https://motion.dev) ties movement to scrolling. The browser itself animates changes between pages.
 
 **DMR CrewDeck is a separate application maintained outside this repository.** This site only hosts
 its public information pages and links to it.

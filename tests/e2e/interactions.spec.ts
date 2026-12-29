@@ -38,12 +38,32 @@ test('mobile menu closes with its button and with Escape', async ({ page, isMobi
   await expect(page.getByRole('button', { name: 'Open menu' })).toBeFocused();
 });
 
+test('the hero text fades as the page scrolls', async ({ page }) => {
+  await page.goto('/');
+  const text = page.locator('[data-scroll-fade]');
+  await expect(text).toHaveCSS('opacity', '1');
+  await page.evaluate(() => window.scrollTo({ top: 400, behavior: 'instant' }));
+  await expect
+    .poll(() => text.evaluate((element) => Number(getComputedStyle(element).opacity)))
+    .toBeLessThan(0.9);
+});
+
+test('nothing moves with the page for people who prefer less motion', async ({ page }) => {
+  await page.emulateMedia({ reducedMotion: 'reduce' });
+  await page.goto('/');
+  await page.evaluate(() => window.scrollTo({ top: 400, behavior: 'instant' }));
+  await expect(page.locator('[data-scroll-fade]')).toHaveCSS('opacity', '1');
+});
+
 test('back button returns to a visible page', async ({ page }) => {
   await page.goto('/projects');
   await page.getByRole('link', { name: /David Zwirner/ }).click();
   await expect(page).toHaveURL('/projects/david-zwirner-los-angeles');
+  await expect(page.getByRole('heading', { name: 'David Zwirner Los Angeles' })).toBeVisible();
   await page.goBack();
-  await expect(page.locator('[data-page-transition]')).toHaveCSS('opacity', '0');
+  await expect(page.getByRole('heading', { name: 'David Zwirner Los Angeles' })).toBeVisible();
+  // The photo that grew into the project page must not keep its temporary name.
+  await expect(page.locator('[data-morph][style*="view-transition-name: project"]')).toHaveCount(0);
 });
 
 test('project filters show one category at a time', async ({ page }) => {

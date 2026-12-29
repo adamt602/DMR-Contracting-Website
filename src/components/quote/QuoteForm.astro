@@ -159,6 +159,28 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
     background: oklch(var(--accent) / 0.15);
   }
 
+  .success .check {
+    animation: arrive 0.5s var(--ease-out) backwards;
+  }
+
+  .success polyline {
+    stroke-dasharray: 30;
+    animation: tick 0.5s ease 0.3s backwards;
+  }
+
+  @keyframes arrive {
+    from {
+      opacity: 0;
+      transform: scale(0.5);
+    }
+  }
+
+  @keyframes tick {
+    from {
+      stroke-dashoffset: 30;
+    }
+  }
+
   .check svg {
     fill: none;
     stroke: oklch(0.45 0.1 240);

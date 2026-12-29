@@ -13,7 +13,7 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
 <section id="hero">
   {slides.map((photo, index) => (
     <div class:list={['slide', { 'is-active': index === 0 }]} data-hero-slide>
-      <div class="photo" data-parallax>
+      <div class="photo" data-scroll-sink>
         <PhotoImage
           photo={photo}
           alt=""
@@ -26,7 +26,7 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
     </div>
   ))}
   <div class="content">
-    <div class="copy">
+    <div class="copy" data-scroll-fade>
       <h1>
         {headline.map((word, index) => (
           <Fragment>
@@ -67,6 +67,19 @@ const headline = 'Precision drywall for buildings that matter.'.split(' ');
 
   .slide.is-active {
     opacity: 1;
+  }
+
+  /* The visible photo comes closer very slowly. */
+  .slide :global(img) {
+    transition: transform 9s ease-out;
+  }
+
+  .slide.is-active :global(img) {
+    transform: scale(1.07);
+
+    @starting-style {
+      transform: scale(1);
+    }
   }
 
   /* Taller than the hero so the parallax movement never shows an edge. */

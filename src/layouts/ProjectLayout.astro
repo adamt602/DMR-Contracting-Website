@@ -27,10 +27,12 @@ function summarize(text: string, maxLength = 160) {
   <div class="progress" data-scroll-progress></div>
 
   <section class="hero">
-    <div class="hero-photo" data-parallax>
-      <PhotoImage photo={project.heroPhoto} alt="" size="hero" class="cover-image" priority />
+    <div class="hero-frame" data-main-photo>
+      <div class="hero-photo" data-scroll-sink>
+        <PhotoImage photo={project.heroPhoto} alt="" size="hero" class="cover-image" priority />
+      </div>
     </div>
-    <div class="hero-text">
+    <div class="hero-text" data-scroll-fade>
       <nav class="breadcrumb" aria-label="Breadcrumb">
         <a href="/projects">← All Projects</a>
       </nav>
@@ -68,7 +70,7 @@ function summarize(text: string, maxLength = 160) {
       { project: previous, label: '← Previous project', rel: 'prev' },
       { project: next, label: 'Next project →', rel: 'next' },
     ].map(({ project: { url, name, heroPhoto }, label, rel }) => (
-      <a href={url} rel={rel}>
+      <a href={url} rel={rel} data-morph>
         <PhotoImage photo={heroPhoto} alt="" size="halfWidth" class="cover-image" />
         <span>{label}</span>
         <strong>{name}</strong>
@@ -77,26 +79,29 @@ function summarize(text: string, maxLength = 160) {
   </nav>
 </BaseLayout>
 
-<script>
-  import '../scripts/project-page';
-</script>
-
 <style>
   .progress {
     position: fixed;
     top: 0;
     left: 0;
     z-index: 150;
-    width: 0;
+    width: 100%;
     height: 3px;
     background: var(--color-accent);
-    transition: width 0.1s linear;
+    transform: scaleX(0);
+    transform-origin: left;
   }
 
   .hero {
     position: relative;
     height: 64vh;
     min-height: 440px;
+    overflow: hidden;
+  }
+
+  .hero-frame {
+    position: absolute;
+    inset: 0;
     overflow: hidden;
   }
 
@@ -224,6 +229,10 @@ function summarize(text: string, maxLength = 160) {
   dl div {
     padding: 22px 20px;
     background: var(--color-white);
+  }
+
+  dl div:last-child:nth-child(odd) {
+    grid-column: span 2;
   }
 
   dt {

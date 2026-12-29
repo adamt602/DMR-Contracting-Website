@@ -29,6 +29,7 @@
     "astro": "^7.5.2",
     "embla-carousel": "^8.6.0",
     "embla-carousel-auto-scroll": "^8.6.0",
+    "motion": "^15.0.3",
     "photoswipe": "^5.4.4",
     "sharp": "^0.35.6"
   },
