@@ -10,33 +10,15 @@ import WallBuild from './WallBuild.astro';
       <h2 class="section-title" id="process-title">
         From preconstruction to punch list.
       </h2>
-      <p class="intro">Watch a building go from bare dirt to finished room, or choose a step.</p>
+      <p class="intro">Watch a wall go up in six steps, or choose one.</p>
     </div>
     <div class="stage">
       <WallBuild />
-      <button
-        class="control"
-        type="button"
-        aria-label="Pause animation"
-        data-process-control
-        hidden
-      >
-        <svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
-          <path class="icon-pause" d="M7 5h3.500v14H7zM13.500 5H17v14h-3.500z" />
-          <path class="icon-play" d="M8 5v14l11-7z" />
-          <path class="icon-replay" d="M12 5V1L7 6l5 5V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z" />
-        </svg>
-      </button>
     </div>
     <ol>
-      {processSteps.map(({ name, description, seconds }, index) => (
+      {processSteps.map(({ name, description }, index) => (
         <li>
-          <button
-            class="step"
-            type="button"
-            style={`--step-time:${seconds}s`}
-            data-process-step={index + 1}
-          >
+          <button type="button" data-process-step={index + 1}>
             <span class="number">{index + 1}</span>
             <span>
               <strong>{name}</strong>
@@ -85,59 +67,23 @@ import WallBuild from './WallBuild.astro';
   }
 
   .stage {
-    position: relative;
     overflow: hidden;
     border-radius: 24px;
     box-shadow: 0 0 0 1px oklch(var(--paper) / 0.1);
   }
 
-  .control {
-    display: grid;
-    position: absolute;
-    right: 16px;
-    bottom: 16px;
-    place-items: center;
-    width: 44px;
-    height: 44px;
-    border: none;
-    border-radius: 50%;
-    background: oklch(var(--ink) / 0.75);
-    color: var(--color-paper);
-    cursor: pointer;
-  }
-
-  .control[hidden] {
-    display: none;
-  }
-
-  .control:hover {
-    background: var(--color-ink);
-  }
-
-  .control path {
-    display: none;
-    fill: currentColor;
-  }
-
-  [data-state='playing'] .icon-pause,
-  [data-state='paused'] .icon-play,
-  [data-state='stopped'] .icon-play,
-  [data-state='finished'] .icon-replay {
-    display: block;
-  }
-
   ol {
     display: grid;
-    gap: 4px;
+    gap: 6px;
   }
 
-  .step {
+  button {
     display: flex;
     position: relative;
     gap: 18px;
     align-items: center;
     width: 100%;
-    padding: 8px 16px;
+    padding: 15px 18px;
     overflow: hidden;
     border: none;
     border-radius: 16px;
@@ -148,8 +94,8 @@ import WallBuild from './WallBuild.astro';
     transition: background 0.3s ease;
   }
 
-  .step:hover,
-  .step[aria-current] {
+  button:hover,
+  button[aria-current] {
     background: oklch(var(--paper) / 0.08);
   }
 
@@ -158,11 +104,8 @@ import WallBuild from './WallBuild.astro';
     outline-offset: -2px;
   }
 
-  /*
-   * Fills while a step is playing, so it is clear that the next one follows by itself. The script
-   * moves on when this animation ends, so pausing it pauses everything.
-   */
-  .step::after {
+  /* Fills while a step is playing, so it is clear that the next one follows by itself. */
+  button::after {
     content: '';
     position: absolute;
     right: 0;
@@ -174,12 +117,8 @@ import WallBuild from './WallBuild.astro';
     transform-origin: left;
   }
 
-  :is([data-state='playing'], [data-state='paused']) .step[aria-current]::after {
+  [data-playing] button[aria-current]::after {
     animation: fill var(--step-time) linear both;
-  }
-
-  :is([data-state='paused'], [data-away]) .step[aria-current]::after {
-    animation-play-state: paused;
   }
 
   @keyframes fill {
@@ -239,13 +178,8 @@ import WallBuild from './WallBuild.astro';
       border-radius: 18px;
     }
 
-    .control {
-      right: 10px;
-      bottom: 10px;
-    }
-
-    .step {
-      padding: 9px 12px;
+    button {
+      padding: 11px 12px;
     }
   }
 </style>

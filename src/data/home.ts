@@ -102,21 +102,31 @@ export const reasons = [
   },
 ];
 
-/** `seconds` is how long the drawing in the process section stays on the step. */
 export const processSteps = [
-  { name: 'Preconstruction', description: 'Plans, takeoff, and estimate', seconds: 5 },
-  { name: 'Excavation & Basement', description: 'Dig, footings, slab, and walls', seconds: 8.5 },
-  { name: 'Structure', description: 'Steel, beams, and decks, floor by floor', seconds: 6.5 },
-  { name: 'Layout', description: 'Lines snapped, checked by laser', seconds: 4.5 },
-  { name: 'Metal Framing', description: 'Track, studs, and door headers', seconds: 5.5 },
   {
-    name: 'Rough-In & Inspection',
-    description: 'Power, plumbing, backing, insulation',
-    seconds: 6.5,
+    name: 'Preconstruction',
+    description: 'Scope, estimating, and planning',
   },
-  { name: 'Drywall', description: 'Boards hung, top of wall firestopped', seconds: 5 },
-  { name: 'Finishing', description: 'Tape, three coats, sand, skim coat', seconds: 7.5 },
-  { name: 'Punch List', description: 'Final touch-ups and walkthrough', seconds: 6 },
+  {
+    name: 'Coordination',
+    description: 'Trade partner alignment',
+  },
+  {
+    name: 'Framing',
+    description: 'Metal stud layout & install',
+  },
+  {
+    name: 'Drywall Install',
+    description: 'Hang and rough finish',
+  },
+  {
+    name: 'Finishing',
+    description: 'Tape, mud, and texture',
+  },
+  {
+    name: 'Completion',
+    description: 'Punch list & walkthrough',
+  },
 ];
 
 export const testimonials = [

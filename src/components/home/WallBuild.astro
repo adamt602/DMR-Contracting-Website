@@ -1,9 +1,7 @@
 ---
 /**
- * Drawing of a job from bare ground to finished room, in the nine steps of `processSteps`: first
- * the whole building, then one wall inside it. Without JavaScript it shows the finished room;
+ * Drawing of a wall that is built in six steps. Everything is visible without JavaScript;
  * src/scripts/process.ts sets `data-step`, which hides the parts (`from-<step>`) still to come.
- * `--order` delays a part within its step.
  */
 const TOP = 110;
 const FLOOR = 470;
@@ -33,29 +31,6 @@ const joints = [
   { x: 610, bottom: DOOR.top },
 ];
 const wall = `M80 ${TOP}H720V${FLOOR}H${DOOR.right}V${DOOR.top}H${DOOR.left}V${FLOOR}H80Z`;
-
-/** The building, cut open from the side: a basement and three floors. */
-const GROUND = 380;
-const BASEMENT = 490;
-const columns = [160, 320, 480, 640];
-const levels = [290, 200, 110];
-/** Parts of the wall that the finished surface has to leave open. */
-const outlets = [
-  { x: 228, y: 390 },
-  { x: 348, y: 390 },
-  { x: 648, y: 265 },
-];
-const batts = studs
-  .slice(0, -1)
-  .map((stud, index) => ({ x: stud.x + 8, width: studs[index + 1].x - stud.x - 8 }))
-  .filter(({ width }) => width > 0 && width < 60);
-/** Widths of the coats over a joint: tape first, then each coat wider than the last. */
-const coats = [
-  { width: 9, color: '#e2d3b0' },
-  { width: 18, color: '#e3dfd4' },
-  { width: 30, color: '#eae6dc' },
-  { width: 44, color: '#f1eee6' },
-];
 const pendants = [200, 290, 380];
 const order = (index: number) => `--order:${index}`;
 ---
@@ -69,401 +44,79 @@ const order = (index: number) => `--order:${index}`;
       <stop offset="0" stop-color="#ffe3ad" stop-opacity="0.95"></stop>
       <stop offset="1" stop-color="#ffe3ad" stop-opacity="0"></stop>
     </radialGradient>
-    <pattern id="wall-deck" width="32" height="110" patternUnits="userSpaceOnUse">
-      <rect width="14" height="110" fill="#000" opacity="0.18"></rect>
-      <rect y="102" width="32" height="8" fill="#000" opacity="0.25"></rect>
-    </pattern>
   </defs>
 
-  <g class="until-4 building">
-    {/* 1. Preconstruction: the plan of the building, basement included */}
-    <rect width="800" height="560" fill="#17364f"></rect>
-    <rect width="800" height="560" fill="url(#wall-grid)"></rect>
-    <g fill="none" stroke="#bfe0f7" stroke-width="2.5">
-      <path class="from-1 draw" pathLength="1" d={`M40 ${GROUND}H760`} />
-      <path
-        class="from-1 draw"
-        pathLength="1"
-        style={order(8)}
-        d={`M160 ${GROUND}V110H640V${GROUND}`}
-      />
-      <path
-        class="from-1 draw"
-        pathLength="1"
-        style={order(16)}
-        d={`M160 ${GROUND}V${BASEMENT}H640V${GROUND}`}
-      />
-      {levels.slice(0, 2).map((y, index) => (
-        <path
-          class="from-1 draw"
-          pathLength="1"
-          style={order(24 + index * 4)}
-          d={`M160 ${y}H640`}
-        />
-      ))}
-      <path class="from-1 draw" pathLength="1" style={order(32)} d={`M320 110V${BASEMENT}`} />
-      <path class="from-1 draw" pathLength="1" style={order(35)} d={`M480 110V${BASEMENT}`} />
-      <path
-        class="from-1 draw"
-        pathLength="1"
-        style={order(42)}
-        d="M160 80H640M160 70V90M320 70V90M480 70V90M640 70V90"
-      />
-      <path
-        class="from-1 draw"
-        pathLength="1"
-        style={order(46)}
-        d="M125 110V490M115 110H135M115 200H135M115 290H135M115 380H135M115 490H135"
-      />
-    </g>
-    {/* The takeoff: quantities ticked off one by one */}
-    <g class="from-1 rise" style={order(50)}>
-      <rect x="672" y="150" width="96" height="130" rx="8" fill="#f7f4ee"></rect>
-      <path
-        d="M708 178H752M708 206H752M708 234H752M708 260H738"
-        stroke="#9aa3aa"
-        stroke-width="5"
-        stroke-linecap="round"
-      ></path>
-    </g>
-    {[178, 206, 234, 260].map((y, index) => (
-      <path
-        class="from-1 draw"
-        pathLength="1"
-        style={order(60 + index * 5)}
-        d={`m684 ${y} 4 5 8-10`}
-        fill="none"
-        stroke="#2a6592"
-        stroke-width="3.5"
-      />
-    ))}
-
-    {/* 2. Excavation and basement: bare ground, the dig, then concrete and backfill */}
-    <g class="from-2 fade">
-      <rect width="800" height="560" fill="#a9c3d3"></rect>
-      <path
-        d="M0 380V300H70V250H130V320H200V380ZM610 380V280H690V310H800V380Z"
-        fill="#93b0c2"
-      ></path>
-      <rect y={GROUND} width="800" height="180" fill="#80684f"></rect>
-      <path d="M0 440H800V560H0Z" fill="#725b44"></path>
-      <path d="M0 506H800V560H0Z" fill="#64503c"></path>
-      <path
-        d="M40 420h14M90 470h10M60 530h16M740 425h12M700 540h14M770 480h10M300 540h12M520 535h16M400 420h12M250 450h14M560 460h10"
-        stroke="#4f3f2f"
-        stroke-width="6"
-        stroke-linecap="round"
-        opacity="0.6"
-      ></path>
-      <path d={`M0 ${GROUND}H800`} stroke="#94795c" stroke-width="8"></path>
-    </g>
+  <rect width="800" height="560" fill="#17364f"></rect>
+  <rect width="800" height="560" fill="url(#wall-grid)"></rect>
+  <g class="from-3 fade">
+    <rect width="800" height="560" fill="#23282d"></rect>
+    <rect y={FLOOR} width="800" height="90" fill="#3a3f45"></rect>
+  </g>
+  <g class="from-6 fade">
+    <rect width="800" height="560" fill="#d9d2c6"></rect>
+    <rect y={FLOOR} width="800" height="90" fill="#a97c50"></rect>
     <path
-      class="from-2 dig"
-      style={order(16)}
-      d={`M96 376H704L668 ${BASEMENT + 10}H132Z`}
-      fill="#4d3d2e"
+      d="M0 500H800M0 530H800M120 470V500M420 470V500M690 470V500M260 500V530M560 500V530M90 530V560M400 530V560M720 530V560"
+      stroke="#8d6440"
+      stroke-width="2"
     ></path>
-    <g class="until-3 digger">
-      <g class="from-2 fade" style={order(5)}>
-        <path
-          class="digger-arm"
-          d="M694 332 622 286 574 340M574 340 552 372 588 384 594 352Z"
-          fill="#e0a63c"
-          stroke="#e0a63c"
-          stroke-width="13"
-          stroke-linejoin="round"
-        ></path>
-        <path d="M684 300H728L742 322V350H684Z" fill="#e0a63c"></path>
-        <path d="M692 308H714V328H692Z" fill="#2b3238"></path>
-        <rect x="676" y="352" width="78" height="24" rx="12" fill="#2b3238"></rect>
-        <path d="M690 364H740" stroke="#6b7177" stroke-width="8" stroke-linecap="round"></path>
-      </g>
-    </g>
-    {columns.map((x, index) => (
-      <rect
-        class="from-2 rise"
-        style={order(80 + index * 3)}
-        x={x - 26}
-        y={BASEMENT}
-        width="52"
-        height="26"
-        fill="#aeaca5"
-      />
-    ))}
-    <rect
-      class="from-2 slide"
-      style={order(86)}
-      x="140"
-      y={BASEMENT - 6}
-      width="520"
-      height="13"
-      fill="#cfcdc6"
-    />
-    <rect
-      class="from-2 fade"
-      style={order(100)}
-      x="150"
-      y={GROUND}
-      width="500"
-      height={BASEMENT - GROUND - 6}
-      fill="#7f8a91"
-    />
-    {[146, 640].map((x) => (
-      <rect
-        class="from-2 rise"
-        style={order(96)}
-        x={x}
-        y={GROUND - 4}
-        width="14"
-        height={BASEMENT - GROUND}
-        fill="#cfcdc6"
-      />
-    ))}
-    {[314, 474].map((x) => (
-      <rect
-        class="from-2 rise"
-        style={order(102)}
-        x={x}
-        y={GROUND}
-        width="12"
-        height={BASEMENT - GROUND - 6}
-        fill="#bdbbb4"
-      />
-    ))}
-    <rect
-      class="from-2 slide"
-      style={order(110)}
-      x="140"
-      y={GROUND - 10}
-      width="520"
-      height="13"
-      fill="#cfcdc6"
-    />
-    <g class="from-2 rise" style={order(118)} fill="#80684f">
-      <path d={`M92 376H146V${BASEMENT + 10}H132Z`}></path>
-      <path d={`M708 376H654V${BASEMENT + 10}H668Z`}></path>
-    </g>
-
-    {/* 3. Structure: steel, beams, and decks, floor by floor */}
-    <g class="from-3 fade" stroke="#e0a63c" stroke-width="7" fill="none">
-      <path d="M722 380V34M738 380V34M560 34H790M722 34 730 12 738 34M730 12 575 34M730 12 785 34"></path>
-      <path
-        d="M722 380 738 350 722 310 738 270 722 230 738 190 722 150 738 110 722 70 738 34"
-        stroke-width="3"
-      ></path>
-      <rect x="764" y="36" width="24" height="26" fill="#6b7177" stroke="none"></rect>
-      <rect x="708" y="370" width="44" height="12" fill="#b9b7b1" stroke="none"></rect>
-    </g>
-    <g class="from-3 lower" style={order(8)}>
-      <path d="M590 36V72" stroke="#3a3f45" stroke-width="2"></path>
-      <rect x="560" y="72" width="60" height="8" fill="#a34b3a"></rect>
-    </g>
-    {levels.map((y, level) => (
-      <>
-        {columns.map((x, index) => (
-          <rect
-            class="from-3 rise"
-            style={order(14 + level * 22 + index * 2)}
-            x={x - 6}
-            y={y}
-            width="12"
-            height={level === 0 ? 80 : 81}
-            fill="#a34b3a"
-          />
-        ))}
-        <rect
-          class="from-3 slide"
-          style={order(25 + level * 22)}
-          x="150"
-          y={y}
-          width="500"
-          height="10"
-          fill="#8c3e30"
-        />
-        <rect
-          class="from-3 slide"
-          style={order(30 + level * 22)}
-          x="146"
-          y={y - 9}
-          width="508"
-          height="9"
-          fill="#cfcdc6"
-        />
-      </>
-    ))}
-    {/* The part of the building that the next steps show from close by */}
-    <rect
-      class="from-3 pop"
-      style={order(90)}
-      x="328"
-      y="213"
-      width="144"
-      height="65"
-      rx="6"
-      fill="#ffffff"
-      fill-opacity="0.35"
-      stroke="#ffffff"
-      stroke-width="5"
-    />
   </g>
 
-  {/* The empty floor: slab, steel columns, and the metal deck above */}
-  <g class="from-4 fade" style={order(5)}>
-    <rect width="800" height="560" fill="#2b3238"></rect>
-    <path d="M0 200H800V420H0Z" fill="#6f8ea1" opacity="0.35"></path>
-    <path d="M200 200V420M400 200V420M600 200V420" stroke="#2b3238" stroke-width="8"></path>
-    <rect y={FLOOR} width="800" height="90" fill="#74787a"></rect>
-    <rect width="800" height={TOP} fill="#565f66"></rect>
-    <rect width="800" height={TOP} fill="url(#wall-deck)"></rect>
-    <path d="M44 110H72V470H44ZM728 110H756V470H728Z" fill="#8c3e30"></path>
+  {/* 1. Preconstruction: the plan */}
+  <g class="until-3 blueprint" fill="none" stroke="#bfe0f7" stroke-width="2.5">
+    <path class="from-1 draw" pathLength="1" d={wall} />
+    <path class="from-1 draw" pathLength="1" style={order(3)} d="M80 78H720M80 68V88M720 68V88" />
+    <path class="from-1 draw" pathLength="1" style={order(4)} d="M48 110V470M38 110H58M38 470H58" />
+    <path class="from-1 draw" pathLength="1" style={order(5)} d="M520 470A90 90 0 0 1 610 380" />
   </g>
 
-  {/* 4. Layout: chalk lines on the slab, stud marks, and a laser */}
-  <g fill="none" stroke="#2f7fd0" stroke-width="4">
-    <path class="from-4 draw" pathLength="1" style={order(18)} d="M80 484H520M610 484H720" />
-    <path class="from-4 draw" pathLength="1" style={order(26)} d="M80 500H520M610 500H720" />
+  {/* 2. Coordination: the other trades */}
+  <g class="until-4" fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
+    <path class="from-2 draw" pathLength="1" stroke="#f2a65a" d="M88 160H470V135H712" />
     <path
-      class="from-4 draw"
+      class="from-2 draw"
       pathLength="1"
-      style={order(36)}
-      d={studs.map(({ x }) => `M${Math.min(x + 4, 716)} 480V504`).join('')}
-      stroke-width="3"
+      style={order(3)}
+      stroke="#6fcf97"
+      d="M240 462V350H360V462"
     />
-    <path
-      class="from-4 draw"
-      pathLength="1"
-      style={order(42)}
-      d="M528 484 602 500M602 484 528 500"
-    />
-  </g>
-  <g class="until-5">
-    <g class="from-4 rise" style={order(30)}>
-      <path
-        d="M400 512 380 552M400 512V552M400 512 420 552"
-        stroke="#1d2125"
-        stroke-width="5"
-      ></path>
-      <rect x="386" y="488" width="28" height="28" rx="6" fill="#e0a63c"></rect>
-      <circle cx="400" cy="501" r="6" fill="#1d2125"></circle>
-    </g>
-    <g fill="none" stroke="#5dff8f" stroke-width="3">
-      <path class="from-4 draw" pathLength="1" style={order(46)} d="M400 486V112" />
-      <path class="from-4 draw" pathLength="1" style={order(50)} d="M72 290H728" />
+    <path class="from-2 draw" pathLength="1" style={order(6)} stroke="#f2d95a" d="M660 135V360" />
+    <g class="from-2 pop" style={order(9)} stroke="none">
+      <rect x="225" y="335" width="30" height="30" rx="6" fill="#6fcf97" />
+      <rect x="345" y="335" width="30" height="30" rx="6" fill="#6fcf97" />
+      <rect x="640" y="345" width="40" height="30" rx="6" fill="#f2d95a" />
+      <rect x="135" y="145" width="60" height="30" rx="6" fill="#f2a65a" />
     </g>
   </g>
 
-  {/* 5. Framing: floor and ceiling track, studs, door header, and bridging */}
-  <g fill="#aeb9c2" stroke="#6d7a85" stroke-width="1.5">
-    <rect class="from-5 slide" x="80" y={FLOOR - 12} width={DOOR.left - 80} height="12" />
+  {/* 3. Framing */}
+  <g class="until-6" fill="#aeb9c2" stroke="#6d7a85" stroke-width="1.5">
+    <rect class="from-3 slide" x="80" y={TOP} width="640" height="12" />
+    <rect class="from-3 slide" x="80" y={FLOOR - 12} width={DOOR.left - 80} height="12" />
+    <rect class="from-3 slide" x={DOOR.right} y={FLOOR - 12} width={720 - DOOR.right} height="12" />
     <rect
-      class="from-5 slide"
+      class="from-3 slide"
       style={order(6)}
-      x={DOOR.right}
-      y={FLOOR - 12}
-      width={720 - DOOR.right}
-      height="12"
-    />
-    <rect class="from-5 slide" style={order(12)} x="80" y={TOP} width="640" height="14" />
-    {studs.map(({ x, bottom }, index) => (
-      <g class="from-5 rise" style={order(24 + index * 2)}>
-        <rect x={Math.min(x, 712)} y={TOP + 5} width="8" height={bottom - TOP - 5} />
-        <rect
-          x={Math.min(x, 712) + 2}
-          y="284"
-          width="4"
-          height="14"
-          rx="2"
-          fill="#4b555d"
-          stroke="none"
-        />
-      </g>
-    ))}
-    <rect
-      class="from-5 slide"
-      style={order(58)}
       x={DOOR.left}
       y={DOOR.top - 12}
       width="90"
       height="12"
     />
-    {cripples.map(({ x, bottom }) => (
+    {[...studs, ...cripples].map(({ x, bottom }, index) => (
       <rect
-        class="from-5 rise"
-        style={order(64)}
-        x={x}
-        y={TOP + 5}
+        class="from-3 rise"
+        style={order(index + 2)}
+        x={Math.min(x, 712)}
+        y={TOP}
         width="8"
-        height={bottom - TOP - 5}
+        height={bottom - TOP}
       />
     ))}
-    <rect class="from-5 slide" style={order(68)} x="80" y="289" width="432" height="4" />
   </g>
 
-  {/* 6. Rough-in by the other trades, backing, inspection, then insulation */}
-  <g fill="none" stroke-width="7" stroke-linecap="round" stroke-linejoin="round">
-    <path class="from-6 draw" pathLength="1" stroke="#c9ced3" d="M88 150H664V265" />
-    <path
-      class="from-6 draw"
-      pathLength="1"
-      style={order(8)}
-      stroke="#c9ced3"
-      d="M244 150V390M364 150V390"
-    />
-    <path
-      class="from-6 draw"
-      pathLength="1"
-      style={order(18)}
-      stroke="#c77b43"
-      d="M440 462V360H480V462"
-    />
-    <rect
-      class="from-6 slide"
-      style={order(34)}
-      x="200"
-      y="225"
-      width="200"
-      height="36"
-      fill="#c79a63"
-      stroke="#96713f"
-      stroke-width="2"
-    />
-  </g>
-  {batts.map(({ x, width }, index) => (
-    <rect
-      class="from-6 rise"
-      style={order(62 + index * 2)}
-      x={x}
-      y={TOP + 14}
-      width={width}
-      height={FLOOR - TOP - 26}
-      fill="#e9b7ae"
-      opacity="0.94"
-    />
-  ))}
-  <g class="from-6 pop" style={order(26)} stroke="none">
-    {outlets.map(({ x, y }) => (
-      <rect x={x} y={y} width="32" height="34" rx="4" fill="#4a76b8" />
-    ))}
-  </g>
-  <g class="until-7" transform="translate(0 150)">
-    <g class="from-6 pop" style={order(46)}>
-      <rect x="622" y="180" width="86" height="96" rx="6" fill="#fff"></rect>
-      <path d="M636 252H694" stroke="#9aa3aa" stroke-width="5" stroke-linecap="round"></path>
-      <circle cx="665" cy="216" r="20" fill="#3b8f5a"></circle>
-      <path
-        d="m656 216 7 7 12-14"
-        fill="none"
-        stroke="#fff"
-        stroke-width="4"
-        stroke-linecap="round"
-        stroke-linejoin="round"
-      ></path>
-    </g>
-  </g>
-
-  {/* 7. Drywall: boards, screws, openings for outlets, and red firestop along the top */}
+  {/* 4. Drywall install */}
   {boards.map(({ x, width, height }, index) => (
-    <g class="from-7 hang" style={order(index * 9)}>
+    <g class="from-4 hang" style={order(index * 2)}>
       <rect x={x + 1} y={TOP} width={width - 2} height={height} fill="#cfcabd" stroke="#a49e90" />
       <g fill="#8f8a7d">
         {Array.from({ length: Math.floor(height / 60) }, (_, row) => (
@@ -476,62 +129,22 @@ const order = (index: number) => `--order:${index}`;
     </g>
   ))}
 
-  <g class="from-7 fade" style={order(56)} fill="#3b4147">
-    {outlets.map(({ x, y }) => (
-      <rect x={x} y={y} width="32" height="34" rx="3" />
+  {/* 5. Finishing: tape and mud, then a smooth coat */}
+  <g fill="none" stroke="#f4f1e9" stroke-width="24">
+    {joints.map(({ x, bottom }, index) => (
+      <path
+        class="from-5 draw"
+        pathLength="1"
+        style={order(index * 2)}
+        d={`M${x} ${TOP}V${bottom}`}
+      />
     ))}
   </g>
-  <path
-    class="from-7 draw"
-    pathLength="1"
-    style={order(62)}
-    d={`M80 ${TOP + 3}H720`}
-    stroke="#c23b2e"
-    stroke-width="7"
-  ></path>
+  <path class="from-5 wipe" style={order(14)} d={wall} fill="#ece8df"></path>
 
-  {/* 8. Finishing: corner bead, tape, three coats that get wider, sanding, and a skim coat */}
-  <path
-    class="from-8 draw"
-    pathLength="1"
-    d="M516 470V226H614V470"
-    fill="none"
-    stroke="#f4f1e9"
-    stroke-width="8"
-  ></path>
-  {coats.map(({ width, color }, coat) => (
-    <g fill="none" stroke={color} stroke-width={width}>
-      {joints.map(({ x, bottom }, index) => (
-        <path
-          class="from-8 draw"
-          pathLength="1"
-          style={order(8 + coat * 18 + index * 2)}
-          d={`M${x} ${TOP + 7}V${bottom}`}
-        />
-      ))}
-    </g>
-  ))}
-  <path class="from-8 wipe" style={order(88)} d={wall} fill="#ece8df"></path>
-  <g class="from-8 fade" style={order(88)} fill="#3b4147">
-    {outlets.map(({ x, y }) => (
-      <rect x={x} y={y} width="32" height="34" rx="3" />
-    ))}
-  </g>
-
-  {/* 9. Punch list: the room is finished, marked spots are touched up, and it is handed over */}
-  <g class="from-9 fade">
-    <path d="M0 0H800V560H0Z M80 110V470H520V230H610V470H720V110Z" fill="#d9d2c6"></path>
-    <rect x="520" y="230" width="90" height="240" fill="#d9d2c6"></rect>
-    <rect width="800" height={TOP + 7} fill="#f1ece2"></rect>
-    <rect y={FLOOR} width="800" height="90" fill="#a97c50"></rect>
-    <path
-      d="M0 500H800M0 530H800M120 470V500M420 470V500M690 470V500M260 500V530M560 500V530M90 530V560M400 530V560M720 530V560"
-      stroke="#8d6440"
-      stroke-width="2"
-    ></path>
-  </g>
-  <path class="from-9 wipe" d={wall} fill="#f7f4ee"></path>
-  <g class="from-9 fade" style={order(10)}>
+  {/* 6. Completion */}
+  <path class="from-6 wipe" d={wall} fill="#f7f4ee"></path>
+  <g class="from-6 fade" style={order(5)}>
     <rect x="80" y={FLOOR - 10} width="440" height="10" fill="#fff"></rect>
     <rect x="610" y={FLOOR - 10} width="110" height="10" fill="#fff"></rect>
     <rect x="514" y="224" width="102" height="246" fill="#fff"></rect>
@@ -539,24 +152,15 @@ const order = (index: number) => `--order:${index}`;
     <rect x="534" y="246" width="62" height="96" rx="2" fill="#7a4e2e"></rect>
     <rect x="534" y="356" width="62" height="100" rx="2" fill="#7a4e2e"></rect>
     <circle cx="598" cy="350" r="5" fill="#e7c77d"></circle>
-    {outlets.map(({ x, y }) => (
-      <rect x={x + 4} y={y + 2} width="24" height="30" rx="3" fill="#fff" stroke="#d3cdc0" />
-    ))}
-  </g>
-  {/* Blue tape marks a spot, and comes off when it is done. */}
-  <g class="marks" fill="#3f8fd6">
-    <rect x="130" y="190" width="30" height="10"></rect>
-    <rect x="452" y="262" width="30" height="10"></rect>
-    <rect x="634" y="170" width="30" height="10"></rect>
   </g>
   {pendants.map((x, index) => (
-    <g class="from-9 lower" style={order(48 + index * 3)}>
+    <g class="from-6 lower" style={order(7 + index * 2)}>
       <circle cx={x} cy="215" r="80" fill="url(#wall-glow)" />
-      <path d={`M${x} ${TOP}V190`} stroke="#23282d" stroke-width="2.5" />
+      <path d={`M${x} 0V190`} stroke="#23282d" stroke-width="2.5" />
       <path d={`M${x - 24} 212a24 24 0 0 1 48 0Z`} fill="#23282d" />
     </g>
   ))}
-  <g class="from-9 rise" style={order(56)}>
+  <g class="from-6 rise" style={order(12)}>
     <rect x="160" y="412" width="260" height="34" rx="10" fill="#2a6592"></rect>
     <rect x="160" y="366" width="260" height="54" rx="12" fill="#37759f"></rect>
     <path
@@ -566,14 +170,14 @@ const order = (index: number) => `--order:${index}`;
       stroke-linecap="round"
     ></path>
   </g>
-  <g class="from-9 rise" style={order(62)}>
+  <g class="from-6 rise" style={order(15)}>
     <path
       d="M668 430C660 380 632 372 626 348C654 352 668 372 672 396C674 360 690 334 710 326C712 356 700 384 680 402C694 392 708 390 716 394C708 414 692 424 680 430Z"
       fill="#4c7f56"
     ></path>
     <path d="M648 428H700L692 480H656Z" fill="#fff" stroke="#d8d2c6"></path>
   </g>
-  <g class="from-9 pop" style={order(76)}>
+  <g class="from-6 pop" style={order(20)}>
     <circle cx="732" cy="64" r="34" fill="#2a6592"></circle>
     <path
       d="m717 65 11 11 20-22"
@@ -624,100 +228,21 @@ const order = (index: number) => `--order:${index}`;
     clip-path: inset(0);
   }
 
-  .dig {
-    clip-path: inset(0);
-    transition-duration: 0.5s, 0.7s, 3s;
-    transition-timing-function: linear;
-  }
-
-  .digger {
-    transform-box: view-box;
-  }
-
-  .digger-arm {
-    transform-box: view-box;
-    transform-origin: 694px 332px;
-  }
-
-  svg[data-step='2'] .digger-arm {
-    animation: dig 1.5s ease-in-out 0.6s 3;
-  }
-
-  /* It drives off before the concrete arrives. */
-  svg[data-step='2'] .digger {
-    animation: drive-off 1.4s ease-in 4.4s forwards;
-  }
-
-  @keyframes drive-off {
-    to {
-      transform: translateX(260px);
-    }
-  }
-
-  @keyframes dig {
-    40% {
-      transform: rotate(-16deg);
-    }
-
-    75% {
-      transform: rotate(9deg);
-    }
-  }
-
-  /* Parts that make way for later ones. The drawing moves in on one part of the building. */
-  .building {
-    transform-box: view-box;
-    transform-origin: 400px 245px;
-    transition-duration: 0.9s, 1.3s;
-  }
-
-  svg:not([data-step='0'], [data-step='1'], [data-step='2'], [data-step='3']) .building {
-    transform: scale(4.4);
-  }
-
-  svg:not([data-step='0'], [data-step='1'], [data-step='2']) .until-3,
-  svg:not([data-step='0'], [data-step='1'], [data-step='2'], [data-step='3']) .until-4,
-  svg:not([data-step='0'], [data-step='1'], [data-step='2'], [data-step='3'], [data-step='4'])
-    .until-5,
-  svg:not(
-      [data-step='0'],
-      [data-step='1'],
-      [data-step='2'],
-      [data-step='3'],
-      [data-step='4'],
-      [data-step='5'],
-      [data-step='6']
-    )
-    .until-7 {
+  /* Parts that are covered later on, such as the plan under the framing. */
+  svg:is([data-step='3'], [data-step='4'], [data-step='5'], [data-step='6'], :not([data-step]))
+    .until-3,
+  svg:is([data-step='5'], [data-step='6'], :not([data-step])) .until-4,
+  svg:is([data-step='6'], :not([data-step])) .until-6 {
     opacity: 0;
-  }
-
-  .marks {
-    opacity: 0;
-  }
-
-  svg[data-step='9'] .marks {
-    animation: mark 2.6s ease 0.9s;
-  }
-
-  @keyframes mark {
-    15%,
-    75% {
-      opacity: 1;
-    }
   }
 
   /* Parts that are still to come. They disappear at once when going back a step. */
-  svg[data-step='0']
-    :is(.from-1, .from-2, .from-3, .from-4, .from-5, .from-6, .from-7, .from-8, .from-9),
-  svg[data-step='1'] :is(.from-2, .from-3, .from-4, .from-5, .from-6, .from-7, .from-8, .from-9),
-  svg[data-step='2'] :is(.from-3, .from-4, .from-5, .from-6, .from-7, .from-8, .from-9),
-  svg[data-step='3'] :is(.from-4, .from-5, .from-6, .from-7, .from-8, .from-9),
-  svg[data-step='4'] :is(.from-5, .from-6, .from-7, .from-8, .from-9),
-  svg[data-step='5'] :is(.from-6, .from-7, .from-8, .from-9),
-  svg[data-step='6'] :is(.from-7, .from-8, .from-9),
-  svg[data-step='7'] :is(.from-8, .from-9),
-  svg[data-step='8'] :is(.from-9) {
+  svg[data-step='0'] :is(.from-1, .from-2, .from-3, .from-4, .from-5, .from-6),
+  svg[data-step='1'] :is(.from-2, .from-3, .from-4, .from-5, .from-6),
+  svg[data-step='2'] :is(.from-3, .from-4, .from-5, .from-6),
+  svg[data-step='3'] :is(.from-4, .from-5, .from-6),
+  svg[data-step='4'] :is(.from-5, .from-6),
+  svg[data-step='5'] .from-6 {
     opacity: 0;
     transition-delay: 0s;
     transition-duration: 0.3s;
@@ -744,10 +269,6 @@ const order = (index: number) => `--order:${index}`;
 
     &.pop {
       transform: scale(0);
-    }
-
-    &.dig {
-      clip-path: inset(0 0 100% 0);
     }
 
     &.wipe {
