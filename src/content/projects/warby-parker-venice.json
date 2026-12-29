@@ -41,10 +41,6 @@
     "photo": "projects/warby-parker-venice/warby-parker-venice-02",
     "hoverPhoto": "projects/warby-parker-venice/warby-parker-venice-01"
   },
-  "featured": {
-    "order": 3,
-    "category": "Retail Build-Out",
-    "description": "Retail build-out transforming an Abbot Kinney storefront into Warby Parker’s first stand-alone West Coast location — a 2,700-square-foot store combining a clean, modern retail environment with a custom exterior façade showcasing a mural by Los Angeles artist Geoff McFetridge."
-  },
+  "featured": 3,
   "gallerySummary": "Retail build-out on Abbot Kinney — a two-story flagship shop."
 }

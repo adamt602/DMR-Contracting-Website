@@ -35,17 +35,3 @@ if (header?.hasAttribute('data-overlay')) {
   window.addEventListener('scroll', updateScrolled, { passive: true });
   updateScrolled();
 }
-
-// Sliding highlight behind the hovered link in the home page navigation pill.
-const indicator = document.querySelector<HTMLElement>('[data-nav-indicator]');
-const links = indicator?.parentElement;
-if (indicator && links) {
-  links.addEventListener('mouseover', (event) => {
-    const link = event.target instanceof Element ? event.target.closest('a') : null;
-    if (!link) return;
-    indicator.style.left = `${link.offsetLeft}px`;
-    indicator.style.width = `${link.offsetWidth}px`;
-    indicator.style.opacity = '1';
-  });
-  links.addEventListener('mouseleave', () => (indicator.style.opacity = '0'));
-}

@@ -2,6 +2,7 @@
 import BaseLayout from '../../layouts/BaseLayout.astro';
 import ProjectCard from '../../components/projects/ProjectCard.astro';
 import FilterBar from '../../components/ui/FilterBar.astro';
+import PageHeader from '../../components/ui/PageHeader.astro';
 import { getProjectCards } from '../../lib/projects';
 
 const projects = await getProjectCards();
@@ -11,22 +12,18 @@ const projects = await getProjectCards();
   title="Projects | DMR Contracting Inc."
   description="Commercial work across Los Angeles. Hospitality, retail, healthcare, creative office, and adaptive reuse — browse every completed build."
 >
-  <section class="intro">
-    <p class="eyebrow">All Projects</p>
-    <div class="heading">
-      <h1>Commercial work across Los Angeles.</h1>
-      <p>
-        Hospitality, retail, healthcare, creative office, and adaptive reuse — browse every
-        completed build.
-      </p>
-    </div>
-    <div class="filters">
-      <FilterBar items={projects} label="Filter projects by category" />
-    </div>
-    <p class="count" aria-live="polite" data-project-count>
-      Showing {projects.length} projects
-    </p>
-  </section>
+  <div class="header">
+    <PageHeader
+      eyebrow="All Projects"
+      title="Commercial work across Los Angeles."
+      intro="Hospitality, retail, healthcare, creative office, and adaptive reuse."
+    />
+  </div>
+  <div class="filters">
+    <FilterBar items={projects} label="Filter projects by category" />
+  </div>
+  {/* The buttons already show the numbers; this tells screen readers what changed. */}
+  <p class="visually-hidden" aria-live="polite" data-project-count></p>
   <section class="grid" aria-label="Projects" data-project-grid>
     {projects.map((project, index) => (
       <ProjectCard project={project} priority={index < 3} />
@@ -39,51 +36,37 @@ const projects = await getProjectCards();
 </script>
 
 <style>
-  .intro,
+  .header {
+    --page-header-padding-bottom: 32px;
+  }
+
+  .filters,
   .grid {
     max-width: var(--content-width);
     margin: 0 auto;
   }
 
-  .intro {
-    padding: 140px var(--gutter) 24px;
-  }
-
-  .heading {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 24px;
-    align-items: flex-end;
-    justify-content: space-between;
-  }
-
-  h1 {
-    max-width: 640px;
-    font-size: clamp(32px, 4.5vw, 52px);
-    font-weight: 700;
-    letter-spacing: -0.02em;
-  }
-
-  .heading p {
-    max-width: 380px;
-    color: var(--color-text-muted);
-    font-size: 16px;
-  }
-
   .filters {
-    margin-top: 40px;
-  }
+    --filter-align: center;
 
-  .count {
-    margin-top: 24px;
-    color: var(--color-text-muted);
-    font-size: 15px;
+    padding: 0 var(--gutter);
   }
 
   .grid {
     display: grid;
     grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
     gap: 32px;
-    padding: 16px var(--gutter) var(--section-space);
+    padding: 40px var(--gutter) var(--section-space);
+  }
+
+  @media (max-width: 880px) {
+    .header {
+      --page-header-padding-bottom: 20px;
+    }
+
+    .grid {
+      gap: 20px;
+      padding-top: 20px;
+    }
   }
 </style>

@@ -52,7 +52,7 @@ test('project filters show one category at a time', async ({ page }) => {
   await expect(cards).toHaveCount(33);
   await page.getByRole('button', { name: 'Hospitality' }).click();
   await expect(cards).toHaveCount(2);
-  await expect(page.getByText('Showing 2 Hospitality projects')).toBeVisible();
+  await expect(page.getByText('Showing 2 Hospitality projects')).toBeAttached();
   await cards.first().click();
   await expect(page).toHaveURL(/\/projects\/.+/);
   await page.goBack();
@@ -115,26 +115,26 @@ test.describe('gallery', () => {
   test('reaches every photo exactly once', async ({ page }) => {
     const more = page.getByRole('button', { name: 'Show more photos' });
     await more.click();
-    await expect(page.getByText('Showing 20 of 404 photos')).toBeVisible();
+    await expect(page.getByText('20 of 404 photos', { exact: true })).toBeVisible();
     await more.evaluate((button: HTMLButtonElement) => {
       while (!button.hidden) button.click();
     });
-    await expect(page.getByText('Showing 404 of 404 photos')).toBeVisible();
+    await expect(page.getByText('404 of 404 photos', { exact: true })).toBeVisible();
     expect(new Set(await wallPhotos(page)).size).toBe(404);
   });
 
   test('filters by category and keeps the choice in the address', async ({ page }) => {
     await page.getByRole('button', { name: /^Retail/ }).click();
-    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+    await expect(page.getByText('3 of 3 Retail photos', { exact: true })).toBeVisible();
     await expect(page.locator('[data-gallery-wall] a')).toHaveCount(3);
     await expect(page.getByRole('button', { name: 'Show more photos' })).toBeHidden();
     await page.reload();
-    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+    await expect(page.getByText('3 of 3 Retail photos', { exact: true })).toBeVisible();
   });
 
   test('viewer leads to the project, and Back returns to the same photos', async ({ page }) => {
     await page.getByRole('button', { name: /^Retail/ }).click();
-    await expect(page.getByText('Showing 3 of 3 Retail photos')).toBeVisible();
+    await expect(page.getByText('3 of 3 Retail photos', { exact: true })).toBeVisible();
     const before = await wallPhotos(page);
     await page.locator('[data-gallery-wall] a').first().click();
     const viewer = page.getByRole('dialog', { name: 'Photo viewer' });
@@ -265,6 +265,12 @@ test.describe('quote form', () => {
       budget: '',
       message: '',
     });
+  });
+
+  test('a service on the home page is already selected in the form', async ({ page }) => {
+    await page.goto('/');
+    await page.getByRole('link', { name: /Shaft Wall Systems/ }).click();
+    await expect(page.getByLabel('Service needed')).toHaveValue('Shaft Wall Systems');
   });
 
   test('hands over to the form service when it asks for a reCAPTCHA', async ({ page }) => {

@@ -23,7 +23,6 @@ const intro =
 <style>
   .header {
     --page-header-padding-bottom: 56px;
-    --page-title-size: clamp(32px, 5vw, 56px);
   }
 
   section {
@@ -37,8 +36,8 @@ const intro =
   }
 
   @media (max-width: 880px) {
-    .header :global(section) {
-      padding: 140px 24px 40px;
+    .header {
+      --page-header-padding-bottom: 32px;
     }
 
     section {

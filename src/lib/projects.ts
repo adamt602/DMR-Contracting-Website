@@ -89,8 +89,8 @@ export async function getFeaturedProjectCards(): Promise<ProjectCard[]> {
       const card = toCard(entry);
       return card && entry.data.featured ? [{ card, featured: entry.data.featured }] : [];
     })
-    .sort((a, b) => a.featured.order - b.featured.order)
-    .map(({ card, featured: { category, description } }) => ({ ...card, category, description }));
+    .sort((a, b) => a.featured - b.featured)
+    .map(({ card }) => card);
 }
 
 /** Every photo, grouped by building: projects first, then sets without a project page. */

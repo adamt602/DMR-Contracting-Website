@@ -1,15 +1,9 @@
 ---
+import { services } from '../../data/home';
 import { site } from '../../data/site';
 import FormField from './FormField.astro';
 
-const services = [
-  'Metal Framing',
-  'Drywall Installation',
-  'Fire-Rated Assemblies',
-  'Drywall Finishing',
-  'Full Scope',
-  'Other',
-];
+const serviceOptions = [...services.map(({ name }) => name), 'Full Scope', 'Other'];
 const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
 ---
 
@@ -29,26 +23,12 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
       autocomplete="name"
       pattern="[A-Za-zÀ-ÖØ-öø-ÿ' \-]+"
       title="Please enter a name without numbers."
-      placeholder="Jane Smith"
       required
     />
-    <FormField
-      label="Company"
-      name="company"
-      type="text"
-      autocomplete="organization"
-      placeholder="Acme Development"
-    />
+    <FormField label="Company" name="company" type="text" autocomplete="organization" />
   </div>
   <div class="row">
-    <FormField
-      label="Email"
-      name="email"
-      type="email"
-      autocomplete="email"
-      placeholder="jane@acme.com"
-      required
-    />
+    <FormField label="Email" name="email" type="email" autocomplete="email" required />
     <FormField
       label="Phone"
       name="phone"
@@ -58,12 +38,16 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
       maxlength={14}
       pattern={'\\([0-9]{3}\\) [0-9]{3}-[0-9]{4}'}
       title="Please enter a complete 10-digit phone number."
-      placeholder="(661) 555-0100"
     />
   </div>
-  <FormField label="Project address" name="address" type="text" placeholder="Street, city, state" />
+  <FormField label="Project address" name="address" type="text" />
   <div class="row">
-    <FormField label="Service needed" name="service" options={services} placeholder="Select one" />
+    <FormField
+      label="Service needed"
+      name="service"
+      options={serviceOptions}
+      placeholder="Select one"
+    />
     <FormField
       label="Estimated budget"
       name="budget"
@@ -126,7 +110,7 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
 
   .row {
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
     gap: 20px;
   }
 
@@ -202,6 +186,10 @@ const budgets = ['Under $100k', '$100k – $500k', '$500k – $2M', '$2M+'];
 
     .row {
       grid-template-columns: 1fr;
+    }
+
+    button {
+      align-self: stretch;
     }
   }
 </style>

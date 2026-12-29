@@ -73,7 +73,7 @@ The project then appears in the gallery and in the previous/next links automatic
 | ----------------- | -------------------------------------------------------------------------------- |
 | `order`           | Position on the projects page                                                    |
 | `listing`         | Card on the projects page. Without it, the project page exists but is not listed |
-| `featured`        | Adds the project to the home page                                                |
+| `featured`        | Position on the home page; omit to leave it off                                  |
 | `gallerySummary`  | One line shown with the project's photos in the gallery                          |
 | `galleryCategory` | Gallery filter; only needed when there is no `listing`                           |
 

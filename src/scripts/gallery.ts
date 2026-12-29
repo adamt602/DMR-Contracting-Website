@@ -114,7 +114,7 @@ if (wall && template && data && count && more && shuffleButton) {
 
   const update = () => {
     const kind = category ? `${category} ` : '';
-    count.textContent = `Showing ${tiles.length} of ${order.length} ${kind}photos`;
+    count.textContent = `${tiles.length} of ${order.length} ${kind}photos`;
     more.hidden = tiles.length === order.length;
     shuffleButton.hidden = order.length <= BLOCK_SIZE;
     const state: WallState = { seed, shown: tiles.length };

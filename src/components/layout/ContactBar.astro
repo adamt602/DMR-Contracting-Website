@@ -42,6 +42,18 @@ import { quoteLink, site } from '../../data/site';
       background: var(--color-paper);
     }
 
+    /* The top of the home page has its own "Get a Quote" button; one is enough. */
+    .bar {
+      transition:
+        transform 0.35s var(--ease-out),
+        visibility 0.35s;
+    }
+
+    :global(.page:has([data-overlay]:not(.is-scrolled))) .bar {
+      visibility: hidden;
+      transform: translateY(100%);
+    }
+
     a {
       padding: 14px 8px;
       border-radius: 100px;

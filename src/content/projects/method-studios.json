@@ -47,9 +47,5 @@
     "photo": "projects/method-studios/method-studios-01",
     "hoverPhoto": "projects/method-studios/method-studios-06-screening-room"
   },
-  "featured": {
-    "order": 5,
-    "category": "Adaptive Reuse / Creative Production Studio",
-    "description": "Adaptive reuse of an existing warehouse into a state-of-the-art post-production and visual-effects facility, with a new second-floor mezzanine, screening theaters, color and effects bays, a commercial kitchen and commissary, and an IT room supporting 350 people."
-  }
+  "featured": 5
 }

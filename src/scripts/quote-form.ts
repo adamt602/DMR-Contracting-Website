@@ -16,6 +16,13 @@ function initForm(form: HTMLFormElement, success: HTMLElement) {
   if (!name || !phone || !button || !error) return;
   const buttonText = button.textContent;
 
+  // The services on the home page link here with their name.
+  const service = form.querySelector<HTMLSelectElement>('[name="service"]');
+  const requested = new URLSearchParams(location.search).get('service');
+  if (service && [...service.options].some(({ value }) => value === requested)) {
+    service.value = requested ?? '';
+  }
+
   name.addEventListener('input', () => {
     if (/\d/.test(name.value)) name.value = name.value.replace(/\d/g, '');
   });

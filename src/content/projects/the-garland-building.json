@@ -49,10 +49,6 @@
     "photo": "projects/the-garland-building/the-garland-building-11-stairs",
     "hoverPhoto": "projects/the-garland-building/the-garland-building-09-stairs"
   },
-  "featured": {
-    "order": 2,
-    "category": "Historic Restoration",
-    "description": "Historic restoration of an 11-story Beaux-Arts landmark in Downtown LA, blending the restored façade and exposed-brick character with upgraded systems and modern creative office space."
-  },
+  "featured": 2,
   "gallerySummary": "Historic restoration of a Beaux-Arts landmark on Broadway."
 }

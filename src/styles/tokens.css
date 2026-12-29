@@ -19,7 +19,7 @@
   --color-white: oklch(var(--white));
   --color-accent: oklch(var(--accent));
   --color-accent-on-dark: oklch(0.7 0.08 240);
-  --color-accent-on-photo: oklch(0.75 0.06 240);
+  --color-accent-on-photo: oklch(0.88 0.045 240);
   --color-text-muted: oklch(0.45 0.005 250);
   --color-text-faint: oklch(0.48 0.005 90);
   --color-border: oklch(0.85 0.005 90);
@@ -30,6 +30,8 @@
   --color-text-on-dark: oklch(0.74 0.005 250);
   --gutter: 48px;
   --section-space: 112px;
+  /* Space above the first line of a page, including the header. */
+  --page-top: 140px;
 
   --ease-out: cubic-bezier(0.2, 0.8, 0.2, 1);
   --shadow-card: 0 1px 3px oklch(var(--ink) / 0.06);
@@ -40,5 +42,6 @@
   :root {
     --gutter: 24px;
     --section-space: 72px;
+    --page-top: 108px;
   }
 }

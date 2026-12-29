@@ -28,6 +28,17 @@ h3 {
   font-size: inherit;
 }
 
+/* No single words left alone on the last line. */
+h1,
+h2,
+h3 {
+  text-wrap: balance;
+}
+
+p {
+  text-wrap: pretty;
+}
+
 ul,
 ol {
   list-style: none;

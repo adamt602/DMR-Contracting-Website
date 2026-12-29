@@ -24,7 +24,6 @@ const links = mainNavigation.map(({ label, href }) => ({
     <Logo height={22} />
   </a>
   <nav class="links" aria-label="Main">
-    {overlay && <span class="indicator" data-nav-indicator />}
     {links.map(({ label, href, current, exact }) => (
       <a href={href} class:list={{ current }} aria-current={exact ? 'page' : undefined}>
         {label}
@@ -62,7 +61,11 @@ const links = mainNavigation.map(({ label, href }) => ({
       {label}
     </a>
   ))}
-  <a href={quoteLink.href} aria-current={path === quoteLink.href ? 'page' : undefined}>
+  <a
+    class="menu-quote"
+    href={quoteLink.href}
+    aria-current={path === quoteLink.href ? 'page' : undefined}
+  >
     {quoteLink.label}
   </a>
   <a class="menu-phone" href={site.phone.href}>
@@ -185,45 +188,13 @@ const links = mainNavigation.map(({ label, href }) => ({
       opacity 0.3s ease;
   }
 
-  /* Home page: transparent over the hero until scrolled, with links in a pill. */
+  /* Home page: transparent over the hero until scrolled. */
   .overlay {
     transition: all 0.35s ease;
   }
 
   .overlay .logo {
     transition: filter 0.35s ease;
-  }
-
-  .overlay .links {
-    gap: 4px;
-    padding: 5px;
-    border-radius: 100px;
-    background: oklch(var(--ink) / 0.05);
-    transition: background 0.35s ease;
-  }
-
-  .overlay .links a {
-    position: relative;
-    padding: 9px clamp(10px, 1.2vw, 18px);
-    border: none;
-    border-radius: 100px;
-    transition: color 0.3s ease;
-  }
-
-  .indicator {
-    position: absolute;
-    top: 5px;
-    bottom: 5px;
-    left: 0;
-    width: 0;
-    border-radius: 100px;
-    background: oklch(var(--ink) / 0.08);
-    opacity: 0;
-    pointer-events: none;
-    transition:
-      left 0.35s var(--ease-out),
-      width 0.35s var(--ease-out),
-      opacity 0.25s ease;
   }
 
   .overlay.is-scrolled {
@@ -233,7 +204,6 @@ const links = mainNavigation.map(({ label, href }) => ({
   .overlay:not(.is-scrolled) {
     --header-text: var(--color-paper);
 
-    padding-block: 26px;
     border-bottom-color: transparent;
     background: transparent;
     backdrop-filter: none;
@@ -241,14 +211,6 @@ const links = mainNavigation.map(({ label, href }) => ({
 
   .overlay:not(.is-scrolled) .logo {
     filter: brightness(0) invert(1) drop-shadow(0 1px 4px rgb(0 0 0 / 0.5));
-  }
-
-  .overlay:not(.is-scrolled) .links {
-    background: oklch(var(--paper) / 0.08);
-  }
-
-  .overlay:not(.is-scrolled) .indicator {
-    background: oklch(var(--paper) / 0.16);
   }
 
   /* The open menu covers the header; only the close button stays above it. */
@@ -305,9 +267,19 @@ const links = mainNavigation.map(({ label, href }) => ({
     border-bottom: none;
   }
 
+  .mobile-menu .menu-quote {
+    margin-top: 28px;
+    padding: 18px;
+    border-radius: 100px;
+    background: var(--color-ink);
+    color: var(--color-paper);
+    font-size: 18px;
+    text-align: center;
+  }
+
   .mobile-menu .menu-phone {
-    color: var(--color-accent);
-    font-size: 20px;
+    font-size: 18px;
+    text-align: center;
   }
 
   .mobile-menu a.current {

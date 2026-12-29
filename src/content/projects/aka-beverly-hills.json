@@ -45,9 +45,5 @@
     "photo": "projects/aka-beverly-hills/aka-beverly-hills-01",
     "hoverPhoto": "projects/aka-beverly-hills/aka-beverly-hills-02-entrance"
   },
-  "featured": {
-    "order": 4,
-    "category": "Hotel Conversion and Renovation",
-    "description": "Transformation of an existing apartment complex into a 115,000-square-foot luxury extended-stay hotel featuring 88 fully furnished suites, with a new second-level terrace, extensive landscaping, a 20-seat screening room, and renovations to the lobby, elevators, illuminated façade, and entrance."
-  }
+  "featured": 4
 }

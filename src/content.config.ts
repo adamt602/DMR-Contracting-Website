@@ -30,10 +30,8 @@ const projects = defineCollection({
         hoverPhoto: photoId,
       })
       .optional(),
-    /** Card in the home page "Featured Work" section; uses the listing's photos. */
-    featured: z
-      .strictObject({ order: z.number(), category: z.string(), description: z.string() })
-      .optional(),
+    /** Position in the home page "Featured Work" section; uses the listing's card. */
+    featured: z.number().optional(),
     /** One line shown with the project's photos in the gallery. */
     gallerySummary: z.string().optional(),
     /** Gallery filter; only needed without a `listing`, whose category is used otherwise. */

@@ -24,7 +24,7 @@ export const stats = [
     value: 0.8,
     decimals: 1,
     suffix: '',
-    label: 'EMR Safety Rating',
+    label: 'EMR Safety Rating (average is 1.0)',
   },
   {
     value: 95,
