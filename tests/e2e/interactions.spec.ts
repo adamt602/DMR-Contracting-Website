@@ -206,9 +206,9 @@ test('the process animation starts when seen, and can be paused or set to a step
   await page.getByRole('button', { name: 'Pause animation' }).click();
   await expect(page.getByRole('button', { name: 'Play animation' })).toBeVisible();
   await page.getByRole('button', { name: /Drywall Boards/ }).click();
-  await expect(drawing).toHaveAttribute('data-step', '6');
-  await page.getByRole('button', { name: 'Play animation' }).click();
   await expect(drawing).toHaveAttribute('data-step', '7');
+  await page.getByRole('button', { name: 'Play animation' }).click();
+  await expect(drawing).toHaveAttribute('data-step', '8');
 });
 
 test.describe('client reviews', () => {

@@ -105,7 +105,8 @@ export const reasons = [
 /** `seconds` is how long the drawing in the process section stays on the step. */
 export const processSteps = [
   { name: 'Preconstruction', description: 'Plans, takeoff, and estimate', seconds: 5 },
-  { name: 'Slab & Steel', description: 'Structure up, our crew scheduled', seconds: 7 },
+  { name: 'Excavation & Basement', description: 'Dig, footings, slab, and walls', seconds: 8.5 },
+  { name: 'Structure', description: 'Steel, beams, and decks, floor by floor', seconds: 6.5 },
   { name: 'Layout', description: 'Lines snapped, checked by laser', seconds: 4.5 },
   { name: 'Metal Framing', description: 'Track, studs, and door headers', seconds: 5.5 },
   {
