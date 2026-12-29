@@ -22,10 +22,8 @@ const photos = [
     </div>
     <div class="photos">
       {photos.map(({ photo, alt }) => (
-        <div class="photo" data-reveal>
-          <div class="drift" data-scroll-drift>
-            <PhotoImage photo={photo} alt={alt} size="halfWidth" class="cover-image" />
-          </div>
+        <div class="photo settle" data-reveal>
+          <PhotoImage photo={photo} alt={alt} size="halfWidth" class="cover-image" />
         </div>
       ))}
     </div>
@@ -95,12 +93,6 @@ const photos = [
     height: 340px;
     overflow: hidden;
     border-radius: 24px;
-  }
-
-  /* Taller than its frame, so the movement never shows an edge. */
-  .drift {
-    position: absolute;
-    inset: -10% 0;
   }
 
   ul {

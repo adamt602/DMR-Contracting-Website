@@ -7,10 +7,8 @@ const lobby = getPhoto('gallery/the-june-hotel/the-june-hotel-01-lobby');
 ---
 
 <section>
-  <div class="photo" data-reveal>
-    <div class="drift" data-scroll-drift>
-      <PhotoImage photo={lobby} alt="Finished hotel lobby" size="halfWidth" class="cover-image" />
-    </div>
+  <div class="photo settle" data-reveal>
+    <PhotoImage photo={lobby} alt="Finished hotel lobby" size="halfWidth" class="cover-image" />
   </div>
   <div>
     <p class="eyebrow">Why Choose DMR</p>
@@ -46,12 +44,6 @@ const lobby = getPhoto('gallery/the-june-hotel/the-june-hotel-01-lobby');
     height: 520px;
     overflow: hidden;
     border-radius: 24px;
-  }
-
-  /* Taller than its frame, so the movement never shows an edge. */
-  .drift {
-    position: absolute;
-    inset: -10% 0;
   }
 
   .eyebrow {

@@ -195,16 +195,20 @@ test('home page statistics count up to their final values', async ({ page }) => 
   await expect(values).toHaveText(['33+', '840+', '12M+', '0.8', '95%']);
 });
 
-test('the wall in the process section builds itself, or shows a chosen step', async ({ page }) => {
+test('the process animation starts when seen, and can be paused or set to a step', async ({
+  page,
+}) => {
   await page.goto('/');
   const drawing = page.locator('[data-wall-build]');
   await expect(drawing).toHaveAttribute('data-step', '0');
   await drawing.scrollIntoViewIfNeeded();
-  await expect(drawing).toHaveAttribute('data-step', '2', { timeout: 6000 });
-  await page.getByRole('button', { name: /Drywall Install/ }).click();
-  await expect(drawing).toHaveAttribute('data-step', '4');
-  await page.waitForTimeout(3000);
-  await expect(drawing).toHaveAttribute('data-step', '4');
+  await expect(drawing).toHaveAttribute('data-step', '2', { timeout: 9000 });
+  await page.getByRole('button', { name: 'Pause animation' }).click();
+  await expect(page.getByRole('button', { name: 'Play animation' })).toBeVisible();
+  await page.getByRole('button', { name: /Drywall Boards/ }).click();
+  await expect(drawing).toHaveAttribute('data-step', '6');
+  await page.getByRole('button', { name: 'Play animation' }).click();
+  await expect(drawing).toHaveAttribute('data-step', '7');
 });
 
 test.describe('client reviews', () => {
